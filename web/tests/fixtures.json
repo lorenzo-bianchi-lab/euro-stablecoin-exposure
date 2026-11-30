@@ -273,542 +273,542 @@
   },
   {
    "scenario": {
-    "importo": 130.51017614310487,
+    "importo": 131.26491646778044,
     "sostituzione": 0.75,
     "regola": "R1",
     "depositi": "T2"
    },
    "paesi": {
     "AT": {
-     "deflusso": 3.74559533691381,
-     "persiVista": 0.013324873662970957,
-     "persiClientela": 0.008457283028770085,
-     "effettoPp": 0.34072828185747084,
-     "aumentoIngrosso": 0.010933842049087365,
-     "credito_uniforme": 1.872797668456905,
-     "credito_basso": 0.840504649901803,
-     "credito_alto": 5.887344361783831,
-     "credito_soglia": 0.840504649901803,
-     "credito_continua": 1.9380459288844996
+     "deflusso": 3.767256114059539,
+     "persiVista": 0.01340193140491764,
+     "persiClientela": 0.008506191494972812,
+     "effettoPp": 0.34269871344889924,
+     "aumentoIngrosso": 0.010997072455649924,
+     "credito_uniforme": 1.8836280570297694,
+     "credito_basso": 0.8453652881378793,
+     "credito_alto": 5.921390873147185,
+     "credito_soglia": 0.8453652881378793,
+     "credito_continua": 1.949253648135438
     },
     "BE": {
-     "deflusso": 1.9010822404893517,
-     "persiVista": 0.009256729173208512,
-     "persiClientela": 0.003060451756084581,
-     "effettoPp": 0.1287992607397644,
-     "aumentoIngrosso": 0.007219911969075929,
-     "credito_uniforme": 0.9505411202446759,
-     "credito_basso": 0.3440085206680147,
-     "credito_alto": 2.409619774021536,
-     "credito_soglia": 0.3440085206680147,
-     "credito_continua": 0.6363090379075648
+     "deflusso": 1.9120761987370873,
+     "persiVista": 0.00931026083631776,
+     "persiClientela": 0.0030781503480281584,
+     "effettoPp": 0.12954410684097653,
+     "aumentoIngrosso": 0.007261664718667612,
+     "credito_uniforme": 0.9560380993685437,
+     "credito_basso": 0.34599792187988226,
+     "credito_alto": 2.423554604732327,
+     "credito_soglia": 0.34599792187988226,
+     "credito_continua": 0.639988812956966
     },
     "BG": {
-     "deflusso": 0.7561631076749771,
-     "persiVista": 0.011530212669381737,
-     "persiClientela": 0.008739963435014554,
-     "effettoPp": 0.5985037054703446,
-     "aumentoIngrosso": 0.08676371255679467,
-     "credito_uniforme": 0.37808155383748854,
-     "credito_basso": 0.21066187148334053,
-     "credito_alto": 1.4755884830204964,
-     "credito_soglia": 1.4755884830204964,
-     "credito_continua": 1.4755884830204964
+     "deflusso": 0.7605359987878396,
+     "persiVista": 0.011596891887131974,
+     "persiClientela": 0.008790506641954698,
+     "effettoPp": 0.6019648522892019,
+     "aumentoIngrosso": 0.08726546709058192,
+     "credito_uniforme": 0.3802679993939198,
+     "credito_basso": 0.21188012904745387,
+     "credito_alto": 1.4841218109469048,
+     "credito_soglia": 1.4841218109469048,
+     "credito_continua": 1.4841218109469048
     },
     "CY": {
-     "deflusso": 0.3422228834789795,
-     "persiVista": 0.011060141021232612,
-     "persiClientela": 0.007297952433816977,
-     "effettoPp": 0.44844050040487926,
-     "aumentoIngrosso": 0.07248949025184907,
-     "credito_uniforme": 0.17111144173948975,
-     "credito_basso": 0.05500015672296372,
-     "credito_alto": 0.3852505308780837,
-     "credito_soglia": 0.05500015672296372,
-     "credito_continua": 0.08250704063671782
+     "deflusso": 0.34420195835131073,
+     "persiVista": 0.011124101814727902,
+     "persiClientela": 0.007340156491401931,
+     "effettoPp": 0.4510338317363928,
+     "aumentoIngrosso": 0.07290869696066739,
+     "credito_uniforme": 0.17210097917565537,
+     "credito_basso": 0.0553182226191953,
+     "credito_alto": 0.3874784346274246,
+     "credito_soglia": 0.0553182226191953,
+     "credito_continua": 0.08298417883757273
     },
     "DE": {
-     "deflusso": 34.60270384545027,
-     "persiVista": 0.013393730925275894,
-     "persiClientela": 0.00876611251400322,
-     "effettoPp": 0.298710567635653,
-     "aumentoIngrosso": 0.011740117135991598,
-     "credito_uniforme": 17.301351922725136,
-     "credito_basso": 5.806861621082753,
-     "credito_alto": 40.67436632091751,
-     "credito_soglia": 5.806861621082753,
-     "credito_continua": 5.806861621082753
+     "deflusso": 34.8028112754359,
+     "persiVista": 0.013471186868757848,
+     "persiClientela": 0.008816806941062355,
+     "effettoPp": 0.30043801079345056,
+     "aumentoIngrosso": 0.011808010231233703,
+     "credito_uniforme": 17.40140563771795,
+     "credito_basso": 5.840442700771409,
+     "credito_alto": 40.90958617388409,
+     "credito_soglia": 5.840442700771409,
+     "credito_continua": 5.840442700771409
     },
     "EE": {
-     "deflusso": 0.17896678628133172,
-     "persiVista": 0.010177241187451334,
-     "persiClientela": 0.006014275171601026,
-     "effettoPp": 0.35406715918437015,
-     "aumentoIngrosso": 0.03072918720489899,
-     "credito_uniforme": 0.08948339314066586,
-     "credito_basso": 0.057211021342192574,
-     "credito_alto": 0.4007366098095983,
-     "credito_soglia": 0.057211021342192574,
-     "credito_continua": 0.2401270608566667
+     "deflusso": 0.18000175117354064,
+     "persiVista": 0.010236096171369953,
+     "persiClientela": 0.006049055723814251,
+     "effettoPp": 0.35611472950093115,
+     "aumentoIngrosso": 0.030906894088863435,
+     "credito_uniforme": 0.09000087558677032,
+     "credito_basso": 0.057541872668111255,
+     "credito_alto": 0.40305406955055706,
+     "credito_soglia": 0.057541872668111255,
+     "credito_continua": 0.24151571560551655
     },
     "ES": {
-     "deflusso": 16.600831135092754,
-     "persiVista": 0.013472928993990038,
-     "persiClientela": 0.011065900225968203,
-     "effettoPp": 0.47335288244906093,
-     "aumentoIngrosso": 0.02200289354723593,
-     "credito_uniforme": 8.300415567546377,
-     "credito_basso": 3.2076913279736945,
-     "credito_alto": 22.468386648777198,
-     "credito_soglia": 3.2076913279736945,
-     "credito_continua": 3.2076913279736945
+     "deflusso": 16.696833738499294,
+     "persiVista": 0.013550842939888823,
+     "persiClientela": 0.011129894324943419,
+     "effettoPp": 0.4760902820813623,
+     "aumentoIngrosso": 0.022130136276580142,
+     "credito_uniforme": 8.348416869249647,
+     "credito_basso": 3.2262414063344758,
+     "credito_alto": 22.59832132464216,
+     "credito_soglia": 3.2262414063344758,
+     "credito_continua": 3.2262414063344758
     },
     "FI": {
-     "deflusso": 1.336528225294438,
-     "persiVista": 0.010990824522996264,
-     "persiClientela": 0.007593435781254796,
-     "effettoPp": 0.19686469947937463,
-     "aumentoIngrosso": 0.004685002787787484,
-     "credito_uniforme": 0.668264112647219,
-     "credito_basso": 0.28060121506093755,
-     "credito_alto": 1.96548107329532,
-     "credito_soglia": 0.28060121506093755,
-     "credito_continua": 0.28060121506093755
+     "deflusso": 1.3442573677759462,
+     "persiVista": 0.011054384459194978,
+     "persiClientela": 0.007637348618983735,
+     "effettoPp": 0.198003168000322,
+     "aumentoIngrosso": 0.004712096158049153,
+     "credito_uniforme": 0.6721286838879731,
+     "credito_basso": 0.28222393183612016,
+     "credito_alto": 1.9768474499813495,
+     "credito_soglia": 0.28222393183612016,
+     "credito_continua": 0.28222393183612016
     },
     "FR": {
-     "deflusso": 10.360310837053602,
-     "persiVista": 0.009349448468625784,
-     "persiClientela": 0.0036274975804174233,
-     "effettoPp": 0.07745627206561755,
-     "aumentoIngrosso": 0.001873436665283982,
-     "credito_uniforme": 5.180155418526801,
-     "credito_basso": 1.3134807553825862,
-     "credito_alto": 9.2003221165007,
-     "credito_soglia": 1.3134807553825862,
-     "credito_continua": 1.3134807553825862
+     "deflusso": 10.42022451272226,
+     "persiVista": 0.009403516327403405,
+     "persiClientela": 0.0036484753982590147,
+     "effettoPp": 0.07790420167275304,
+     "aumentoIngrosso": 0.00188427074917538,
+     "credito_uniforme": 5.21011225636113,
+     "credito_basso": 1.3210766143498258,
+     "credito_alto": 9.253527577611363,
+     "credito_soglia": 1.3210766143498258,
+     "credito_continua": 1.3210766143498258
     },
     "GR": {
-     "deflusso": 2.211652706255615,
-     "persiVista": 0.012984516563468647,
-     "persiClientela": 0.009902183596398544,
-     "effettoPp": 0.6055075635323212,
-     "aumentoIngrosso": 0.04439732422474385,
-     "credito_uniforme": 1.1058263531278074,
-     "credito_basso": 0.40744261081432037,
-     "credito_alto": 2.853946087994185,
-     "credito_soglia": 0.40744261081432037,
-     "credito_continua": 2.2596952863941504
+     "deflusso": 2.22444269344986,
+     "persiVista": 0.013059606020371395,
+     "persiClientela": 0.009959447922318601,
+     "effettoPp": 0.6090092136610652,
+     "aumentoIngrosso": 0.04465407394258476,
+     "credito_uniforme": 1.11222134672493,
+     "credito_basso": 0.4097988513578584,
+     "credito_alto": 2.8704504576971077,
+     "credito_soglia": 0.4097988513578584,
+     "credito_continua": 2.272763103820517
     },
     "HR": {
-     "deflusso": 0.6142097451720779,
-     "persiVista": 0.012656550622763253,
-     "persiClientela": 0.009575333154136377,
-     "effettoPp": 0.6155393100818547,
-     "aumentoIngrosso": 0.08769413837408309,
-     "credito_uniforme": 0.30710487258603897,
-     "credito_basso": 0.16654649421157153,
-     "credito_alto": 1.1665807723799195,
-     "credito_soglia": 1.1665807723799195,
-     "credito_continua": 1.0989854554156864
+     "deflusso": 0.617761720015647,
+     "persiVista": 0.012729743452691112,
+     "persiClientela": 0.00963070730400884,
+     "effettoPp": 0.619098973799053,
+     "aumentoIngrosso": 0.0882012735602009,
+     "credito_uniforme": 0.3088808600078235,
+     "credito_basso": 0.16750963255702125,
+     "credito_alto": 1.1733271087724233,
+     "credito_soglia": 1.1733271087724233,
+     "credito_continua": 1.1053408881025957
     },
     "IE": {
-     "deflusso": 2.7657743973644173,
-     "persiVista": 0.011786958270782995,
-     "persiClientela": 0.009857873923562873,
-     "effettoPp": 0.12789483455848719,
-     "aumentoIngrosso": 0.009546126354380147,
-     "credito_uniforme": 1.3828871986822087,
-     "credito_basso": 0.12759033933899946,
-     "credito_alto": 0.8937110163677309,
-     "credito_soglia": 0.12759033933899946,
-     "credito_continua": 0.12759033933899946
+     "deflusso": 2.7817688701966152,
+     "persiVista": 0.011855122248299,
+     "persiClientela": 0.009914882006653058,
+     "effettoPp": 0.12863445036325907,
+     "aumentoIngrosso": 0.009601331601334981,
+     "credito_uniforme": 1.3908844350983076,
+     "credito_basso": 0.12832819424797295,
+     "credito_alto": 0.8988793470113117,
+     "credito_soglia": 0.12832819424797295,
+     "credito_continua": 0.12832819424797295
     },
     "IT": {
-     "deflusso": 15.79349010228222,
-     "persiVista": 0.012169704903470814,
-     "persiClientela": 0.008970627886002336,
-     "effettoPp": 0.3755578941703472,
-     "aumentoIngrosso": 0.01642383696499888,
-     "credito_uniforme": 7.89674505114111,
-     "credito_basso": 2.773485650111712,
-     "credito_alto": 19.426977716995644,
-     "credito_soglia": 2.773485650111712,
-     "credito_continua": 2.773485650111712
+     "deflusso": 15.884823852644237,
+     "persiVista": 0.012240082304693384,
+     "persiClientela": 0.009022505025420196,
+     "effettoPp": 0.3777297454033867,
+     "aumentoIngrosso": 0.016518816011152262,
+     "credito_uniforme": 7.9424119263221185,
+     "credito_basso": 2.7895247171171325,
+     "credito_alto": 19.53932392556649,
+     "credito_soglia": 2.7895247171171325,
+     "credito_continua": 2.7895247171171325
     },
     "LT": {
-     "deflusso": 0.5011603184058862,
-     "persiVista": 0.012005277719628366,
-     "persiClientela": 0.009415351288905954,
-     "effettoPp": 0.4448747633471986,
-     "aumentoIngrosso": 0.09504273059091337,
-     "credito_uniforme": 0.2505801592029431,
-     "credito_basso": 0.0976755296833226,
-     "credito_alto": 0.6841716807069921,
-     "credito_soglia": 0.6841716807069921,
-     "credito_continua": 0.6841716807069921
+     "deflusso": 0.5040585284352208,
+     "persiVista": 0.01207470423847696,
+     "persiClientela": 0.00946980026368116,
+     "effettoPp": 0.44744747402196217,
+     "aumentoIngrosso": 0.095592362684472,
+     "credito_uniforme": 0.2520292642176104,
+     "credito_basso": 0.09824038725354928,
+     "credito_alto": 0.6881282454109154,
+     "credito_soglia": 0.6881282454109154,
+     "credito_continua": 0.6881282454109154
     },
     "LU": {
-     "deflusso": 0.9531803027434622,
-     "persiVista": 0.010941129980181846,
-     "persiClientela": 0.007139820397772783,
-     "effettoPp": 0.05293311157519035,
-     "aumentoIngrosso": 0.0036900635002263256,
-     "credito_uniforme": 0.4765901513717311,
-     "credito_basso": 0.039479989897406996,
-     "credito_alto": 0.2765389768550799,
-     "credito_soglia": 0.039479989897406996,
-     "credito_continua": 0.039479989897406996
+     "deflusso": 0.9586925442592359,
+     "persiVista": 0.011004402532848585,
+     "persiClientela": 0.007181109977822324,
+     "effettoPp": 0.05323922374971183,
+     "aumentoIngrosso": 0.0037114031367706858,
+     "credito_uniforme": 0.47934627212961795,
+     "credito_basso": 0.039708302671735675,
+     "credito_alto": 0.2781382017074637,
+     "credito_soglia": 0.039708302671735675,
+     "credito_continua": 0.039708302671735675
     },
     "LV": {
-     "deflusso": 0.18248569627971342,
-     "persiVista": 0.01061271859724998,
-     "persiClientela": 0.00795768778474243,
-     "effettoPp": 0.5375447634020073,
-     "aumentoIngrosso": 0.12198241729927368,
-     "credito_uniforme": 0.09124284813985671,
-     "credito_basso": 0.04629431588544544,
-     "credito_alto": 0.3242701627440839,
-     "credito_soglia": 0.04629431588544544,
-     "credito_continua": 0.24951384027254336
+     "deflusso": 0.18354101102779696,
+     "persiVista": 0.010674091946949517,
+     "persiClientela": 0.008003707091740666,
+     "effettoPp": 0.5406533846700747,
+     "aumentoIngrosso": 0.12268784159612096,
+     "credito_uniforme": 0.09177050551389848,
+     "credito_basso": 0.04656203590571193,
+     "credito_alto": 0.326145417035701,
+     "credito_soglia": 0.04656203590571193,
+     "credito_continua": 0.25095677876503186
     },
     "MT": {
-     "deflusso": 0.3237813851672787,
-     "persiVista": 0.014456776992085548,
-     "persiClientela": 0.01191355060012364,
-     "effettoPp": 0.6617016336729498,
-     "aumentoIngrosso": 0.10775591501572442,
-     "credito_uniforme": 0.16189069258363936,
-     "credito_basso": 0.06641370558947568,
-     "credito_alto": 0.4651971350700461,
-     "credito_soglia": 0.06641370558947568,
-     "credito_continua": 0.21051768688314512
+     "deflusso": 0.325653812858259,
+     "persiVista": 0.0145403805307767,
+     "persiClientela": 0.01198244666105698,
+     "effettoPp": 0.6655282540990005,
+     "aumentoIngrosso": 0.10837906745247775,
+     "credito_uniforme": 0.1628269064291295,
+     "credito_basso": 0.06679777603670692,
+     "credito_alto": 0.467887370016752,
+     "credito_soglia": 0.06679777603670692,
+     "credito_continua": 0.21173511062774203
     },
     "NL": {
-     "deflusso": 1.958273414099414,
-     "persiVista": 0.005353267454052289,
-     "persiClientela": 0.0017498176387903226,
-     "effettoPp": 0.061697412791302,
-     "aumentoIngrosso": 0.0028560419445438,
-     "credito_uniforme": 0.979136707049707,
-     "credito_basso": 0.3937816525391503,
-     "credito_alto": 2.7582574256086967,
-     "credito_soglia": 0.3937816525391503,
-     "credito_continua": 0.3937816525391503
+     "deflusso": 1.969598108893637,
+     "persiVista": 0.005384225398756282,
+     "persiClientela": 0.001759936833874203,
+     "effettoPp": 0.062054208918147245,
+     "aumentoIngrosso": 0.0028725584345847643,
+     "credito_uniforme": 0.9847990544468185,
+     "credito_basso": 0.3960588917634909,
+     "credito_alto": 2.7742084277946115,
+     "credito_soglia": 0.3960588917634909,
+     "credito_continua": 0.3960588917634909
     },
     "PT": {
-     "deflusso": 1.5789294068693238,
-     "persiVista": 0.011440352680537409,
-     "persiClientela": 0.00542379736470438,
-     "effettoPp": 0.32085469898883245,
-     "aumentoIngrosso": 0.018425223062751177,
-     "credito_uniforme": 0.7894647034346619,
-     "credito_basso": 0.42304557025966805,
-     "credito_alto": 2.963237565832459,
-     "credito_soglia": 0.42304557025966805,
-     "credito_continua": 2.215770829983192
+     "deflusso": 1.588060355339378,
+     "persiVista": 0.011506512237988653,
+     "persiClientela": 0.005455163183868726,
+     "effettoPp": 0.32271020165418013,
+     "aumentoIngrosso": 0.018531776124340434,
+     "credito_uniforme": 0.794030177669689,
+     "credito_basso": 0.425492042714814,
+     "credito_alto": 2.980373968131657,
+     "credito_soglia": 0.425492042714814,
+     "credito_continua": 2.228584632286198
     },
     "SI": {
-     "deflusso": 0.4725891862481166,
-     "persiVista": 0.013207376889761953,
-     "persiClientela": 0.01111783067594279,
-     "effettoPp": 0.7721079256570106,
-     "aumentoIngrosso": 0.10026764525999991,
-     "credito_uniforme": 0.2362945931240583,
-     "credito_basso": 0.12011272189772919,
-     "credito_alto": 0.8413337821815996,
-     "credito_soglia": 0.8413337821815996,
-     "credito_continua": 0.8413337821815996
+     "deflusso": 0.47532216942542804,
+     "persiVista": 0.013283755147890739,
+     "persiClientela": 0.011182125088700675,
+     "effettoPp": 0.7765730256493358,
+     "aumentoIngrosso": 0.10084749303413063,
+     "credito_uniforme": 0.23766108471271402,
+     "credito_basso": 0.12080733374641257,
+     "credito_alto": 0.8461992152894975,
+     "credito_soglia": 0.8461992152894975,
+     "credito_continua": 0.8461992152894975
     },
     "SK": {
-     "deflusso": 0.7027010487116128,
-     "persiVista": 0.012764579981998824,
-     "persiClientela": 0.008941457732771824,
-     "effettoPp": 0.5019951495502942,
-     "aumentoIngrosso": 0.029233918269049777,
-     "credito_uniforme": 0.3513505243558064,
-     "credito_basso": 0.24600609325803643,
-     "credito_alto": 1.7231583266985817,
-     "credito_soglia": 1.7231583266985817,
-     "credito_continua": 1.5088737608022955
+     "deflusso": 0.7067647687473051,
+     "persiVista": 0.01283839754569131,
+     "persiClientela": 0.008993166181198907,
+     "effettoPp": 0.5048981874079838,
+     "aumentoIngrosso": 0.029402978013032717,
+     "credito_uniforme": 0.35338238437365255,
+     "credito_basso": 0.24742874645018412,
+     "credito_alto": 1.73312335098553,
+     "credito_soglia": 1.73312335098553,
+     "credito_continua": 1.5175995774840054
     }
    },
    "totale": {
-    "deflusso": 97.88263210732863,
-    "credito_uniforme": 48.941316053664316,
-    "credito_basso": 17.023895813105124,
-    "credito_alto": 119.24447656843927,
-    "credito_soglia": 22.073726147558713,
-    "credito_continua": 27.38441242533279
+    "deflusso": 98.44868735083534,
+    "credito_uniforme": 49.22434367541767,
+    "credito_basso": 17.122344999466943,
+    "credito_alto": 119.93406735454282,
+    "credito_soglia": 22.201378501817594,
+    "credito_continua": 27.54277647736107
    }
   },
   {
    "scenario": {
-    "importo": 547.5951446563842,
+    "importo": 550.7618872774004,
     "sostituzione": 0.5,
     "regola": "R1",
     "depositi": "T3"
    },
    "paesi": {
     "AT": {
-     "deflusso": 8.784699815218195,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 0.7991241459466324,
-     "aumentoIngrosso": 0.025643592430191275,
-     "credito_uniforme": 4.3923499076090975,
-     "credito_basso": 1.9712703531839924,
-     "credito_alto": 13.807832473889688,
-     "credito_soglia": 1.9712703531839924,
-     "credito_continua": 4.545379354135981
+     "deflusso": 8.83550173263684,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.8037454807359327,
+     "aumentoIngrosso": 0.025791889320507227,
+     "credito_uniforme": 4.41775086631842,
+     "credito_basso": 1.9826702092745552,
+     "credito_alto": 13.887683166551248,
+     "credito_soglia": 1.9826702092745552,
+     "credito_continua": 4.5716652821064745
     },
     "BE": {
-     "deflusso": 12.321179986447452,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 0.8347660295261702,
-     "aumentoIngrosso": 0.04679325963004756,
-     "credito_uniforme": 6.160589993223726,
-     "credito_basso": 2.229567353662246,
-     "credito_alto": 15.617082892205618,
-     "credito_soglia": 2.229567353662246,
-     "credito_continua": 4.124007902490441
+     "deflusso": 12.392433368047064,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.8395934813216674,
+     "aumentoIngrosso": 0.04706386504189747,
+     "credito_uniforme": 6.196216684023532,
+     "credito_basso": 2.242460941259154,
+     "credito_alto": 15.70739647970414,
+     "credito_soglia": 2.242460941259154,
+     "credito_continua": 4.147857039433427
     },
     "BG": {
-     "deflusso": 1.7161008400598579,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 1.3582951896379387,
-     "aumentoIngrosso": 0.19690894529785405,
-     "credito_uniforme": 0.8580504200299289,
-     "credito_basso": 0.4780939600884813,
-     "credito_alto": 3.3488259471957336,
-     "credito_soglia": 3.3488259471957336,
-     "credito_continua": 3.3488259471957336
+     "deflusso": 1.7260250509028694,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 1.366150210470249,
+     "aumentoIngrosso": 0.19804766969236154,
+     "credito_uniforme": 0.8630125254514347,
+     "credito_basso": 0.4808587773719009,
+     "credito_alto": 3.3681922070335646,
+     "credito_soglia": 3.3681922070335646,
+     "credito_continua": 3.3681922070335646
     },
     "CY": {
-     "deflusso": 0.9301327851876042,
-     "persiVista": 0.01983521602771425,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 1.2188232633430356,
-     "aumentoIngrosso": 0.19702028917339637,
-     "credito_uniforme": 0.4650663925938021,
-     "credito_basso": 0.14948576330848207,
-     "credito_alto": 1.0470782831290273,
-     "credito_soglia": 0.14948576330848207,
-     "credito_continua": 0.2242471418768551
+     "deflusso": 0.9355117429135833,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 1.2258717180511878,
+     "aumentoIngrosso": 0.19815965746951564,
+     "credito_uniforme": 0.46775587145679165,
+     "credito_basso": 0.1503502394502513,
+     "credito_alto": 1.0531335366481323,
+     "credito_soglia": 0.1503502394502513,
+     "credito_continua": 0.22554396305716
     },
     "DE": {
-     "deflusso": 78.29606394181316,
-     "persiVista": 0.019835216027714243,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 0.6758969417001653,
-     "aumentoIngrosso": 0.026564541489864986,
-     "credito_uniforme": 39.14803197090658,
-     "credito_basso": 13.139274052577717,
-     "credito_alto": 92.03450691250016,
-     "credito_soglia": 13.139274052577717,
-     "credito_continua": 13.139274052577717
+     "deflusso": 78.7488500652145,
+     "persiVista": 0.019949923078361024,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.6798056535899313,
+     "aumentoIngrosso": 0.026718164228423963,
+     "credito_uniforme": 39.37442503260725,
+     "credito_basso": 13.215258472011572,
+     "credito_alto": 92.56674244907879,
+     "credito_soglia": 13.215258472011572,
+     "credito_continua": 13.215258472011572
     },
     "EE": {
-     "deflusso": 0.5902365233366927,
-     "persiVista": 0.019835216027714243,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 1.16772152759208,
-     "aumentoIngrosso": 0.10134555689160246,
-     "credito_uniforme": 0.29511826166834637,
-     "credito_basso": 0.1886832469599945,
-     "credito_alto": 1.321638435055381,
-     "credito_soglia": 0.1886832469599945,
-     "credito_continua": 0.7919444970995806
+     "deflusso": 0.5936498610427888,
+     "persiVista": 0.019949923078361017,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 1.174474460971766,
+     "aumentoIngrosso": 0.10193163822850083,
+     "credito_uniforme": 0.2968249305213944,
+     "credito_basso": 0.1897744021425243,
+     "credito_alto": 1.3292814698826703,
+     "credito_soglia": 0.1897744021425243,
+     "credito_continua": 0.7965243119809167
     },
     "ES": {
-     "deflusso": 29.75637454524033,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 0.8484674982596693,
-     "aumentoIngrosso": 0.03943937120633483,
-     "credito_uniforme": 14.878187272620165,
-     "credito_basso": 5.749667821084747,
-     "credito_alto": 40.27375033861857,
-     "credito_soglia": 5.749667821084747,
-     "credito_continua": 5.749667821084747
+     "deflusso": 29.92845565377256,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.8533741856463369,
+     "aumentoIngrosso": 0.03966744908278049,
+     "credito_uniforme": 14.96422782688628,
+     "credito_basso": 5.7829181490385135,
+     "credito_alto": 40.50665342943304,
+     "credito_soglia": 5.7829181490385135,
+     "credito_continua": 5.7829181490385135
     },
     "FI": {
-     "deflusso": 3.491216208254012,
-     "persiVista": 0.019835216027714243,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 0.5142407145977301,
-     "aumentoIngrosso": 0.012237944069483142,
-     "credito_uniforme": 1.745608104127006,
-     "credito_basso": 0.7329733046682945,
-     "credito_alto": 5.134137274649346,
-     "credito_soglia": 0.7329733046682945,
-     "credito_continua": 0.7329733046682945
+     "deflusso": 3.511405910945401,
+     "persiVista": 0.019949923078361017,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.5172145685558407,
+     "aumentoIngrosso": 0.01230871609779023,
+     "credito_uniforme": 1.7557029554727006,
+     "credito_basso": 0.7372120891546267,
+     "credito_alto": 5.16382798956608,
+     "credito_soglia": 0.7372120891546267,
+     "credito_continua": 0.7372120891546267
     },
     "FR": {
-     "deflusso": 56.65034890073724,
-     "persiVista": 0.019835216027714243,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 0.4235321609631895,
-     "aumentoIngrosso": 0.010243982289816522,
-     "credito_uniforme": 28.32517445036862,
-     "credito_basso": 7.182134227160781,
-     "credito_alto": 50.30751162743686,
-     "credito_soglia": 7.182134227160781,
-     "credito_continua": 7.182134227160781
+     "deflusso": 56.97795785802991,
+     "persiVista": 0.019949923078361017,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.42598144737228444,
+     "aumentoIngrosso": 0.010303223237517863,
+     "credito_uniforme": 28.488978929014955,
+     "credito_basso": 7.223668508077902,
+     "credito_alto": 50.598439957942496,
+     "credito_soglia": 7.223668508077902,
+     "credito_continua": 7.223668508077902
     },
     "GR": {
-     "deflusso": 4.430195499789977,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 1.212901499164963,
-     "aumentoIngrosso": 0.08893296195503317,
-     "credito_uniforme": 2.2150977498949884,
-     "credito_basso": 0.8161545507333644,
-     "credito_alto": 5.716783236316015,
-     "credito_soglia": 0.8161545507333644,
-     "credito_continua": 4.52643032984536
+     "deflusso": 4.4558153195519346,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 1.2199157083119605,
+     "aumentoIngrosso": 0.08944726125769216,
+     "credito_uniforme": 2.2279076597759673,
+     "credito_basso": 0.8208743723504198,
+     "credito_alto": 5.749843392722102,
+     "credito_soglia": 0.8208743723504198,
+     "credito_continua": 4.5526066756118615
     },
     "HR": {
-     "deflusso": 1.2723299320977302,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 1.2750841137835025,
-     "aumentoIngrosso": 0.18165761451995005,
-     "credito_uniforme": 0.6361649660488651,
-     "credito_basso": 0.3449995564820565,
-     "credito_alto": 2.4165615192133165,
-     "credito_soglia": 2.4165615192133165,
-     "credito_continua": 2.2765384314664225
+     "deflusso": 1.2796878158614677,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.019949923078361024,
+     "effettoPp": 1.2824579249794232,
+     "aumentoIngrosso": 0.1827081404713689,
+     "credito_uniforme": 0.6398439079307339,
+     "credito_basso": 0.3469946888538547,
+     "credito_alto": 2.4305364940352767,
+     "credito_soglia": 2.4305364940352767,
+     "credito_continua": 2.2897036527976486
     },
     "IE": {
-     "deflusso": 5.565067384815647,
-     "persiVista": 0.019835216027714243,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 0.25733963448575914,
-     "aumentoIngrosso": 0.019207942801377498,
-     "credito_uniforme": 2.7825336924078234,
-     "credito_basso": 0.25672695385048455,
-     "credito_alto": 1.7982529715286775,
-     "credito_soglia": 0.25672695385048455,
-     "credito_continua": 0.25672695385048455
+     "deflusso": 5.59725016848036,
+     "persiVista": 0.019949923078361024,
+     "persiClientela": 0.019949923078361024,
+     "effettoPp": 0.25882782954474604,
+     "aumentoIngrosso": 0.01931902233107153,
+     "credito_uniforme": 2.79862508424018,
+     "credito_basso": 0.25821160577747015,
+     "credito_alto": 1.8086522681328916,
+     "credito_soglia": 0.25821160577747015,
+     "credito_continua": 0.25821160577747015
     },
     "IT": {
-     "deflusso": 34.92144496364109,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 0.8304069744556052,
-     "aumentoIngrosso": 0.03631522323125673,
-     "credito_uniforme": 17.460722481820547,
-     "credito_basso": 6.132534725420109,
-     "credito_alto": 42.95555502680888,
-     "credito_soglia": 6.132534725420109,
-     "credito_continua": 6.132534725420109
+     "deflusso": 35.12339567345469,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.8352092178364295,
+     "aumentoIngrosso": 0.03652523416053607,
+     "credito_uniforme": 17.561697836727344,
+     "credito_basso": 6.167999172611355,
+     "credito_alto": 43.2039669936428,
+     "credito_soglia": 6.167999172611355,
+     "credito_continua": 6.167999172611355
     },
     "LT": {
-     "deflusso": 1.055788878723174,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 0.9372127247835582,
-     "aumentoIngrosso": 0.20022546533722246,
-     "credito_uniforme": 0.527894439361587,
-     "credito_basso": 0.2057719539549164,
-     "credito_alto": 1.4413368838248,
-     "credito_soglia": 1.4413368838248,
-     "credito_continua": 1.4413368838248
+     "deflusso": 1.0618945056150004,
+     "persiVista": 0.019949923078361017,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.9426326257989209,
+     "aumentoIngrosso": 0.20138336916650873,
+     "credito_uniforme": 0.5309472528075002,
+     "credito_basso": 0.2069619331268605,
+     "credito_alto": 1.4496721347593473,
+     "credito_soglia": 1.4496721347593473,
+     "credito_continua": 1.4496721347593473
     },
     "LU": {
-     "deflusso": 2.648041010131907,
-     "persiVista": 0.019835216027714243,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 0.1470540776404576,
-     "aumentoIngrosso": 0.010251407263102114,
-     "credito_uniforme": 1.3240205050659535,
-     "credito_basso": 0.10967980772055892,
-     "credito_alto": 0.7682560681378833,
-     "credito_soglia": 0.10967980772055892,
-     "credito_continua": 0.10967980772055892
+     "deflusso": 2.663354630807353,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.1479044913444551,
+     "aumentoIngrosso": 0.010310691149422605,
+     "credito_uniforme": 1.3316773154036765,
+     "credito_basso": 0.11031408602847108,
+     "credito_alto": 0.7726988928388825,
+     "credito_soglia": 0.11031408602847108,
+     "credito_continua": 0.11031408602847108
     },
     "LV": {
-     "deflusso": 0.4548611739475431,
-     "persiVista": 0.019835216027714243,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 1.3398762046292656,
-     "aumentoIngrosso": 0.30405158686333095,
-     "credito_uniforme": 0.22743058697377155,
-     "credito_basso": 0.11539253377138811,
-     "credito_alto": 0.8082710585483398,
-     "credito_soglia": 0.11539253377138811,
-     "credito_continua": 0.6219345440015493
+     "deflusso": 0.457491636032975,
+     "persiVista": 0.019949923078361024,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 1.3476247084746522,
+     "aumentoIngrosso": 0.3058099171343416,
+     "credito_uniforme": 0.2287458180164875,
+     "credito_basso": 0.11605984877300345,
+     "credito_alto": 0.8129452899315366,
+     "credito_soglia": 0.11605984877300345,
+     "credito_continua": 0.6255311913553311
     },
     "MT": {
-     "deflusso": 0.539073021646366,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 1.1016862470587216,
-     "aumentoIngrosso": 0.17940594910292565,
-     "credito_uniforme": 0.269536510823183,
-     "credito_basso": 0.11057410521717947,
-     "credito_alto": 0.7745202063851869,
-     "credito_soglia": 0.11057410521717947,
-     "credito_continua": 0.35049700438914944
+     "deflusso": 0.5421904808315798,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 1.1080572984232064,
+     "aumentoIngrosso": 0.1804434536736512,
+     "credito_uniforme": 0.2710952404157899,
+     "credito_basso": 0.11121355524735044,
+     "credito_alto": 0.7789992565965205,
+     "credito_soglia": 0.11121355524735044,
+     "credito_continua": 0.3525239285011852
     },
     "NL": {
-     "deflusso": 22.198185313095845,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 0.6993766001310602,
-     "aumentoIngrosso": 0.03237492164806531,
-     "credito_uniforme": 11.099092656547922,
-     "credito_basso": 4.463747520149615,
-     "credito_alto": 31.266476393973146,
-     "credito_soglia": 4.463747520149615,
-     "credito_continua": 4.463747520149615
+     "deflusso": 22.32655741468617,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 0.7034210948812214,
+     "aumentoIngrosso": 0.03256214581401244,
+     "credito_uniforme": 11.163278707343085,
+     "credito_basso": 4.489561371239152,
+     "credito_alto": 31.447290421219364,
+     "credito_soglia": 4.489561371239152,
+     "credito_continua": 4.489561371239152
     },
     "PT": {
-     "deflusso": 5.774258102186814,
-     "persiVista": 0.019835216027714243,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 1.1733886500565454,
-     "aumentoIngrosso": 0.06738236243610327,
-     "credito_uniforme": 2.887129051093407,
-     "credito_basso": 1.5471079967467476,
-     "credito_alto": 10.836772340024268,
-     "credito_soglia": 1.5471079967467476,
-     "credito_continua": 8.103232869028798
+     "deflusso": 5.80765063573168,
+     "persiVista": 0.019949923078361024,
+     "persiClientela": 0.019949923078361024,
+     "effettoPp": 1.180174356404403,
+     "aumentoIngrosso": 0.06777203462570071,
+     "credito_uniforme": 2.90382531786584,
+     "credito_basso": 1.5560549220079043,
+     "credito_alto": 10.899441392477135,
+     "credito_soglia": 1.5560549220079043,
+     "credito_continua": 8.150093863222741
     },
     "SI": {
-     "deflusso": 0.8431418749591785,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714247,
-     "effettoPp": 1.377510410844464,
-     "aumentoIngrosso": 0.17888655280798868,
-     "credito_uniforme": 0.42157093747958924,
-     "credito_basso": 0.21429196539874354,
-     "credito_alto": 1.5010156034392717,
-     "credito_soglia": 1.5010156034392717,
-     "credito_continua": 1.5010156034392717
+     "deflusso": 0.8480177642672772,
+     "persiVista": 0.01994992307836102,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 1.3854765532974838,
+     "aumentoIngrosso": 0.17992105371003597,
+     "credito_uniforme": 0.4240088821336386,
+     "credito_basso": 0.21553121579530315,
+     "credito_alto": 1.509695976398393,
+     "credito_soglia": 1.509695976398393,
+     "credito_continua": 1.509695976398393
     },
     "SK": {
-     "deflusso": 1.5588316268621873,
-     "persiVista": 0.019835216027714247,
-     "persiClientela": 0.019835216027714243,
-     "effettoPp": 1.1135971934084297,
-     "aumentoIngrosso": 0.06485084440737933,
-     "credito_uniforme": 0.7794158134310937,
-     "credito_basso": 0.5457257809342139,
-     "credito_alto": 3.8225554133918065,
-     "credito_soglia": 3.8225554133918065,
-     "credito_continua": 3.347198845929713
+     "deflusso": 1.5678463498741495,
+     "persiVista": 0.019949923078361017,
+     "persiClientela": 0.01994992307836102,
+     "effettoPp": 1.1200371257734683,
+     "aumentoIngrosso": 0.0652258768286814,
+     "credito_uniforme": 0.7839231749370748,
+     "credito_basso": 0.548881713025168,
+     "credito_alto": 3.8446612506456774,
+     "credito_soglia": 3.8446612506456774,
+     "credito_continua": 3.3665556962412206
     }
    },
    "totale": {
-    "deflusso": 273.797572328192,
-    "credito_uniforme": 136.898786164096,
-    "credito_basso": 46.68385753307412,
-    "credito_alto": 326.998720906272,
-    "credito_soglia": 57.42526968328063,
-    "credito_continua": 72.96932776735596
+    "deflusso": 275.3809436387002,
+    "credito_uniforme": 137.6904718193501,
+    "credito_basso": 46.95383027261732,
+    "credito_alto": 328.8897544492401,
+    "credito_soglia": 57.757360007316485,
+    "credito_continua": 73.39130937643833
    }
   },
   {
@@ -1083,542 +1083,542 @@
   },
   {
    "scenario": {
-    "importo": 130.51017614310487,
+    "importo": 131.26491646778044,
     "sostituzione": 0.75,
     "regola": "R2",
     "depositi": "T2"
    },
    "paesi": {
     "AT": {
-     "deflusso": 2.509649043514572,
-     "persiVista": 0.008928021698889966,
-     "persiClientela": 0.005666605800874658,
-     "effettoPp": 0.22829706087965534,
-     "aumentoIngrosso": 0.007325966574659622,
-     "credito_uniforme": 1.254824521757286,
-     "credito_basso": 0.5631605928988663,
-     "credito_alto": 3.9446781665863897,
-     "credito_soglia": 0.5631605928988663,
-     "credito_continua": 1.2985426011662657
+     "deflusso": 2.524162343472477,
+     "persiVista": 0.008979652446735577,
+     "persiClientela": 0.0056993757811808,
+     "effettoPp": 0.22961730274080996,
+     "aumentoIngrosso": 0.007368332638015924,
+     "credito_uniforme": 1.2620811717362386,
+     "credito_basso": 0.5664173505042113,
+     "credito_alto": 3.9674902396995657,
+     "credito_soglia": 0.5664173505042113,
+     "credito_continua": 1.3060520727904141
     },
     "BE": {
-     "deflusso": 3.242656428676839,
-     "persiVista": 0.015789107763322537,
-     "persiClientela": 0.005220181089571634,
-     "effettoPp": 0.21969157459443467,
-     "aumentoIngrosso": 0.012314929602929006,
-     "credito_uniforme": 1.6213282143384196,
-     "credito_basso": 0.5867717962462315,
-     "credito_alto": 4.1100636703052364,
-     "credito_soglia": 0.5867717962462315,
-     "credito_continua": 1.0853457827605733
+     "deflusso": 3.2614087102085674,
+     "persiVista": 0.015880416170619156,
+     "persiClientela": 0.005250369395854269,
+     "effettoPp": 0.22096205092998175,
+     "aumentoIngrosso": 0.012386146838561882,
+     "credito_uniforme": 1.6307043551042837,
+     "credito_basso": 0.5901650974361998,
+     "credito_alto": 4.133832167756058,
+     "credito_soglia": 0.5901650974361998,
+     "credito_continua": 1.0916223372230223
     },
     "BG": {
-     "deflusso": 1.7565662953287007,
-     "persiVista": 0.026784674824037517,
-     "persiClientela": 0.020302928080631433,
-     "effettoPp": 1.390323629899212,
-     "aumentoIngrosso": 0.2015520349881472,
-     "credito_uniforme": 0.8782831476643503,
-     "credito_basso": 0.48936735924117303,
-     "credito_alto": 3.4277908677913462,
-     "credito_soglia": 3.4277908677913462,
-     "credito_continua": 3.4277908677913462
+     "deflusso": 1.7667245178921032,
+     "persiVista": 0.026939570593627598,
+     "persiClientela": 0.020420339909994364,
+     "effettoPp": 1.3983638711956736,
+     "aumentoIngrosso": 0.20271761036948124,
+     "credito_uniforme": 0.8833622589460516,
+     "credito_basso": 0.4921973705898232,
+     "credito_alto": 3.4476137817504844,
+     "credito_soglia": 3.4476137817504844,
+     "credito_continua": 3.4476137817504844
     },
     "CY": {
-     "deflusso": 0.2682225236827009,
-     "persiVista": 0.008668558066146368,
-     "persiClientela": 0.005719884069748169,
-     "effettoPp": 0.35147223796773974,
-     "aumentoIngrosso": 0.05681476883768288,
-     "credito_uniforme": 0.13411126184135044,
-     "credito_basso": 0.04310723084677513,
-     "credito_alto": 0.3019461135729895,
-     "credito_soglia": 0.04310723084677513,
-     "credito_continua": 0.06466618022792425
+     "deflusso": 0.26977365448791574,
+     "persiVista": 0.008718688335851455,
+     "persiClientela": 0.005752962158273425,
+     "effettoPp": 0.3535048018553814,
+     "aumentoIngrosso": 0.05714332863544074,
+     "credito_uniforme": 0.13488682724395787,
+     "credito_basso": 0.04335651995484809,
+     "credito_alto": 0.3036922678923487,
+     "credito_soglia": 0.04335651995484809,
+     "credito_continua": 0.06504014473631045
     },
     "DE": {
-     "deflusso": 22.805744464185345,
-     "persiVista": 0.008827460601581322,
-     "persiClientela": 0.005777517353313445,
-     "effettoPp": 0.1968723861775955,
-     "aumentoIngrosso": 0.007737606650014198,
-     "credito_uniforme": 11.402872232092673,
-     "credito_basso": 3.827151856709915,
-     "credito_alto": 26.80741969473226,
-     "credito_soglia": 3.827151856709915,
-     "credito_continua": 3.827151856709915
+     "deflusso": 22.937630080234882,
+     "persiVista": 0.008878509804619657,
+     "persiClientela": 0.005810928735106977,
+     "effettoPp": 0.19801089915071723,
+     "aumentoIngrosso": 0.007782353227850703,
+     "credito_uniforme": 11.468815040117441,
+     "credito_basso": 3.849284275194651,
+     "credito_alto": 26.96244699790539,
+     "credito_soglia": 3.849284275194651,
+     "credito_continua": 3.849284275194651
     },
     "EE": {
-     "deflusso": 0.37383135971405096,
-     "persiVista": 0.021258536236226953,
-     "persiClientela": 0.012562804036497328,
-     "effettoPp": 0.7395864355518754,
-     "aumentoIngrosso": 0.06418807687397853,
-     "credito_uniforme": 0.18691567985702548,
-     "credito_basso": 0.11950415126391736,
-     "credito_alto": 0.8370710277873938,
-     "credito_soglia": 0.11950415126391736,
-     "credito_continua": 0.5015848333057433
+     "deflusso": 0.3759932263986467,
+     "persiVista": 0.02138147434737826,
+     "persiClientela": 0.012635454729934022,
+     "effettoPp": 0.7438634637728934,
+     "aumentoIngrosso": 0.06455927651075664,
+     "credito_uniforme": 0.18799661319932334,
+     "credito_basso": 0.12019524374873716,
+     "credito_alto": 0.8419118093874128,
+     "credito_soglia": 0.12019524374873716,
+     "credito_continua": 0.5044854983046659
     },
     "ES": {
-     "deflusso": 13.405667953493065,
-     "persiVista": 0.010879793366045264,
-     "persiClientela": 0.008936045600887003,
-     "effettoPp": 0.3822466185760338,
-     "aumentoIngrosso": 0.017767995018440504,
-     "credito_uniforme": 6.702833976746533,
-     "credito_basso": 2.5903067436915,
-     "credito_alto": 18.143894628714385,
-     "credito_soglia": 2.5903067436915,
-     "credito_continua": 2.5903067436915
+     "deflusso": 13.483192928807005,
+     "persiVista": 0.010942711209083713,
+     "persiClientela": 0.00898772275095639,
+     "effettoPp": 0.3844571507010834,
+     "aumentoIngrosso": 0.017870747330370168,
+     "credito_uniforme": 6.741596464403503,
+     "credito_basso": 2.60528648711472,
+     "credito_alto": 18.248820768021247,
+     "credito_soglia": 2.60528648711472,
+     "credito_continua": 2.60528648711472
     },
     "FI": {
-     "deflusso": 1.5378907968561635,
-     "persiVista": 0.012646712253348272,
-     "persiClientela": 0.008737469799365741,
-     "effettoPp": 0.22652451614965868,
-     "aumentoIngrosso": 0.005390849616360755,
-     "credito_uniforme": 0.7689453984280817,
-     "credito_basso": 0.3228768521770692,
-     "credito_alto": 2.2616022593536664,
-     "credito_soglia": 0.3228768521770692,
-     "credito_continua": 0.3228768521770692
+     "deflusso": 1.5467844190520457,
+     "persiVista": 0.012719848187987612,
+     "persiClientela": 0.008787998585611386,
+     "effettoPp": 0.2278345073849652,
+     "aumentoIngrosso": 0.005422024898702478,
+     "credito_uniforme": 0.7733922095260228,
+     "credito_basso": 0.3247440489539332,
+     "credito_alto": 2.274681104804307,
+     "credito_soglia": 0.3247440489539332,
+     "credito_continua": 0.3247440489539332
     },
     "FR": {
-     "deflusso": 18.796036495490196,
-     "persiVista": 0.01696209480515666,
-     "persiClientela": 0.006581132359945573,
-     "effettoPp": 0.14052386452953228,
-     "aumentoIngrosso": 0.0033988540002803194,
-     "credito_uniforme": 9.398018247745098,
-     "credito_basso": 2.3829625001209216,
-     "credito_alto": 16.6915445870148,
-     "credito_soglia": 2.3829625001209216,
-     "credito_continua": 2.3829625001209216
+     "deflusso": 18.904733971092902,
+     "persiVista": 0.017060186596300857,
+     "persiClientela": 0.006619191047174927,
+     "effettoPp": 0.14133651401230818,
+     "aumentoIngrosso": 0.003418509572339954,
+     "credito_uniforme": 9.452366985546451,
+     "credito_basso": 2.3967431718216394,
+     "credito_alto": 16.788071786297152,
+     "credito_soglia": 2.3967431718216394,
+     "credito_continua": 2.3967431718216394
     },
     "GR": {
-     "deflusso": 2.830305290500798,
-     "persiVista": 0.016616598899200363,
-     "persiClientela": 0.012672063087086625,
-     "effettoPp": 0.7748826276641035,
-     "aumentoIngrosso": 0.05681632621701894,
-     "credito_uniforme": 1.415152645250399,
-     "credito_basso": 0.5214141323822961,
-     "credito_alto": 3.6522636166188494,
-     "credito_soglia": 0.5214141323822961,
-     "credito_continua": 2.891786538596759
+     "deflusso": 2.8466729454761563,
+     "persiVista": 0.016712692687583845,
+     "persiClientela": 0.012745345625592819,
+     "effettoPp": 0.7793637737576267,
+     "aumentoIngrosso": 0.057144895021101205,
+     "credito_uniforme": 1.4233364727380782,
+     "credito_basso": 0.524429470214138,
+     "credito_alto": 3.6733846564432477,
+     "credito_soglia": 0.524429470214138,
+     "credito_continua": 2.9085097396185695
     },
     "HR": {
-     "deflusso": 1.0571962149556264,
-     "persiVista": 0.02178483411889028,
-     "persiClientela": 0.016481350299409565,
-     "effettoPp": 1.059484701911756,
-     "aumentoIngrosso": 0.1509417782632248,
-     "credito_uniforme": 0.5285981074778132,
-     "credito_basso": 0.2866648155269401,
-     "credito_alto": 2.0079537758791792,
-     "credito_soglia": 2.0079537758791792,
-     "credito_continua": 1.8916066911820901
+     "deflusso": 1.063309980472627,
+     "persiVista": 0.0219108158106004,
+     "persiClientela": 0.016576661945165282,
+     "effettoPp": 1.0656117017484035,
+     "aumentoIngrosso": 0.15181467453921002,
+     "credito_uniforme": 0.5316549902363135,
+     "credito_basso": 0.2883225981025043,
+     "credito_alto": 2.019565772196453,
+     "credito_soglia": 2.019565772196453,
+     "credito_continua": 1.9025458523299208
     },
     "IE": {
-     "deflusso": 1.4844919302351014,
-     "persiVista": 0.00632649013298743,
-     "persiClientela": 0.005291080249621661,
-     "effettoPp": 0.06864581941381383,
-     "aumentoIngrosso": 0.005123753966189734,
-     "credito_uniforme": 0.7422459651175507,
-     "credito_basso": 0.06848238573080792,
-     "credito_alto": 0.47968727782872034,
-     "credito_soglia": 0.06848238573080792,
-     "credito_continua": 0.06848238573080792
+     "deflusso": 1.4930767467951174,
+     "persiVista": 0.006363076224265034,
+     "persiClientela": 0.005321678565733849,
+     "effettoPp": 0.06904279817488143,
+     "aumentoIngrosso": 0.005153384634435554,
+     "credito_uniforme": 0.7465383733975587,
+     "credito_basso": 0.06887841935491672,
+     "credito_alto": 0.4824613092683395,
+     "credito_soglia": 0.06887841935491672,
+     "credito_continua": 0.06887841935491672
     },
     "IT": {
-     "deflusso": 16.083938476692406,
-     "persiVista": 0.01239351047040842,
-     "persiClientela": 0.009135601192728982,
-     "effettoPp": 0.38246454869396806,
-     "aumentoIngrosso": 0.016725877661334425,
-     "credito_uniforme": 8.041969238346203,
-     "credito_basso": 2.824491120929623,
-     "credito_alto": 19.78424733004899,
-     "credito_soglia": 2.824491120929623,
-     "credito_continua": 2.824491120929623
+     "deflusso": 16.176951889950313,
+     "persiVista": 0.012465182139183503,
+     "persiClientela": 0.009188432372749356,
+     "effettoPp": 0.3846763411088497,
+     "aumentoIngrosso": 0.016822603408779262,
+     "credito_uniforme": 8.088475944975157,
+     "credito_basso": 2.840825152563419,
+     "credito_alto": 19.89865962872653,
+     "credito_soglia": 2.840825152563419,
+     "credito_continua": 2.840825152563419
     },
     "LT": {
-     "deflusso": 0.7887772244398392,
-     "persiVista": 0.0188951305411388,
-     "persiClientela": 0.014818840167577951,
-     "effettoPp": 0.7001892771010184,
-     "aumentoIngrosso": 0.14958794318980453,
-     "credito_uniforme": 0.3943886122199196,
-     "credito_basso": 0.15373171093108123,
-     "credito_alto": 1.07681917248551,
-     "credito_soglia": 1.07681917248551,
-     "credito_continua": 1.07681917248551
+     "deflusso": 0.7933387229839653,
+     "persiVista": 0.019004401077589297,
+     "persiClientela": 0.014904537517546505,
+     "effettoPp": 0.7042384715619476,
+     "aumentoIngrosso": 0.15045301023780872,
+     "credito_uniforme": 0.3966693614919827,
+     "credito_basso": 0.15462074138717247,
+     "credito_alto": 1.0830464175623034,
+     "credito_soglia": 1.0830464175623034,
+     "credito_continua": 1.0830464175623034
     },
     "LU": {
-     "deflusso": 0.1860903827227621,
-     "persiVista": 0.002136048195258923,
-     "persiClientela": 0.0013939145684915737,
-     "effettoPp": 0.010334186473831226,
-     "aumentoIngrosso": 0.0007204149383406067,
-     "credito_uniforme": 0.09304519136138105,
-     "credito_basso": 0.007707719524578311,
-     "credito_alto": 0.053988992316150564,
-     "credito_soglia": 0.007707719524578311,
-     "credito_continua": 0.007707719524578311
+     "deflusso": 0.18716654337188404,
+     "persiVista": 0.0021484009615799545,
+     "persiClientela": 0.001401975576185256,
+     "effettoPp": 0.01039394907231217,
+     "aumentoIngrosso": 0.0007245810977967715,
+     "credito_uniforme": 0.09358327168594202,
+     "credito_basso": 0.00775229326517391,
+     "credito_alto": 0.05430121064880319,
+     "credito_soglia": 0.00775229326517391,
+     "credito_continua": 0.00775229326517391
     },
     "LV": {
-     "deflusso": 0.5076934906962239,
-     "persiVista": 0.029525646449329684,
-     "persiClientela": 0.02213908471551648,
-     "effettoPp": 1.4955033895847294,
-     "aumentoIngrosso": 0.33936730661512293,
-     "credito_uniforme": 0.25384674534811197,
-     "credito_basso": 0.12879542512334577,
-     "credito_alto": 0.9021520820998075,
-     "credito_soglia": 0.12879542512334577,
-     "credito_continua": 0.6941725029824706
+     "deflusso": 0.5106294820597141,
+     "persiVista": 0.029696393257325628,
+     "persiClientela": 0.022267115038361856,
+     "effettoPp": 1.5041518854121425,
+     "aumentoIngrosso": 0.3413298676869747,
+     "credito_uniforme": 0.2553147410298571,
+     "credito_basso": 0.1295402490431889,
+     "credito_alto": 0.9073692274249671,
+     "credito_soglia": 0.1295402490431889,
+     "credito_continua": 0.6981869024397771
     },
     "MT": {
-     "deflusso": 0.15669594291642946,
-     "persiVista": 0.00699644391581385,
-     "persiClientela": 0.005765634252891036,
-     "effettoPp": 0.3202344735295892,
-     "aumentoIngrosso": 0.05214912123341538,
-     "credito_uniforme": 0.07834797145821473,
-     "credito_basso": 0.03214131107179147,
-     "credito_alto": 0.22513494308563228,
-     "credito_soglia": 0.03214131107179147,
-     "credito_continua": 0.10188129694268097
+     "deflusso": 0.1576021155255478,
+     "persiVista": 0.007036904349694543,
+     "persiClientela": 0.005798976914717008,
+     "effettoPp": 0.32208638943121987,
+     "aumentoIngrosso": 0.052450699591934304,
+     "credito_uniforme": 0.0788010577627739,
+     "credito_basso": 0.0323271842678189,
+     "credito_alto": 0.2264368984201646,
+     "credito_soglia": 0.0323271842678189,
+     "credito_continua": 0.10247047646419638
     },
     "NL": {
-     "deflusso": 4.923684501131062,
-     "persiVista": 0.013459713952174664,
-     "persiClientela": 0.004399564394780822,
-     "effettoPp": 0.15512573113296493,
-     "aumentoIngrosso": 0.007180942842650797,
-     "credito_uniforme": 2.461842250565531,
-     "credito_basso": 0.990084737645508,
-     "credito_alto": 6.935083343734636,
-     "credito_soglia": 0.990084737645508,
-     "credito_continua": 0.990084737645508
+     "deflusso": 4.952158167697176,
+     "persiVista": 0.013537551475489054,
+     "persiClientela": 0.004425007074868135,
+     "effettoPp": 0.15602282320762773,
+     "aumentoIngrosso": 0.0072224702337915165,
+     "credito_uniforme": 2.476079083848588,
+     "credito_basso": 0.9958103975015448,
+     "credito_alto": 6.975188929438259,
+     "credito_soglia": 0.9958103975015448,
+     "credito_continua": 0.9958103975015448
     },
     "PT": {
-     "deflusso": 3.107238116654262,
-     "persiVista": 0.022513926057921366,
-     "persiClientela": 0.010673707029140908,
-     "effettoPp": 0.6314227515608251,
-     "aumentoIngrosso": 0.036259730903330956,
-     "credito_uniforme": 1.553619058327131,
-     "credito_basso": 0.8325282405113701,
-     "credito_alto": 5.831473321858552,
-     "credito_soglia": 0.8325282405113701,
-     "credito_continua": 4.360503738001656
+     "deflusso": 3.125207274112424,
+     "persiVista": 0.02264412408818105,
+     "persiClientela": 0.010735433074930873,
+     "effettoPp": 0.6350742692171801,
+     "aumentoIngrosso": 0.03646942092048809,
+     "credito_uniforme": 1.562603637056212,
+     "credito_basso": 0.8373427511734057,
+     "credito_alto": 5.865196731008276,
+     "credito_soglia": 0.8373427511734057,
+     "credito_continua": 4.385720530317987
     },
     "SI": {
-     "deflusso": 0.5814463212250304,
-     "persiVista": 0.016249590403350403,
-     "persiClientela": 0.013678733950412077,
-     "effettoPp": 0.9499568039761664,
-     "aumentoIngrosso": 0.12336349449120652,
-     "credito_uniforme": 0.2907231606125152,
-     "credito_basso": 0.14777972563065206,
-     "credito_alto": 1.0351282822518915,
-     "credito_soglia": 1.0351282822518915,
-     "credito_continua": 1.0351282822518915
+     "deflusso": 0.5848088251939286,
+     "persiVista": 0.016343561781669763,
+     "persiClientela": 0.01375783806633607,
+     "effettoPp": 0.9554504039991607,
+     "aumentoIngrosso": 0.12407690555720122,
+     "credito_uniforme": 0.2924044125969643,
+     "credito_basso": 0.14863433575684365,
+     "credito_alto": 1.041114428918118,
+     "credito_soglia": 1.041114428918118,
+     "credito_continua": 1.041114428918118
     },
     "SK": {
-     "deflusso": 1.4788088542174778,
-     "persiVista": 0.02686259531326509,
-     "persiClientela": 0.01881697329053067,
-     "effettoPp": 1.0564305735565553,
-     "aumentoIngrosso": 0.06152172002447512,
-     "credito_uniforme": 0.7394044271087389,
-     "credito_basso": 0.5177108950789912,
-     "credito_alto": 3.626324160768716,
-     "credito_soglia": 3.626324160768716,
-     "credito_continua": 3.1753700687681703
+     "deflusso": 1.487360805549927,
+     "persiVista": 0.027017941697030073,
+     "persiClientela": 0.01892579184361525,
+     "effettoPp": 1.0625399113694858,
+     "aumentoIngrosso": 0.06187750012008205,
+     "credito_uniforme": 0.7436804027749635,
+     "credito_basso": 0.520704817090188,
+     "credito_alto": 3.6472951927246955,
+     "credito_soglia": 3.6472951927246955,
+     "credito_continua": 3.1937332332929005
     }
    },
    "totale": {
-    "deflusso": 97.88263210732863,
-    "credito_uniforme": 48.941316053664316,
-    "credito_basso": 17.436741303283355,
-    "credito_alto": 122.1362673148351,
-    "credito_soglia": 27.01550305605116,
-    "credito_continua": 34.619262472993
+    "deflusso": 98.44868735083533,
+    "credito_uniforme": 49.224343675417664,
+    "credito_basso": 17.537577975039078,
+    "credito_alto": 122.84258132629414,
+    "credito_soglia": 27.171733705264597,
+    "credito_continua": 34.81946566151867
    }
   },
   {
    "scenario": {
-    "importo": 547.5951446563842,
+    "importo": 550.7618872774004,
     "sostituzione": 0.5,
     "regola": "R2",
     "depositi": "T3"
    },
    "paesi": {
     "AT": {
-     "deflusso": 7.019997324516287,
-     "persiVista": 0.015850645596852196,
-     "persiClientela": 0.015850645596852196,
-     "effettoPp": 0.6385931772857494,
-     "aumentoIngrosso": 0.02049221419485209,
-     "credito_uniforme": 3.5099986622581434,
-     "credito_basso": 1.5752743857310951,
-     "credito_alto": 11.034064801640254,
-     "credito_soglia": 1.5752743857310951,
-     "credito_continua": 3.6322869962692756
+     "deflusso": 7.060593967755181,
+     "persiVista": 0.015942309877428812,
+     "persiClientela": 0.015942309877428812,
+     "effettoPp": 0.6422861615127551,
+     "aumentoIngrosso": 0.02061072066577881,
+     "credito_uniforme": 3.5302969838775904,
+     "credito_basso": 1.5843841972145771,
+     "credito_alto": 11.097874796362424,
+     "credito_soglia": 1.5843841972145771,
+     "credito_continua": 3.6532925113018586
     },
     "BE": {
-     "deflusso": 9.070367632662489,
-     "persiVista": 0.014601905145654922,
-     "persiClientela": 0.014601905145654924,
-     "effettoPp": 0.6145218869774397,
-     "aumentoIngrosso": 0.034447355532668554,
-     "credito_uniforme": 4.535183816331244,
-     "credito_basso": 1.6413197097796688,
-     "credito_alto": 11.496681595259401,
-     "credito_soglia": 1.6413197097796688,
-     "credito_continua": 3.035932259470135
+     "deflusso": 9.12282156701697,
+     "persiVista": 0.014686347960431518,
+     "persiClientela": 0.01468634796043152,
+     "effettoPp": 0.6180756669370117,
+     "aumentoIngrosso": 0.034646564583389876,
+     "credito_uniforme": 4.561410783508485,
+     "credito_basso": 1.6508114613599991,
+     "credito_alto": 11.56316690281414,
+     "credito_soglia": 1.6508114613599991,
+     "credito_continua": 3.053489055169292
     },
     "BG": {
-     "deflusso": 4.913472154765597,
-     "persiVista": 0.05679140721854947,
-     "persiClientela": 0.05679140721854947,
-     "effettoPp": 3.889017146571224,
-     "aumentoIngrosso": 0.5637819160507616,
-     "credito_uniforme": 2.4567360773827986,
-     "credito_basso": 1.3688597461291556,
-     "credito_alto": 9.588226203612159,
-     "credito_soglia": 9.588226203612159,
-     "credito_continua": 9.588226203612159
+     "deflusso": 4.941886763334555,
+     "persiVista": 0.05711983191606816,
+     "persiClientela": 0.057119831916068155,
+     "effettoPp": 3.9115073320158706,
+     "aumentoIngrosso": 0.5670422667677798,
+     "credito_uniforme": 2.4709433816672774,
+     "credito_basso": 1.3767758617897152,
+     "credito_alto": 9.64367491398737,
+     "credito_soglia": 9.64367491398737,
+     "credito_continua": 9.64367491398737
     },
     "CY": {
-     "deflusso": 0.7502727935180447,
-     "persiVista": 0.015999675719575304,
-     "persiClientela": 0.015999675719575304,
-     "effettoPp": 0.9831391271824891,
-     "aumentoIngrosso": 0.15892243031519693,
-     "credito_uniforme": 0.37513639675902233,
-     "credito_basso": 0.12057966670426612,
-     "credito_alto": 0.8446045134908798,
-     "credito_soglia": 0.12057966670426612,
-     "credito_continua": 0.18088442021796997
+     "deflusso": 0.7546116209452188,
+     "persiVista": 0.016092201841324268,
+     "persiClientela": 0.016092201841324268,
+     "effettoPp": 0.9888246205744934,
+     "aumentoIngrosso": 0.15984147870053353,
+     "credito_uniforme": 0.3773058104726094,
+     "credito_basso": 0.12127697889467996,
+     "credito_alto": 0.8494888612373388,
+     "credito_soglia": 0.12127697889467996,
+     "credito_continua": 0.18193047478688237
     },
     "DE": {
-     "deflusso": 63.79229220751146,
-     "persiVista": 0.01616088770157607,
-     "persiClientela": 0.01616088770157607,
-     "effettoPp": 0.5506919893079595,
-     "aumentoIngrosso": 0.02164365496507468,
-     "credito_uniforme": 31.89614610375573,
-     "credito_basso": 10.70531987890885,
-     "credito_alto": 74.98578935589443,
-     "credito_soglia": 10.70531987890885,
-     "credito_continua": 10.70531987890885
+     "deflusso": 64.16120302163604,
+     "persiVista": 0.016254346112187353,
+     "persiClientela": 0.01625434611218735,
+     "effettoPp": 0.5538766409810273,
+     "aumentoIngrosso": 0.021768820217764207,
+     "credito_uniforme": 32.08060151081802,
+     "credito_basso": 10.76722874180322,
+     "credito_alto": 75.41943216197313,
+     "credito_soglia": 10.76722874180322,
+     "credito_continua": 10.76722874180322
     },
     "EE": {
-     "deflusso": 1.0456821250742687,
-     "persiVista": 0.03514071059160093,
-     "persiClientela": 0.03514071059160093,
-     "effettoPp": 2.068773246298953,
-     "aumentoIngrosso": 0.179547068178961,
-     "credito_uniforme": 0.5228410625371344,
-     "credito_basso": 0.3342773461927759,
-     "credito_alto": 2.3414574203843195,
-     "credito_soglia": 0.3342773461927759,
-     "credito_continua": 1.4030344987573247
+     "deflusso": 1.0517293046115992,
+     "persiVista": 0.03534392931450076,
+     "persiClientela": 0.03534392931450076,
+     "effettoPp": 2.0807369616024993,
+     "aumentoIngrosso": 0.18058538884127734,
+     "credito_uniforme": 0.5258646523057996,
+     "credito_basso": 0.33621047202443965,
+     "credito_alto": 2.35499806821654,
+     "credito_soglia": 0.33621047202443965,
+     "credito_continua": 1.411148247006059
     },
     "ES": {
-     "deflusso": 37.498371897882706,
-     "persiVista": 0.024995931750732885,
-     "persiClientela": 0.02499593175073288,
-     "effettoPp": 1.0692213107021926,
-     "aumentoIngrosso": 0.04970068536626715,
-     "credito_uniforme": 18.749185948941353,
-     "credito_basso": 7.2456132690671335,
-     "credito_alto": 50.752152807592694,
-     "credito_soglia": 7.2456132690671335,
-     "credito_continua": 7.2456132690671335
+     "deflusso": 37.71522497568393,
+     "persiVista": 0.02514048321945843,
+     "persiClientela": 0.025140483219458432,
+     "effettoPp": 1.0754046173456877,
+     "aumentoIngrosso": 0.04998810442061585,
+     "credito_uniforme": 18.857612487841966,
+     "credito_basso": 7.2875146492719445,
+     "credito_alto": 51.04565249796153,
+     "credito_soglia": 7.2875146492719445,
+     "credito_continua": 7.2875146492719445
     },
     "FI": {
-     "deflusso": 4.3017924387585005,
-     "persiVista": 0.024440474963260825,
-     "persiClientela": 0.024440474963260822,
-     "effettoPp": 0.6336350102088357,
-     "aumentoIngrosso": 0.015079299626183934,
-     "credito_uniforme": 2.1508962193792502,
-     "credito_basso": 0.9031520340617325,
-     "credito_alto": 6.326160166024245,
-     "credito_soglia": 0.9031520340617325,
-     "credito_continua": 0.9031520340617325
+     "deflusso": 4.326669703642086,
+     "persiVista": 0.024581814225486397,
+     "persiClientela": 0.024581814225486394,
+     "effettoPp": 0.637299321356546,
+     "aumentoIngrosso": 0.015166503213153786,
+     "credito_uniforme": 2.163334851821043,
+     "credito_basso": 0.9083749621089041,
+     "credito_alto": 6.362744349102959,
+     "credito_soglia": 0.9083749621089041,
+     "credito_continua": 0.9083749621089041
     },
     "FR": {
-     "deflusso": 52.576325861511044,
-     "persiVista": 0.018408761846001608,
-     "persiClientela": 0.018408761846001608,
-     "effettoPp": 0.39307374693575464,
-     "aumentoIngrosso": 0.009507283916868028,
-     "credito_uniforme": 26.288162930755522,
-     "credito_basso": 6.665629370967613,
-     "credito_alto": 46.689635208433,
-     "credito_soglia": 6.665629370967613,
-     "credito_continua": 6.665629370967613
+     "deflusso": 52.88037474431581,
+     "persiVista": 0.018515219712377417,
+     "persiClientela": 0.018515219712377417,
+     "effettoPp": 0.39534689234212067,
+     "aumentoIngrosso": 0.009562264538013857,
+     "credito_uniforme": 26.440187372157904,
+     "credito_basso": 6.704176704396192,
+     "credito_alto": 46.95964136027174,
+     "credito_soglia": 6.704176704396192,
+     "credito_continua": 6.704176704396192
     },
     "GR": {
-     "deflusso": 7.91693787552671,
-     "persiVista": 0.03544633031352903,
-     "persiClientela": 0.03544633031352903,
-     "effettoPp": 2.1675038536058846,
-     "aumentoIngrosso": 0.15892678662103202,
-     "credito_uniforme": 3.958468937763355,
-     "credito_basso": 1.4585010696008285,
-     "credito_alto": 10.216122004528252,
-     "credito_soglia": 1.4585010696008285,
-     "credito_continua": 8.08891339467625
+     "deflusso": 7.96272152580743,
+     "persiVista": 0.035651316435224664,
+     "persiClientela": 0.035651316435224664,
+     "effettoPp": 2.1800385279933607,
+     "aumentoIngrosso": 0.15984586019888447,
+     "credito_uniforme": 3.981360762903715,
+     "credito_basso": 1.4669355810185678,
+     "credito_alto": 10.275201836204886,
+     "credito_soglia": 1.4669355810185678,
+     "credito_continua": 8.13569157935264
     },
     "HR": {
-     "deflusso": 2.9571922096660885,
-     "persiVista": 0.04610167915918761,
-     "persiClientela": 0.0461016791591876,
-     "effettoPp": 2.9635935717811357,
-     "aumentoIngrosso": 0.42221476437265687,
-     "credito_uniforme": 1.4785961048330443,
-     "credito_basso": 0.8018596238515808,
-     "credito_alto": 5.616653918543159,
-     "credito_soglia": 5.616653918543159,
-     "credito_continua": 5.291207527782071
+     "deflusso": 2.974293651671684,
+     "persiVista": 0.046368285161301495,
+     "persiClientela": 0.046368285161301495,
+     "effettoPp": 2.980732032862667,
+     "aumentoIngrosso": 0.4246564322775106,
+     "credito_uniforme": 1.487146825835842,
+     "credito_basso": 0.8064967779091029,
+     "credito_alto": 5.649135027122947,
+     "credito_soglia": 5.649135027122947,
+     "credito_continua": 5.321806579943836
     },
     "IE": {
-     "deflusso": 4.152424979678607,
-     "persiVista": 0.014800224474466191,
-     "persiClientela": 0.01480022447446619,
-     "effettoPp": 0.1920162780805982,
-     "aumentoIngrosso": 0.014332178926404855,
-     "credito_uniforme": 2.0762124898393033,
-     "credito_basso": 0.19155912092533697,
-     "credito_alto": 1.3417825953250926,
-     "credito_soglia": 0.19155912092533697,
-     "credito_continua": 0.19155912092533697
+     "deflusso": 4.176438452573755,
+     "persiVista": 0.014885814169884892,
+     "persiClientela": 0.014885814169884892,
+     "effettoPp": 0.1931267081814865,
+     "aumentoIngrosso": 0.014415061914505046,
+     "credito_uniforme": 2.0882192262868773,
+     "credito_basso": 0.1926669072864803,
+     "credito_alto": 1.349542123827523,
+     "credito_soglia": 0.1926669072864803,
+     "credito_continua": 0.1926669072864803
     },
     "IT": {
-     "deflusso": 44.99003769704171,
-     "persiVista": 0.025554129210430727,
-     "persiClientela": 0.025554129210430727,
-     "effettoPp": 1.0698309054376733,
-     "aumentoIngrosso": 0.04678567177995644,
-     "credito_uniforme": 22.495018848520854,
-     "credito_basso": 7.90067446413881,
-     "credito_alto": 55.340551972165045,
-     "credito_soglia": 7.90067446413881,
-     "credito_continua": 7.90067446413881
+     "deflusso": 45.250215076784094,
+     "persiVista": 0.025701908734963228,
+     "persiClientela": 0.02570190873496323,
+     "effettoPp": 1.076017737367412,
+     "aumentoIngrosso": 0.047056233311270665,
+     "credito_uniforme": 22.625107538392047,
+     "credito_basso": 7.946364063114461,
+     "credito_alto": 55.660586374060244,
+     "credito_soglia": 7.946364063114461,
+     "credito_continua": 7.946364063114461
     },
     "LT": {
-     "deflusso": 2.206369858572977,
-     "persiVista": 0.041451301168050216,
-     "persiClientela": 0.04145130116805022,
-     "effettoPp": 1.9585714044783735,
-     "aumentoIngrosso": 0.4184278131183344,
-     "credito_uniforme": 1.1031849292864886,
-     "credito_basso": 0.43001877183519244,
-     "credito_alto": 3.012081601358071,
-     "credito_soglia": 3.012081601358071,
-     "credito_continua": 3.012081601358071
+     "deflusso": 2.219129295060043,
+     "persiVista": 0.04169101403509513,
+     "persiClientela": 0.04169101403509512,
+     "effettoPp": 1.969897822550903,
+     "aumentoIngrosso": 0.4208475810847797,
+     "credito_uniforme": 1.1095646475300216,
+     "credito_basso": 0.43250557031376924,
+     "credito_alto": 3.029500468705744,
+     "credito_soglia": 3.029500468705744,
+     "credito_continua": 3.029500468705744
     },
     "LU": {
-     "deflusso": 0.5205325390846494,
-     "persiVista": 0.003899061730046361,
-     "persiClientela": 0.003899061730046361,
-     "effettoPp": 0.028906815311416027,
-     "aumentoIngrosso": 0.002015146680673026,
-     "credito_uniforme": 0.2602662695423247,
-     "credito_basso": 0.021560054614205067,
-     "credito_alto": 0.15101816032489673,
-     "credito_soglia": 0.021560054614205067,
-     "credito_continua": 0.021560054614205067
+     "deflusso": 0.5235427786626127,
+     "persiVista": 0.003921610003315401,
+     "persiClientela": 0.003921610003315401,
+     "effettoPp": 0.029073983419055018,
+     "aumentoIngrosso": 0.0020268002735574025,
+     "credito_uniforme": 0.26177138933130634,
+     "credito_basso": 0.021684736406080863,
+     "credito_alto": 0.15189149831833057,
+     "credito_soglia": 0.021684736406080863,
+     "credito_continua": 0.021684736406080863
     },
     "LV": {
-     "deflusso": 1.42012165229713,
-     "persiVista": 0.0619275096937524,
-     "persiClientela": 0.061927509693752394,
-     "effettoPp": 4.18322626457267,
-     "aumentoIngrosso": 0.9492791793430013,
-     "credito_uniforme": 0.710060826148565,
-     "credito_basso": 0.3602669234219462,
-     "credito_alto": 2.523502327551909,
-     "credito_soglia": 0.3602669234219462,
-     "credito_continua": 1.9417412670838339
+     "deflusso": 1.4283342155516479,
+     "persiVista": 0.062285636470942256,
+     "persiClientela": 0.06228563647094225,
+     "effettoPp": 4.207417861292706,
+     "aumentoIngrosso": 0.9547688606628663,
+     "credito_uniforme": 0.7141671077758239,
+     "credito_basso": 0.36235034697395485,
+     "credito_alto": 2.5380957410488585,
+     "credito_soglia": 0.36235034697395485,
+     "credito_continua": 1.9529703564749004
     },
     "MT": {
-     "deflusso": 0.4383103298361664,
-     "persiVista": 0.016127648259835068,
-     "persiClientela": 0.016127648259835068,
-     "effettoPp": 0.8957607651177323,
-     "aumentoIngrosso": 0.14587166778577731,
-     "credito_uniforme": 0.2191551649180832,
-     "credito_basso": 0.08990576523578035,
-     "credito_alto": 0.6297480925472233,
-     "credito_soglia": 0.08990576523578035,
-     "credito_continua": 0.28498264879071605
+     "deflusso": 0.4408450783931407,
+     "persiVista": 0.01622091444676086,
+     "persiClientela": 0.01622091444676086,
+     "effettoPp": 0.9009409494579577,
+     "aumentoIngrosso": 0.14671524361380225,
+     "credito_uniforme": 0.22042253919657034,
+     "credito_basso": 0.09042569025963329,
+     "credito_alto": 0.63338992565081,
+     "credito_soglia": 0.09042569025963329,
+     "credito_continua": 0.2866307033963535
     },
     "NL": {
-     "deflusso": 13.772544059107865,
-     "persiVista": 0.012306473831554747,
-     "persiClientela": 0.012306473831554747,
-     "effettoPp": 0.43391812904325855,
-     "aumentoIngrosso": 0.020086553406016217,
-     "credito_uniforme": 6.886272029553933,
-     "credito_basso": 2.7694677976098125,
-     "credito_alto": 19.398834527929047,
-     "credito_soglia": 2.7694677976098125,
-     "credito_continua": 2.7694677976098125
+     "deflusso": 13.852190678873221,
+     "persiVista": 0.012377642167463315,
+     "persiClientela": 0.012377642167463315,
+     "effettoPp": 0.43642747750385386,
+     "aumentoIngrosso": 0.020202713940675573,
+     "credito_uniforme": 6.9260953394366105,
+     "credito_basso": 2.785483629374951,
+     "credito_alto": 19.511017984442685,
+     "credito_soglia": 2.785483629374951,
+     "credito_continua": 2.785483629374951
     },
     "PT": {
-     "deflusso": 8.691575151480453,
-     "persiVista": 0.029856523158436107,
-     "persiClientela": 0.029856523158436107,
-     "effettoPp": 1.766217486883427,
-     "aumentoIngrosso": 0.10142582070861807,
-     "credito_uniforme": 4.345787575740227,
-     "credito_basso": 2.3287503231087276,
-     "credito_alto": 16.311813487716236,
-     "credito_soglia": 2.3287503231087276,
-     "credito_continua": 12.197213253151489
+     "deflusso": 8.7418385289858,
+     "persiVista": 0.03002918342638006,
+     "persiClientela": 0.03002918342638006,
+     "effettoPp": 1.7764315222858185,
+     "aumentoIngrosso": 0.1020123662111555,
+     "credito_uniforme": 4.3709192644929,
+     "credito_basso": 2.342217485799736,
+     "credito_alto": 16.40614470212105,
+     "credito_soglia": 2.342217485799736,
+     "credito_continua": 12.267749735155206
     },
     "SI": {
-     "deflusso": 1.6264232761539317,
-     "persiVista": 0.03826219286828554,
-     "persiClientela": 0.03826219286828554,
-     "effettoPp": 2.6572218293039627,
-     "aumentoIngrosso": 0.34507271186351485,
-     "credito_uniforme": 0.8132116380769658,
-     "credito_basso": 0.4133698619039219,
-     "credito_alto": 2.895463726578718,
-     "credito_soglia": 2.895463726578718,
-     "credito_continua": 2.895463726578718
+     "deflusso": 1.6358288816613389,
+     "persiVista": 0.038483463122618376,
+     "persiClientela": 0.038483463122618376,
+     "effettoPp": 2.6725885426549953,
+     "aumentoIngrosso": 0.34706826729287055,
+     "credito_uniforme": 0.8179144408306694,
+     "credito_basso": 0.4157603797394228,
+     "credito_alto": 2.9122081927779524,
+     "credito_soglia": 2.9122081927779524,
+     "credito_continua": 2.9122081927779524
     },
     "SK": {
-     "deflusso": 4.136528263545393,
-     "persiVista": 0.05263489032316272,
-     "persiClientela": 0.05263489032316272,
-     "effettoPp": 2.9550505554029525,
-     "aumentoIngrosso": 0.17208872734118916,
-     "credito_uniforme": 2.0682641317726964,
-     "credito_basso": 1.448142363857318,
-     "credito_alto": 10.14356408606634,
-     "credito_soglia": 10.14356408606634,
-     "credito_continua": 8.882154038512365
+     "deflusso": 4.1604498057340615,
+     "persiVista": 0.05293927788423847,
+     "persiClientela": 0.05293927788423847,
+     "effettoPp": 2.972139612222338,
+     "aumentoIngrosso": 0.17308391641980994,
+     "credito_uniforme": 2.0802249028670308,
+     "credito_basso": 1.4565169708816446,
+     "credito_alto": 10.202224315313833,
+     "credito_soglia": 10.202224315313833,
+     "credito_continua": 8.933519533686434
     }
    },
    "totale": {
-    "deflusso": 273.79757232819213,
-    "credito_uniforme": 136.89878616409607,
-    "credito_basso": 48.77410154764575,
-    "credito_alto": 341.63990857296545,
-    "credito_soglia": 75.56784071622702,
-    "credito_continua": 96.83709782655386
+    "deflusso": 275.3809436387002,
+    "credito_uniforme": 137.6904718193501,
+    "credito_basso": 49.05616216794148,
+    "credito_alto": 343.615612101522,
+    "credito_soglia": 76.00484952521566,
+    "credito_continua": 97.39710674550678
    }
   },
   {
@@ -1893,542 +1893,542 @@
   },
   {
    "scenario": {
-    "importo": 130.51017614310487,
+    "importo": 131.26491646778044,
     "sostituzione": 0.75,
     "regola": "R3",
     "depositi": "T2"
    },
    "paesi": {
     "AT": {
-     "deflusso": 3.6758272695066485,
-     "persiVista": 0.013076675285867022,
-     "persiClientela": 0.008299751784906767,
-     "effettoPp": 0.3343816395755672,
-     "aumentoIngrosso": 0.010730180692084363,
-     "credito_uniforme": 1.8379136347533243,
-     "credito_basso": 0.8248488249138591,
-     "credito_alto": 5.777682585394356,
-     "credito_soglia": 0.8248488249138591,
-     "credito_continua": 1.901946535639313
+     "deflusso": 3.69708457793137,
+     "persiVista": 0.01315229769664448,
+     "persiClientela": 0.008347749247955154,
+     "effettoPp": 0.33631536853584454,
+     "aumentoIngrosso": 0.010792233325056763,
+     "credito_uniforme": 1.848542288965685,
+     "credito_basso": 0.8296189255169042,
+     "credito_alto": 5.811094922724982,
+     "credito_soglia": 0.8296189255169042,
+     "credito_continua": 1.9129454921057423
     },
     "BE": {
-     "deflusso": 4.227405008461919,
-     "persiVista": 0.020584034943551096,
-     "persiClientela": 0.006805475747591941,
-     "effettoPp": 0.2864087772432812,
-     "aumentoIngrosso": 0.016054798350474988,
-     "credito_uniforme": 2.1137025042309596,
-     "credito_basso": 0.7649660347419814,
-     "credito_alto": 5.358231476911521,
-     "credito_soglia": 0.7649660347419814,
-     "credito_continua": 1.4149498409325085
+     "deflusso": 4.2518520908497575,
+     "persiVista": 0.02070307241385069,
+     "persiClientela": 0.006844831812590868,
+     "effettoPp": 0.2880650791494981,
+     "aumentoIngrosso": 0.01614764324638833,
+     "credito_uniforme": 2.1259260454248787,
+     "credito_basso": 0.7693898331804563,
+     "credito_alto": 5.389218128558797,
+     "credito_soglia": 0.7693898331804563,
+     "credito_continua": 1.4231324956028546
     },
     "BG": {
-     "deflusso": 2.1473281213479636,
-     "persiVista": 0.03274313393338444,
-     "persiClientela": 0.02481947224490433,
-     "effettoPp": 1.6996119282241455,
-     "aumentoIngrosso": 0.2463888518161331,
-     "credito_uniforme": 1.0736640606739818,
-     "credito_basso": 0.5982309321104918,
-     "credito_alto": 4.190329590225191,
-     "credito_soglia": 4.190329590225191,
-     "credito_continua": 4.190329590225191
+     "deflusso": 2.159746119479497,
+     "persiVista": 0.03293248747090999,
+     "persiClientela": 0.02496300324834008,
+     "effettoPp": 1.709440783693039,
+     "aumentoIngrosso": 0.247813718500952,
+     "credito_uniforme": 1.0798730597397486,
+     "credito_basso": 0.6016905014810593,
+     "credito_alto": 4.2145622654761725,
+     "credito_soglia": 4.2145622654761725,
+     "credito_continua": 4.2145622654761725
     },
     "CY": {
-     "deflusso": 0.3939631163866583,
-     "persiVista": 0.01273230936547923,
-     "persiClientela": 0.008401320375891036,
-     "effettoPp": 0.5162396367464139,
-     "aumentoIngrosso": 0.0834490820560598,
-     "credito_uniforme": 0.19698155819332916,
-     "credito_basso": 0.06331555892481493,
-     "credito_alto": 0.44349605786565377,
-     "credito_soglia": 0.06331555892481493,
-     "credito_continua": 0.09498117286209634
+     "deflusso": 0.39624140501639576,
+     "persiVista": 0.012805940308202306,
+     "persiClientela": 0.008449905210082438,
+     "effettoPp": 0.5192250504709435,
+     "aumentoIngrosso": 0.0839316680822698,
+     "credito_uniforme": 0.19812070250819788,
+     "credito_basso": 0.0636817127904532,
+     "credito_alto": 0.4460607954868707,
+     "credito_soglia": 0.0636817127904532,
+     "credito_continua": 0.09553044896732052
     },
     "DE": {
-     "deflusso": 15.193636115394664,
-     "persiVista": 0.005881028107371652,
-     "persiClientela": 0.0038490958475166895,
-     "effettoPp": 0.1311602610232391,
-     "aumentoIngrosso": 0.0051549459404404115,
-     "credito_uniforme": 7.596818057697332,
-     "credito_basso": 2.549723941725515,
-     "credito_alto": 17.859630965963976,
-     "credito_soglia": 2.549723941725515,
-     "credito_continua": 2.549723941725515
+     "deflusso": 15.281500910260634,
+     "persiVista": 0.005915038091836901,
+     "persiClientela": 0.003871355168096234,
+     "effettoPp": 0.13191876078865716,
+     "aumentoIngrosso": 0.005184756991867596,
+     "credito_uniforme": 7.640750455130317,
+     "credito_basso": 2.564468994812417,
+     "credito_alto": 17.962913208561353,
+     "credito_soglia": 2.564468994812417,
+     "credito_continua": 2.564468994812417
     },
     "EE": {
-     "deflusso": 0.305163359531305,
-     "persiVista": 0.01735361726080779,
-     "persiClientela": 0.01025517893374013,
-     "effettoPp": 0.6037339443898726,
-     "aumentoIngrosso": 0.05239755486457847,
-     "credito_uniforme": 0.1525816797656525,
-     "credito_basso": 0.09755277969598217,
-     "credito_alto": 0.6833118741063239,
-     "credito_soglia": 0.09755277969598217,
-     "credito_continua": 0.40945016741937357
+     "deflusso": 0.3069281191834504,
+     "persiVista": 0.017453973226241138,
+     "persiClientela": 0.010314484631631227,
+     "effettoPp": 0.6072253376794414,
+     "aumentoIngrosso": 0.0527005699147408,
+     "credito_uniforme": 0.1534640595917252,
+     "credito_basso": 0.09811692740305458,
+     "credito_alto": 0.6872634665488334,
+     "credito_soglia": 0.09811692740305458,
+     "credito_continua": 0.41181801766239
     },
     "ES": {
-     "deflusso": 14.481307729045483,
-     "persiVista": 0.011752762809635001,
-     "persiClientela": 0.009653053221679201,
-     "effettoPp": 0.41291720272276866,
-     "aumentoIngrosso": 0.019193657823155272,
-     "credito_uniforme": 7.240653864522741,
-     "credito_basso": 2.798146962773626,
-     "credito_alto": 19.599718748316853,
-     "credito_soglia": 2.798146962773626,
-     "credito_continua": 2.798146962773626
+     "deflusso": 14.56505312898397,
+     "persiVista": 0.011820729034805464,
+     "persiClientela": 0.009708876826687996,
+     "effettoPp": 0.4153051028303081,
+     "aumentoIngrosso": 0.01930465474282287,
+     "credito_uniforme": 7.282526564491985,
+     "credito_basso": 2.8143286461456416,
+     "credito_alto": 19.71306391824011,
+     "credito_soglia": 2.8143286461456416,
+     "credito_continua": 2.8143286461456416
     },
     "FI": {
-     "deflusso": 1.920099125317566,
-     "persiVista": 0.0157897694592083,
-     "persiClientela": 0.010908972310353138,
-     "effettoPp": 0.2828221133848327,
-     "aumentoIngrosso": 0.006730624602379314,
-     "credito_uniforme": 0.960049562658783,
-     "credito_basso": 0.4031206654710629,
-     "credito_alto": 2.8236728699322295,
-     "credito_soglia": 0.4031206654710629,
-     "credito_continua": 0.4031206654710629
+     "deflusso": 1.9312030582067718,
+     "persiVista": 0.0158810816930921,
+     "persiClientela": 0.010972058895221161,
+     "effettoPp": 0.2844576736146146,
+     "aumentoIngrosso": 0.006769547803219217,
+     "credito_uniforme": 0.9656015291033859,
+     "credito_basso": 0.40545191220547416,
+     "credito_alto": 2.8400021696206563,
+     "credito_soglia": 0.40545191220547416,
+     "credito_continua": 0.40545191220547416
     },
     "FR": {
-     "deflusso": 18.999826604391522,
-     "persiVista": 0.017146000978586727,
-     "persiClientela": 0.006652486215884784,
-     "effettoPp": 0.1420474502952111,
-     "aumentoIngrosso": 0.003435705004853705,
-     "credito_uniforme": 9.499913302195761,
-     "credito_basso": 2.4087990208961356,
-     "credito_alto": 16.872517404871115,
-     "credito_soglia": 2.4087990208961356,
-     "credito_continua": 2.4087990208961356
+     "deflusso": 19.10970259815659,
+     "persiVista": 0.017245156299098105,
+     "persiClientela": 0.006690957542449934,
+     "effettoPp": 0.1428689106741902,
+     "aumentoIngrosso": 0.0034555736862660223,
+     "credito_uniforme": 9.554851299078296,
+     "credito_basso": 2.422729105191753,
+     "credito_alto": 16.970091169925908,
+     "credito_soglia": 2.422729105191753,
+     "credito_continua": 2.422729105191753
     },
     "GR": {
-     "deflusso": 4.453649546424115,
-     "persiVista": 0.02614718221349213,
-     "persiClientela": 0.01994022631038332,
-     "effettoPp": 1.219322761686082,
-     "aumentoIngrosso": 0.08940378493273342,
-     "credito_uniforme": 2.2268247732120576,
-     "credito_basso": 0.8204753819234264,
-     "credito_alto": 5.747048650252753,
-     "credito_soglia": 0.8204753819234264,
-     "credito_continua": 4.550393856522097
+     "deflusso": 4.479405000933452,
+     "persiVista": 0.026298391363432466,
+     "persiClientela": 0.020055540635475495,
+     "effettoPp": 1.2263741049930603,
+     "aumentoIngrosso": 0.08992080700458602,
+     "credito_uniforme": 2.239702500466726,
+     "credito_basso": 0.8252201909064607,
+     "credito_alto": 5.7802838315420795,
+     "credito_soglia": 0.8252201909064607,
+     "credito_continua": 4.576708783358969
     },
     "HR": {
-     "deflusso": 1.5134310207558723,
-     "persiVista": 0.031186115946256306,
-     "persiClientela": 0.023593904758841256,
-     "effettoPp": 1.5167071081093886,
-     "aumentoIngrosso": 0.21608095670415084,
-     "credito_uniforme": 0.7567155103779362,
-     "credito_basso": 0.41037549911767374,
-     "credito_alto": 2.8744896071984,
-     "credito_soglia": 2.8744896071984,
-     "credito_continua": 2.7079327422908994
+     "deflusso": 1.522183192071057,
+     "persiVista": 0.03136646524904813,
+     "persiClientela": 0.023730348305730096,
+     "effettoPp": 1.5254782250371368,
+     "aumentoIngrosso": 0.21733055283710123,
+     "credito_uniforme": 0.7610915960355285,
+     "credito_basso": 0.41274870055373153,
+     "credito_alto": 2.8911127800691077,
+     "credito_soglia": 2.8911127800691077,
+     "credito_continua": 2.723592716842425
     },
     "IE": {
-     "deflusso": 2.058877432217303,
-     "persiVista": 0.008774360772638488,
-     "persiClientela": 0.007338325992968842,
-     "effettoPp": 0.09520653196463152,
-     "aumentoIngrosso": 0.007106257160691505,
-     "credito_uniforme": 1.0294387161086516,
-     "credito_basso": 0.09497986187316683,
-     "credito_alto": 0.665289780785062,
-     "credito_soglia": 0.09497986187316683,
-     "credito_continua": 0.09497986187316683
+     "deflusso": 2.0707839200298324,
+     "persiVista": 0.008825102899375796,
+     "persiClientela": 0.007380763530838958,
+     "effettoPp": 0.09575711132150429,
+     "aumentoIngrosso": 0.007147352644547166,
+     "credito_uniforme": 1.0353919600149162,
+     "credito_basso": 0.09552913039694226,
+     "credito_alto": 0.6691371514652034,
+     "credito_soglia": 0.09552913039694226,
+     "credito_continua": 0.09552913039694226
     },
     "IT": {
-     "deflusso": 16.356778168826274,
-     "persiVista": 0.012603747632537847,
-     "persiClientela": 0.00929057285097637,
-     "effettoPp": 0.38895248135231536,
-     "aumentoIngrosso": 0.017009606880915826,
-     "credito_uniforme": 8.178389084413137,
-     "credito_basso": 2.8724043412510034,
-     "credito_alto": 20.11985716581485,
-     "credito_soglia": 2.8724043412510034,
-     "credito_continua": 2.8724043412510034
+     "deflusso": 16.4513694139737,
+     "persiVista": 0.012676635102782927,
+     "persiClientela": 0.009344300232067936,
+     "effettoPp": 0.3912017934805691,
+     "aumentoIngrosso": 0.017107973434385415,
+     "credito_uniforme": 8.22568470698685,
+     "credito_basso": 2.889015455029121,
+     "credito_alto": 20.236210296111008,
+     "credito_soglia": 2.889015455029121,
+     "credito_continua": 2.889015455029121
     },
     "LT": {
-     "deflusso": 1.163757451562966,
-     "persiVista": 0.027877768632482116,
-     "persiClientela": 0.021863632891766852,
-     "effettoPp": 1.0330552955677361,
-     "aumentoIngrosso": 0.2207012045444654,
-     "credito_uniforme": 0.581878725781483,
-     "credito_basso": 0.22681489601151006,
-     "credito_alto": 1.5887329110647495,
-     "credito_soglia": 1.5887329110647495,
-     "credito_continua": 1.5887329110647492
+     "deflusso": 1.170487460691704,
+     "persiVista": 0.028038985763365765,
+     "persiClientela": 0.021990070276766062,
+     "effettoPp": 1.0390294541523488,
+     "aumentoIngrosso": 0.2219775195698282,
+     "credito_uniforme": 0.585243730345852,
+     "credito_basso": 0.2281265665135044,
+     "credito_alto": 1.5979205531977665,
+     "credito_soglia": 1.5979205531977665,
+     "credito_continua": 1.5979205531977665
     },
     "LU": {
-     "deflusso": 0.24626051379683875,
-     "persiVista": 0.0028267141931936635,
-     "persiClientela": 0.0018446204086593363,
-     "effettoPp": 0.01367562382043902,
-     "aumentoIngrosso": 0.0009533526142884083,
-     "credito_uniforme": 0.12313025689841937,
-     "credito_basso": 0.010199919751642323,
-     "credito_alto": 0.07144569640095949,
-     "credito_soglia": 0.010199919751642323,
-     "credito_continua": 0.010199919751642323
+     "deflusso": 0.2476846383029156,
+     "persiVista": 0.0028430610808539538,
+     "persiClientela": 0.0018552878481439647,
+     "effettoPp": 0.013754709950481949,
+     "aumentoIngrosso": 0.0009588658522818148,
+     "credito_uniforme": 0.1238423191514578,
+     "credito_basso": 0.010258905885693495,
+     "credito_alto": 0.07185886685012972,
+     "credito_soglia": 0.010258905885693495,
+     "credito_continua": 0.010258905885693495
     },
     "LV": {
-     "deflusso": 0.4372177796480222,
-     "persiVista": 0.02542702993009725,
-     "persiClientela": 0.01906583724263135,
-     "effettoPp": 1.287904382137452,
-     "aumentoIngrosso": 0.2922578740962715,
-     "credito_uniforme": 0.2186088898240111,
-     "credito_basso": 0.11091662751876043,
-     "credito_alto": 0.7769194158853764,
-     "credito_soglia": 0.11091662751876043,
-     "credito_continua": 0.597810620007154
+     "deflusso": 0.43974620998745917,
+     "persiVista": 0.025574074439514927,
+     "persiClientela": 0.019176094975905247,
+     "effettoPp": 1.2953523329429104,
+     "aumentoIngrosso": 0.2939480013285155,
+     "credito_uniforme": 0.21987310499372958,
+     "credito_basso": 0.11155805835533857,
+     "credito_alto": 0.7814123407248091,
+     "credito_soglia": 0.11155805835533857,
+     "credito_continua": 0.601267758712905
     },
     "MT": {
-     "deflusso": 0.19120924170095985,
-     "persiVista": 0.008537456113075884,
-     "persiClientela": 0.007035552630793638,
-     "effettoPp": 0.3907681954647388,
-     "aumentoIngrosso": 0.06363530376616588,
-     "credito_uniforme": 0.09560462085047992,
-     "credito_basso": 0.039220643514616085,
-     "credito_alto": 0.27472237600147187,
-     "credito_soglia": 0.039220643514616085,
-     "credito_continua": 0.1243213140643338
+     "deflusso": 0.19231500471061294,
+     "persiVista": 0.008586828220210434,
+     "persiClientela": 0.0070762392303658815,
+     "effettoPp": 0.39302800786737135,
+     "aumentoIngrosso": 0.064003306716163,
+     "credito_uniforme": 0.09615750235530647,
+     "credito_basso": 0.03944745648886071,
+     "credito_alto": 0.2763110954514529,
+     "credito_soglia": 0.03944745648886071,
+     "credito_continua": 0.12504026420074404
     },
     "NL": {
-     "deflusso": 3.0427483618543767,
-     "persiVista": 0.008317860855950446,
-     "persiClientela": 0.0027188515738603885,
-     "effettoPp": 0.09586490852081656,
-     "aumentoIngrosso": 0.0044376933708945646,
-     "credito_uniforme": 1.5213741809271883,
-     "credito_basso": 0.6118545395985151,
-     "credito_alto": 4.2857566277093255,
-     "credito_soglia": 0.6118545395985151,
-     "credito_continua": 0.6118545395985151
+     "deflusso": 3.060344575072371,
+     "persiVista": 0.008365963043753354,
+     "persiClientela": 0.0027345746920128767,
+     "effettoPp": 0.09641929526919288,
+     "aumentoIngrosso": 0.004463356550843745,
+     "credito_uniforme": 1.5301722875361854,
+     "credito_basso": 0.6153928942886847,
+     "credito_alto": 4.31054115750056,
+     "credito_soglia": 0.6153928942886847,
+     "credito_continua": 0.6153928942886847
     },
     "PT": {
-     "deflusso": 4.30837862529161,
-     "persiVista": 0.031216956717751633,
-     "persiClientela": 0.014799757691725157,
-     "effettoPp": 0.8755068598594208,
-     "aumentoIngrosso": 0.05027636882587817,
-     "credito_uniforme": 2.154189312645805,
-     "credito_basso": 1.1543521100445882,
-     "credito_alto": 8.08569992727377,
-     "credito_soglia": 1.1543521100445882,
-     "credito_continua": 6.04610924396718
+     "deflusso": 4.333293978090708,
+     "persiVista": 0.03139748437271936,
+     "persiClientela": 0.014885344687739357,
+     "effettoPp": 0.8805699158692559,
+     "aumentoIngrosso": 0.05056711705756813,
+     "credito_uniforme": 2.166646989045354,
+     "credito_basso": 1.1610277280850516,
+     "credito_alto": 8.132459528468763,
+     "credito_soglia": 1.1610277280850516,
+     "credito_continua": 6.081073892615054
     },
     "SI": {
-     "deflusso": 0.9929334912648866,
-     "persiVista": 0.02774935869716968,
-     "persiClientela": 0.02335911770643001,
-     "effettoPp": 1.6222373269738786,
-     "aumentoIngrosso": 0.2106673321480759,
-     "credito_uniforme": 0.4964667456324433,
-     "credito_basso": 0.25236282964084844,
-     "credito_alto": 1.7676843101146957,
-     "credito_soglia": 1.7676843101146957,
-     "credito_continua": 1.7676843101146957
+     "deflusso": 0.9986756254625816,
+     "persiVista": 0.027909833233420986,
+     "persiClientela": 0.02349420347983786,
+     "effettoPp": 1.6316187251379466,
+     "aumentoIngrosso": 0.21188562129121238,
+     "credito_uniforme": 0.4993378127312908,
+     "credito_basso": 0.25382224383833085,
+     "credito_alto": 1.777906828155565,
+     "credito_soglia": 1.777906828155565,
+     "credito_continua": 1.777906828155565
     },
     "SK": {
-     "deflusso": 1.7728340246017076,
-     "persiVista": 0.032203568990437734,
-     "persiClientela": 0.022558270728725568,
-     "effettoPp": 1.2664760966836406,
-     "aumentoIngrosso": 0.07375381760824233,
-     "credito_uniforme": 0.8864170123008538,
-     "credito_basso": 0.6206451138600391,
-     "credito_alto": 4.347330514089934,
-     "credito_soglia": 4.347330514089934,
-     "credito_continua": 3.8067151698201833
+     "deflusso": 1.7830863234405097,
+     "persiVista": 0.032389802223997274,
+     "persiClientela": 0.02268872520420838,
+     "effettoPp": 1.2738001277182536,
+     "aumentoIngrosso": 0.07418033592193055,
+     "credito_uniforme": 0.8915431617202548,
+     "credito_basso": 0.6242343044395492,
+     "credito_alto": 4.372471125654801,
+     "credito_soglia": 4.372471125654801,
+     "credito_continua": 3.8287294029483894
     }
    },
    "totale": {
-    "deflusso": 97.88263210732867,
-    "credito_uniforme": 48.94131605366434,
-    "credito_basso": 17.733306485359257,
-    "credito_alto": 124.21356855617857,
-    "credito_soglia": 30.393444147311666,
-    "credito_continua": 40.95058672827044
+    "deflusso": 98.44868735083536,
+    "credito_uniforme": 49.22434367541768,
+    "credito_basso": 17.835858193508482,
+    "credito_alto": 124.93189560033493,
+    "credito_soglia": 30.569209429235723,
+    "credito_continua": 41.187403963802026
    }
   },
   {
    "scenario": {
-    "importo": 547.5951446563842,
+    "importo": 550.7618872774004,
     "sostituzione": 0.5,
     "regola": "R3",
     "depositi": "T3"
    },
    "paesi": {
     "AT": {
-     "deflusso": 10.28203432029832,
-     "persiVista": 0.023216088908830125,
-     "persiClientela": 0.023216088908830125,
-     "effettoPp": 0.9353332575540345,
-     "aumentoIngrosso": 0.030014491446389836,
-     "credito_uniforme": 5.14101716014916,
-     "credito_basso": 2.3072694403184877,
-     "credito_alto": 16.161349889214986,
-     "credito_soglia": 2.3072694403184877,
-     "credito_continua": 5.320130169620458
+     "deflusso": 10.341495322884953,
+     "persiVista": 0.02335034754672771,
+     "persiClientela": 0.023350347546727705,
+     "effettoPp": 0.9407422896107539,
+     "aumentoIngrosso": 0.030188065244914023,
+     "credito_uniforme": 5.170747661442476,
+     "credito_basso": 2.3206123790682636,
+     "credito_alto": 16.254810972657292,
+     "credito_soglia": 2.3206123790682636,
+     "credito_continua": 5.350896481414663
     },
     "BE": {
-     "deflusso": 11.824909114578798,
-     "persiVista": 0.01903629579745998,
-     "persiClientela": 0.019036295797459978,
-     "effettoPp": 0.801143432848339,
-     "aumentoIngrosso": 0.0449085268544755,
-     "credito_uniforme": 5.912454557289399,
-     "credito_basso": 2.1397651321454023,
-     "credito_alto": 14.98806007527698,
-     "credito_soglia": 2.1397651321454023,
-     "credito_continua": 3.9579016529580655
+     "deflusso": 11.893292561817502,
+     "persiVista": 0.019146382692561865,
+     "persiClientela": 0.019146382692561865,
+     "effettoPp": 0.8057764451734212,
+     "aumentoIngrosso": 0.04516823285703029,
+     "credito_uniforme": 5.946646280908751,
+     "credito_basso": 2.152139393511766,
+     "credito_alto": 15.074736023940691,
+     "credito_soglia": 2.152139393511766,
+     "credito_continua": 3.980790197490502
     },
     "BG": {
-     "deflusso": 6.006512227546753,
-     "persiVista": 0.06942509718854359,
-     "persiClientela": 0.0694250971885436,
-     "effettoPp": 4.754159239787821,
-     "aumentoIngrosso": 0.6891995854996732,
-     "credito_uniforme": 3.0032561137733764,
-     "credito_basso": 1.673373236672705,
-     "credito_alto": 11.721201650979559,
-     "credito_soglia": 11.721201650979559,
-     "credito_continua": 11.721201650979559
+     "deflusso": 6.041247886655935,
+     "persiVista": 0.06982658251283937,
+     "persiClientela": 0.06982658251283937,
+     "effettoPp": 4.781652541798709,
+     "aumentoIngrosso": 0.6931852265760894,
+     "credito_uniforme": 3.0206239433279674,
+     "credito_basso": 1.683050353793173,
+     "credito_alto": 11.788985357975308,
+     "credito_soglia": 11.788985357975308,
+     "credito_continua": 11.788985357975308
     },
     "CY": {
-     "deflusso": 1.1019947311514922,
-     "persiVista": 0.023500196855639265,
-     "persiClientela": 0.023500196855639265,
-     "effettoPp": 1.4440269559340255,
-     "aumentoIngrosso": 0.2334240057512163,
-     "credito_uniforme": 0.5509973655757461,
-     "credito_basso": 0.17710645853095094,
-     "credito_alto": 1.240548413610221,
-     "credito_soglia": 0.17710645853095094,
-     "credito_continua": 0.26568160241145844
+     "deflusso": 1.1083675664794288,
+     "persiVista": 0.02363609848974109,
+     "persiClientela": 0.023636098489741086,
+     "effettoPp": 1.4523777635550867,
+     "aumentoIngrosso": 0.23477389673362187,
+     "credito_uniforme": 0.5541837832397144,
+     "credito_basso": 0.17813066514812087,
+     "credito_alto": 1.2477225048583795,
+     "credito_soglia": 0.17813066514812087,
+     "credito_continua": 0.26721803906942804
     },
     "DE": {
-     "deflusso": 42.499681441663405,
-     "persiVista": 0.010766701671375358,
-     "persiClientela": 0.010766701671375358,
-     "effettoPp": 0.3668818490160536,
-     "aumentoIngrosso": 0.014419429204029126,
-     "credito_uniforme": 21.249840720831703,
-     "credito_basso": 7.132094941889554,
-     "credito_alto": 49.95700969500416,
-     "credito_soglia": 7.132094941889554,
-     "credito_continua": 7.132094941889554
+     "deflusso": 42.74545709163814,
+     "persiVista": 0.01082896550516429,
+     "persiClientela": 0.01082896550516429,
+     "effettoPp": 0.3690035266815585,
+     "aumentoIngrosso": 0.0145028167604688,
+     "credito_uniforme": 21.37272854581907,
+     "credito_basso": 7.173339845629138,
+     "credito_alto": 50.24591107289889,
+     "credito_soglia": 7.173339845629138,
+     "credito_continua": 7.173339845629138
     },
     "EE": {
-     "deflusso": 0.8536038028847694,
-     "persiVista": 0.028685815199273094,
-     "persiClientela": 0.028685815199273094,
-     "effettoPp": 1.68876627801363,
-     "aumentoIngrosso": 0.14656658703378597,
-     "credito_uniforme": 0.4268019014423847,
-     "credito_basso": 0.2728749082405096,
-     "credito_alto": 1.9113618856120953,
-     "credito_soglia": 0.2728749082405096,
-     "credito_continua": 1.1453151536206259
+     "deflusso": 0.8585401935201411,
+     "persiVista": 0.028851705263304134,
+     "persiClientela": 0.028851705263304137,
+     "effettoPp": 1.6985324130893464,
+     "aumentoIngrosso": 0.14741418157969458,
+     "credito_uniforme": 0.42927009676007055,
+     "credito_basso": 0.27445294378476803,
+     "credito_alto": 1.9224152910456878,
+     "credito_soglia": 0.27445294378476803,
+     "credito_continua": 1.151938510943748
     },
     "ES": {
-     "deflusso": 40.50715448684052,
-     "persiVista": 0.02700154747322854,
-     "persiClientela": 0.02700154747322854,
-     "effettoPp": 1.155013154469283,
-     "aumentoIngrosso": 0.05368855335148329,
-     "credito_uniforme": 20.25357724342026,
-     "credito_basso": 7.826984511254898,
-     "credito_alto": 54.82438810718001,
-     "credito_soglia": 7.826984511254898,
-     "credito_continua": 7.826984511254898
+     "deflusso": 40.741407353801314,
+     "persiVista": 0.027157697417309074,
+     "persiClientela": 0.027157697417309074,
+     "effettoPp": 1.1616925953295332,
+     "aumentoIngrosso": 0.05399903424565837,
+     "credito_uniforme": 20.370703676900657,
+     "credito_basso": 7.872247961246551,
+     "credito_alto": 55.14143753353877,
+     "credito_soglia": 7.872247961246551,
+     "credito_continua": 7.872247961246551
     },
     "FI": {
-     "deflusso": 5.370906644244941,
-     "persiVista": 0.030514607861127665,
-     "persiClientela": 0.03051460786112766,
-     "effettoPp": 0.7911108066708608,
-     "aumentoIngrosso": 0.018826921964697384,
-     "credito_uniforme": 2.6854533221224703,
-     "credito_basso": 1.1276102530659102,
-     "credito_alto": 7.898385650160084,
-     "credito_soglia": 1.1276102530659102,
-     "credito_continua": 1.1276102530659102
+     "deflusso": 5.401966596382578,
+     "persiVista": 0.030691073832786464,
+     "persiClientela": 0.03069107383278646,
+     "effettoPp": 0.7956858003206002,
+     "aumentoIngrosso": 0.018935798050962842,
+     "credito_uniforme": 2.700983298191289,
+     "credito_basso": 1.1341312229523752,
+     "credito_alto": 7.944062012924914,
+     "credito_soglia": 1.1341312229523752,
+     "credito_continua": 1.1341312229523752
     },
     "FR": {
-     "deflusso": 53.1463681241721,
-     "persiVista": 0.018608353051425972,
-     "persiClientela": 0.018608353051425972,
-     "effettoPp": 0.39733552530128985,
-     "aumentoIngrosso": 0.009610363649940435,
-     "credito_uniforme": 26.57318406208605,
-     "credito_basso": 6.737899359150031,
-     "credito_alto": 47.19585288075838,
-     "credito_soglia": 6.737899359150031,
-     "credito_continua": 6.737899359150031
+     "deflusso": 53.45371356127718,
+     "persiVista": 0.01871596515370611,
+     "persiClientela": 0.01871596515370611,
+     "effettoPp": 0.3996333165711614,
+     "aumentoIngrosso": 0.0096659403811637,
+     "credito_uniforme": 26.72685678063859,
+     "credito_basso": 6.776864629907003,
+     "credito_alto": 47.46878648930324,
+     "credito_soglia": 6.776864629907003,
+     "credito_continua": 6.776864629907003
     },
     "GR": {
-     "deflusso": 12.457760969018507,
-     "persiVista": 0.05577685681226105,
-     "persiClientela": 0.05577685681226105,
-     "effettoPp": 3.410693039681349,
-     "aumentoIngrosso": 0.25008051729435926,
-     "credito_uniforme": 6.228880484509253,
-     "credito_basso": 2.2950360333522424,
-     "credito_alto": 16.075660560147565,
-     "credito_soglia": 2.2950360333522424,
-     "credito_continua": 12.728374423838034
+     "deflusso": 12.529804198415253,
+     "persiVista": 0.05609941436496642,
+     "persiClientela": 0.056099414364966425,
+     "effettoPp": 3.4304170769036655,
+     "aumentoIngrosso": 0.2515267328799609,
+     "credito_uniforme": 6.264902099207626,
+     "credito_basso": 2.3083082263117785,
+     "credito_alto": 16.168626102215608,
+     "credito_soglia": 2.3083082263117785,
+     "credito_continua": 12.80198261079432
     },
     "HR": {
-     "deflusso": 4.233373484631812,
-     "persiVista": 0.06599693638836718,
-     "persiClientela": 0.06599693638836718,
-     "effettoPp": 4.242537365340948,
-     "aumentoIngrosso": 0.6044222565151074,
-     "credito_uniforme": 2.116686742315906,
-     "credito_basso": 1.1479034940354516,
-     "credito_alto": 8.040530369785737,
-     "credito_soglia": 8.040530369785737,
-     "credito_continua": 7.574637041373148
+     "deflusso": 4.257855082716244,
+     "persiVista": 0.06637859665938489,
+     "persiClientela": 0.06637859665938489,
+     "effettoPp": 4.267071958145839,
+     "aumentoIngrosso": 0.6079176303135699,
+     "credito_uniforme": 2.128927541358122,
+     "credito_basso": 1.1545418197307178,
+     "credito_alto": 8.087028755438068,
+     "credito_soglia": 8.087028755438068,
+     "credito_continua": 7.618441165992801
     },
     "IE": {
-     "deflusso": 5.7590977124959535,
-     "persiVista": 0.020526785994318442,
-     "persiClientela": 0.020526785994318442,
-     "effettoPp": 0.2663119775234448,
-     "aumentoIngrosso": 0.019877642407528685,
-     "credito_uniforme": 2.8795488562479767,
-     "credito_basso": 0.2656779353095575,
-     "credito_alto": 1.8609504357624114,
-     "credito_soglia": 0.2656779353095575,
-     "credito_continua": 0.2656779353095575
+     "deflusso": 5.792402573510021,
+     "persiVista": 0.020645492393955127,
+     "persiClientela": 0.02064549239395513,
+     "effettoPp": 0.26785205964057146,
+     "aumentoIngrosso": 0.019992594809922142,
+     "credito_uniforme": 2.8962012867550104,
+     "credito_basso": 0.2672143507606777,
+     "credito_alto": 1.8717123117907786,
+     "credito_soglia": 0.2672143507606777,
+     "credito_continua": 0.2672143507606777
     },
     "IT": {
-     "deflusso": 45.75322564706651,
-     "persiVista": 0.025987616366367473,
-     "persiClientela": 0.02598761636636747,
-     "effettoPp": 1.0879789688176655,
-     "aumentoIngrosso": 0.0475793199466177,
-     "credito_uniforme": 22.876612823533254,
-     "credito_basso": 8.034697458044764,
-     "credito_alto": 56.27932074353804,
-     "credito_soglia": 8.034697458044764,
-     "credito_continua": 8.034697458044764
+     "deflusso": 46.01781654258377,
+     "persiVista": 0.026137902747043175,
+     "persiClientela": 0.02613790274704317,
+     "effettoPp": 1.0942707509945986,
+     "aumentoIngrosso": 0.047854471145134025,
+     "credito_uniforme": 23.008908271291887,
+     "credito_basso": 8.081162111969567,
+     "credito_alto": 56.604784045065735,
+     "credito_soglia": 8.081162111969567,
+     "credito_continua": 8.081162111969567
     },
     "LT": {
-     "deflusso": 3.2552655987775285,
-     "persiVista": 0.06115701508186535,
-     "persiClientela": 0.06115701508186534,
-     "effettoPp": 2.8896651624272347,
-     "aumentoIngrosso": 0.6173460266978056,
-     "credito_uniforme": 1.6276327993887643,
-     "credito_basso": 0.6344472615706578,
-     "credito_alto": 4.444008142838462,
-     "credito_soglia": 4.444008142838462,
-     "credito_continua": 4.444008142838462
+     "deflusso": 3.274090799137633,
+     "persiVista": 0.06151068608885611,
+     "persiClientela": 0.06151068608885611,
+     "effettoPp": 2.906376095531045,
+     "aumentoIngrosso": 0.620916138656862,
+     "credito_uniforme": 1.6370453995688166,
+     "credito_basso": 0.6381162699678443,
+     "credito_alto": 4.4697078411126325,
+     "credito_soglia": 4.4697078411126325,
+     "credito_continua": 4.4697078411126325
     },
     "LU": {
-     "deflusso": 0.6888405980331156,
-     "persiVista": 0.005159777366879264,
-     "persiClientela": 0.005159777366879264,
-     "effettoPp": 0.03825349320402524,
-     "aumentoIngrosso": 0.002666720599408136,
-     "credito_uniforme": 0.3444202990165578,
-     "credito_basso": 0.028531244060537978,
-     "credito_alto": 0.1998481018208658,
-     "credito_soglia": 0.028531244060537978,
-     "credito_continua": 0.028531244060537978
+     "deflusso": 0.6928241630850785,
+     "persiVista": 0.005189616358444656,
+     "persiClientela": 0.005189616358444656,
+     "effettoPp": 0.03847471314820125,
+     "aumentoIngrosso": 0.0026821422441449367,
+     "credito_uniforme": 0.3464120815425393,
+     "credito_basso": 0.028696240239702082,
+     "credito_alto": 0.2010038233570062,
+     "credito_soglia": 0.028696240239702082,
+     "credito_continua": 0.028696240239702082
     },
     "LV": {
-     "deflusso": 1.2229867962182444,
-     "persiVista": 0.0533310132661017,
-     "persiClientela": 0.0533310132661017,
-     "effettoPp": 3.602529740244622,
-     "aumentoIngrosso": 0.8175045429266339,
-     "credito_uniforme": 0.6114933981091222,
-     "credito_basso": 0.3102563007517775,
-     "credito_alto": 2.173201163315739,
-     "credito_soglia": 0.3102563007517775,
-     "credito_continua": 1.6721975384815502
+     "deflusso": 1.2300593286362496,
+     "persiVista": 0.05363942650602867,
+     "persiClientela": 0.05363942650602867,
+     "effettoPp": 3.6233631690710784,
+     "aumentoIngrosso": 0.8222321715482952,
+     "credito_uniforme": 0.6150296643181248,
+     "credito_basso": 0.3120505128820659,
+     "credito_alto": 2.1857687852442216,
+     "credito_soglia": 0.3120505128820659,
+     "credito_continua": 1.6818678565395946
     },
     "MT": {
-     "deflusso": 0.5348510257369508,
-     "persiVista": 0.01967986749872347,
-     "persiClientela": 0.01967986749872347,
-     "effettoPp": 1.0930578894118568,
-     "aumentoIngrosso": 0.17800084969556895,
-     "credito_uniforme": 0.2674255128684754,
-     "credito_basso": 0.10970809374717787,
-     "credito_alto": 0.7684541986055159,
-     "credito_soglia": 0.10970809374717787,
-     "credito_continua": 0.347751927452682
+     "deflusso": 0.5379440691205957,
+     "persiVista": 0.019793676168855613,
+     "persiClientela": 0.019793676168855613,
+     "effettoPp": 1.099379042985654,
+     "aumentoIngrosso": 0.17903022857667972,
+     "credito_uniforme": 0.26897203456029783,
+     "credito_basso": 0.1103425356331768,
+     "credito_alto": 0.772898169094973,
+     "credito_soglia": 0.1103425356331768,
+     "credito_continua": 0.349762976785298
     },
     "NL": {
-     "deflusso": 8.511184228963293,
-     "persiVista": 0.0076051792275815076,
-     "persiClientela": 0.007605179227581507,
-     "effettoPp": 0.2681535902680184,
-     "aumentoIngrosso": 0.01241312831019459,
-     "credito_uniforme": 4.255592114481646,
-     "credito_basso": 1.711481229646196,
-     "credito_alto": 11.988130427158955,
-     "credito_soglia": 1.711481229646196,
-     "credito_continua": 1.711481229646196
+     "deflusso": 8.56040440579684,
+     "persiVista": 0.0076491599776583935,
+     "persiClientela": 0.007649159977658394,
+     "effettoPp": 0.26970432243130865,
+     "aumentoIngrosso": 0.012484913428933549,
+     "credito_uniforme": 4.28020220289842,
+     "credito_basso": 1.721378725283033,
+     "credito_alto": 12.057457783218343,
+     "credito_soglia": 1.721378725283033,
+     "credito_continua": 1.721378725283033
     },
     "PT": {
-     "deflusso": 12.051408742074434,
-     "persiVista": 0.041397923613217216,
-     "persiClientela": 0.04139792361321722,
-     "effettoPp": 2.4489702373690094,
-     "aumentoIngrosso": 0.14063319951294595,
-     "credito_uniforme": 6.025704371037217,
-     "credito_basso": 3.2289569511736738,
-     "credito_alto": 22.617342453912645,
-     "credito_soglia": 3.2289569511736738,
-     "credito_continua": 16.912193689418686
+     "deflusso": 12.121102036617364,
+     "persiVista": 0.04163732779787232,
+     "persiClientela": 0.04163732779787232,
+     "effettoPp": 2.4631326318021145,
+     "aumentoIngrosso": 0.14144648127991083,
+     "credito_uniforme": 6.060551018308682,
+     "credito_basso": 3.2476300086295153,
+     "credito_alto": 22.748138541171365,
+     "credito_soglia": 3.2476300086295153,
+     "credito_continua": 17.009996902419733
     },
     "SI": {
-     "deflusso": 2.7774363392024806,
-     "persiVista": 0.06534018938861542,
-     "persiClientela": 0.06534018938861542,
-     "effettoPp": 4.537726788738123,
-     "aumentoIngrosso": 0.5892792507638488,
-     "credito_uniforme": 1.3887181696012403,
-     "credito_basso": 0.7059100129813944,
-     "credito_alto": 4.9445714968243255,
-     "credito_soglia": 4.9445714968243255,
-     "credito_continua": 4.9445714968243255
+     "deflusso": 2.7934982530421864,
+     "persiVista": 0.06571805169185414,
+     "persiClientela": 0.06571805169185416,
+     "effettoPp": 4.563968461924326,
+     "aumentoIngrosso": 0.5926870525628318,
+     "credito_uniforme": 1.3967491265210932,
+     "credito_basso": 0.7099922904568696,
+     "credito_alto": 4.9731659528827,
+     "credito_soglia": 4.9731659528827,
+     "credito_continua": 4.9731659528827
     },
     "SK": {
-     "deflusso": 4.958976292592189,
-     "persiVista": 0.06310005798244915,
-     "persiClientela": 0.06310005798244915,
-     "effettoPp": 3.5425904802339603,
-     "aumentoIngrosso": 0.2063043849181604,
-     "credito_uniforme": 2.4794881462960947,
-     "credito_basso": 1.7360702485595496,
-     "credito_alto": 12.160365074377436,
-     "credito_soglia": 12.160365074377436,
-     "credito_continua": 10.648154321175339
+     "deflusso": 4.987654051581845,
+     "persiVista": 0.06346496560617727,
+     "persiClientela": 0.06346496560617727,
+     "effettoPp": 3.5630772803307784,
+     "aumentoIngrosso": 0.20749744313826723,
+     "credito_uniforme": 2.4938270257909223,
+     "credito_basso": 1.7461099424882494,
+     "credito_alto": 12.230688463370072,
+     "credito_soglia": 12.230688463370072,
+     "credito_continua": 10.70973259565983
     }
    },
    "totale": {
-    "deflusso": 273.7975723281921,
-    "credito_uniforme": 136.89878616409604,
-    "credito_basso": 49.60365450450143,
-    "credito_alto": 347.45054141588423,
-    "credito_soglia": 85.01662698548718,
-    "credito_continua": 114.54709574341385
+    "deflusso": 275.3809436387002,
+    "credito_uniforme": 137.6904718193501,
+    "credito_basso": 49.89051242939435,
+    "credito_alto": 349.45984783310473,
+    "credito_soglia": 85.50827812373628,
+    "credito_continua": 115.20952157706859
    }
   }
  ],
@@ -2955,89 +2955,89 @@
   },
   {
    "scenario": {
-    "importo": 130.51017614310487,
+    "importo": 131.26491646778044,
     "sostituzione": 0.75,
     "regola": "R2",
     "depositi": "T2"
    },
    "banche": {
     "0W2PZJM8XOY22M4GG883": {
-     "deflusso": 0.01347120489574968,
-     "credito": 0.0011636099348627054,
-     "creditoBasso": 0.0011636099348627054,
-     "creditoAlto": 0.008150546686600672
+     "deflusso": 0.013549108871188657,
+     "credito": 0.0011703390909023922,
+     "creditoBasso": 0.0011703390909023922,
+     "creditoAlto": 0.008197681296592948
     },
     "2138009Y59EAR7H1UO97": {
-     "deflusso": 0.07497740487088177,
-     "credito": 0.029365351159986265,
-     "creditoBasso": 0.029365351159986265,
-     "creditoAlto": 0.20569063431564075
+     "deflusso": 0.07541099918948518,
+     "credito": 0.029535170980353364,
+     "creditoBasso": 0.029535170980353364,
+     "creditoAlto": 0.2068801432161259
     },
     "213800DBQIB6VBNU5C64": {
-     "deflusso": 0.5478447167575801,
-     "credito": 0.9788324509267754,
-     "creditoBasso": 0.13974267104522756,
-     "creditoAlto": 0.9788324509267754
+     "deflusso": 0.5510129026540118,
+     "credito": 0.9844930388107839,
+     "creditoBasso": 0.14055080288622715,
+     "creditoAlto": 0.9844930388107839
     },
     "213800HDJ876ACJXXD05": {
-     "deflusso": 0.06234965905176987,
-     "credito": 0.0201668386346418,
-     "creditoBasso": 0.0201668386346418,
-     "creditoAlto": 0.14125933002813723
+     "deflusso": 0.06271022711861965,
+     "credito": 0.020283463458763556,
+     "creditoBasso": 0.020283463458763556,
+     "creditoAlto": 0.14207623270775654
     },
     "213800TC9PZRBHMJW403": {
-     "deflusso": 0.02643439435391872,
-     "credito": 0.008487100804302369,
-     "creditoBasso": 0.008487100804302369,
-     "creditoAlto": 0.05944819588319731
+     "deflusso": 0.026587264451614415,
+     "credito": 0.008536181706695527,
+     "creditoBasso": 0.008536181706695527,
+     "creditoAlto": 0.059791984789075915
     },
     "213800X3Q9LSAKRUWY91": {
-     "deflusso": 1.5128822307652399,
-     "credito": 0.44176656465158753,
-     "creditoBasso": 0.44176656465158753,
-     "creditoAlto": 3.094369429044793
+     "deflusso": 1.5216312284280098,
+     "credito": 0.4443213006138651,
+     "creditoBasso": 0.4443213006138651,
+     "creditoAlto": 3.112264166884874
     },
     "222100K6QL2V4MLHWQ08": {
-     "deflusso": 0.20390605363878378,
-     "credito": 0.06314190878565679,
-     "creditoBasso": 0.06314190878565679,
-     "creditoAlto": 0.44227971936257104
+     "deflusso": 0.20508524230954228,
+     "credito": 0.06350705843257219,
+     "creditoBasso": 0.06350705843257219,
+     "creditoAlto": 0.4448374228984478
     },
     "254900RNFMDM0P11YR84": {
-     "deflusso": 0.0474155912174599,
-     "credito": 0.0168921947862285,
-     "creditoBasso": 0.0168921947862285,
-     "creditoAlto": 0.11832197209673433
+     "deflusso": 0.04768979557276556,
+     "credito": 0.01698988234557606,
+     "creditoBasso": 0.01698988234557606,
+     "creditoAlto": 0.11900622803964729
     },
     "2W8N8UU78PMDQKZENC08": {
-     "deflusso": 4.330819691958669,
-     "credito": 1.084631560764197,
-     "creditoBasso": 1.084631560764197,
-     "creditoAlto": 7.5973398893437745
+     "deflusso": 4.355864821442183,
+     "credito": 1.090903984880972,
+     "creditoBasso": 1.090903984880972,
+     "creditoAlto": 7.641275304529077
     },
     "391200EEGLNXBBCVKC73": {
-     "deflusso": 0.24049170505073555,
-     "credito": 0.5346319119275276,
-     "creditoBasso": 0.07632653711882154,
-     "creditoAlto": 0.5346319119275276
+     "deflusso": 0.2418824685368927,
+     "credito": 0.5377236881760528,
+     "creditoBasso": 0.07676793346896708,
+     "creditoAlto": 0.5377236881760528
     },
     "485100FX5Y9YLAQLNP12": {
-     "deflusso": 0.5460899860973297,
-     "credito": 0.14022624553391316,
-     "creditoBasso": 0.02001935068969107,
-     "creditoAlto": 0.14022624553391316
+     "deflusso": 0.5492480243866754,
+     "credito": 0.14103717388609202,
+     "creditoBasso": 0.020135122591054253,
+     "creditoAlto": 0.14103717388609202
     },
     "5299007QVIQ7IO64NX37": {
-     "deflusso": 0.037101906707386834,
-     "credito": 0.0015499015784350323,
-     "creditoBasso": 0.0015499015784350323,
-     "creditoAlto": 0.010856340081146972
+     "deflusso": 0.037316467027064204,
+     "credito": 0.00155886465897858,
+     "creditoBasso": 0.00155886465897858,
+     "creditoAlto": 0.010919122293843158
     },
     "529900GGYMNGRQTDOO93": {
-     "deflusso": 0.0034957809486175604,
-     "credito": 0.0009274509117856646,
-     "creditoBasso": 0.0009274509117856646,
-     "creditoAlto": 0.006496362509083715
+     "deflusso": 0.003515997049201634,
+     "credito": 0.0009328143602382527,
+     "creditoBasso": 0.0009328143602382527,
+     "creditoAlto": 0.0065339309722810945
     },
     "529900HEKOENJHPNN480": {
      "deflusso": 0.0,
@@ -3046,94 +3046,94 @@
      "creditoAlto": 0.0
     },
     "529900HNOAA1KXQJUQ27": {
-     "deflusso": 0.020851956054691017,
-     "credito": 0.0037506451817038962,
-     "creditoBasso": 0.0037506451817038962,
-     "creditoAlto": 0.026271526000642486
+     "deflusso": 0.020972542912727137,
+     "credito": 0.0037723351621011185,
+     "creditoBasso": 0.0037723351621011185,
+     "creditoAlto": 0.026423454230681074
     },
     "529900JG015JC10LED24": {
-     "deflusso": 0.04440123283554411,
-     "credito": 0.012692390100480776,
-     "creditoBasso": 0.012692390100480776,
-     "creditoAlto": 0.08890429256323154
+     "deflusso": 0.04465800515688057,
+     "credito": 0.012765790190101697,
+     "creditoBasso": 0.012765790190101697,
+     "creditoAlto": 0.08941842607080305
     },
     "529900JZTYE3W7WQH904": {
-     "deflusso": 0.19562099823732082,
-     "credito": 0.06123049860325894,
-     "creditoBasso": 0.06123049860325894,
-     "creditoAlto": 0.42889117955888173
+     "deflusso": 0.1967522744342137,
+     "credito": 0.06158459456544045,
+     "creditoBasso": 0.06158459456544045,
+     "creditoAlto": 0.43137145717153186
     },
     "529900ODI3047E2LIV03": {
-     "deflusso": 1.7122016799197488,
-     "credito": 0.5594696688870557,
-     "creditoBasso": 0.5594696688870557,
-     "creditoAlto": 3.9188249596193083
+     "deflusso": 1.7221033419203862,
+     "credito": 0.562705081879518,
+     "creditoBasso": 0.562705081879518,
+     "creditoAlto": 3.9414875236413405
     },
     "529900RWC8ZYB066JF16": {
-     "deflusso": 0.07813952828189763,
-     "credito": 0.1362872390409137,
-     "creditoBasso": 0.019456999811279685,
-     "creditoAlto": 0.1362872390409137
+     "deflusso": 0.07859140915960643,
+     "credito": 0.13707538811926676,
+     "creditoBasso": 0.019569519637616262,
+     "creditoAlto": 0.13707538811926676
     },
     "529900S9YO2JHTIIDG38": {
-     "deflusso": 0.3791974678832261,
-     "credito": 0.8522091934099193,
-     "creditoBasso": 0.12166534616179167,
-     "creditoAlto": 0.8522091934099193
+     "deflusso": 0.381390366770379,
+     "credito": 0.8571375190189543,
+     "creditoBasso": 0.1223689368363091,
+     "creditoAlto": 0.8571375190189543
     },
     "529900SSGT49ZZSWYE62": {
-     "deflusso": 0.3167425302240229,
-     "credito": 0.1025372794493487,
-     "creditoBasso": 0.1025372794493487,
-     "creditoAlto": 0.7182259778209482
+     "deflusso": 0.31857425221815844,
+     "credito": 0.10313025251757973,
+     "creditoBasso": 0.10313025251757973,
+     "creditoAlto": 0.7223794785188294
     },
     "529900SXEWPJ1MRRX537": {
-     "deflusso": 0.022976808804195704,
-     "credito": 0.005176666350149647,
-     "creditoBasso": 0.005176666350149647,
-     "creditoAlto": 0.03626014139594616
+     "deflusso": 0.023109683685292124,
+     "credito": 0.005206603010702195,
+     "creditoBasso": 0.005206603010702195,
+     "creditoAlto": 0.036469833786982035
     },
     "529900V3O1M5IHMOSF46": {
-     "deflusso": 0.0011094928670668776,
-     "credito": 1.411750807385949e-05,
-     "creditoBasso": 1.411750807385949e-05,
-     "creditoAlto": 9.888658149694322e-05
+     "deflusso": 0.0011159090641134366,
+     "credito": 1.4199149620458822e-05,
+     "creditoBasso": 1.4199149620458822e-05,
+     "creditoAlto": 9.945844257958571e-05
     },
     "529900XSTAE561178282": {
-     "deflusso": 0.02630106780771917,
-     "credito": 0.007368114761795164,
-     "creditoBasso": 0.007368114761795164,
-     "creditoAlto": 0.051610218819014196
+     "deflusso": 0.026453166878022672,
+     "credito": 0.007410724568109935,
+     "creditoBasso": 0.007410724568109935,
+     "creditoAlto": 0.05190868070496959
     },
     "5493001BABFV7P27OW30": {
-     "deflusso": 0.3135707413273102,
-     "credito": 0.7016066848061348,
-     "creditoBasso": 0.10016463191955502,
-     "creditoAlto": 0.7016066848061348
+     "deflusso": 0.3153841208668385,
+     "credito": 0.7056640761355626,
+     "creditoBasso": 0.10074388396755686,
+     "creditoAlto": 0.7056640761355626
     },
     "54930056IRBXK0Q1FP96": {
-     "deflusso": 0.47999511555937485,
-     "credito": 0.13851679850728832,
-     "creditoBasso": 0.13851679850728832,
-     "creditoAlto": 0.970245783648557
+     "deflusso": 0.48277092722453374,
+     "credito": 0.13931784112762605,
+     "creditoBasso": 0.13931784112762605,
+     "creditoAlto": 0.9758567148372718
     },
     "5493006QMFDDMYWIAM13": {
-     "deflusso": 5.899881947304989,
-     "credito": 1.5898441791079507,
-     "creditoBasso": 1.5898441791079507,
-     "creditoAlto": 11.136119431438685
+     "deflusso": 5.93400096352311,
+     "credito": 1.599038247703857,
+     "creditoBasso": 1.599038247703857,
+     "creditoAlto": 11.200519608066248
     },
     "5493007SJLLCTM6J6M37": {
-     "deflusso": 0.6537682885942477,
-     "credito": 0.16469776044117865,
-     "creditoBasso": 0.16469776044117865,
-     "creditoAlto": 1.1536312517070313
+     "deflusso": 0.6575490304871648,
+     "credito": 0.1656502075595736,
+     "creditoBasso": 0.1656502075595736,
+     "creditoAlto": 1.1603027010238613
     },
     "5493008QOCP58OLEN998": {
-     "deflusso": 0.24388936215440501,
-     "credito": 0.683472274190969,
-     "creditoBasso": 0.09757567915772657,
-     "creditoAlto": 0.683472274190969
+     "deflusso": 0.245299774290969,
+     "credito": 0.6874247942271388,
+     "creditoBasso": 0.09813995929238203,
+     "creditoAlto": 0.6874247942271388
     },
     "549300C9KPZR0VZ16R05": {
      "deflusso": 0.0,
@@ -3142,76 +3142,76 @@
      "creditoAlto": 0.0
     },
     "549300DYPOFMXOR7XM56": {
-     "deflusso": 0.19272676601065108,
-     "credito": 0.6519230856782879,
-     "creditoBasso": 0.09307157034125121,
-     "creditoAlto": 0.6519230856782879
+     "deflusso": 0.19384130486310855,
+     "credito": 0.655693156763081,
+     "creditoBasso": 0.09360980321544794,
+     "creditoAlto": 0.655693156763081
     },
     "549300L7YCATGO57ZE10": {
-     "deflusso": 0.5052083233588713,
-     "credito": 0.2966363608902578,
-     "creditoBasso": 0.04234918587005623,
-     "creditoAlto": 0.2966363608902578
+     "deflusso": 0.5081299430001059,
+     "credito": 0.2983518089108276,
+     "creditoBasso": 0.042594091204167996,
+     "creditoAlto": 0.2983518089108276
     },
     "549300NYKK9MWM7GGW15": {
-     "deflusso": 18.87348090667248,
-     "credito": 6.073056534341011,
-     "creditoBasso": 6.073056534341011,
-     "creditoAlto": 42.53893794689202
+     "deflusso": 18.98262624329083,
+     "credito": 6.1081770191641676,
+     "creditoBasso": 6.1081770191641676,
+     "creditoAlto": 42.78494061722928
     },
     "549300OLBL49CW8CT155": {
-     "deflusso": 0.3415200421864131,
-     "credito": 0.825772339252338,
-     "creditoBasso": 0.11789109796383328,
-     "creditoAlto": 0.825772339252338
+     "deflusso": 0.34349505252767837,
+     "credito": 0.8305477805386329,
+     "creditoBasso": 0.11857286216171482,
+     "creditoAlto": 0.8305477805386329
     },
     "549300TK038P6EV4YU51": {
-     "deflusso": 0.024041467706534734,
-     "credito": 0.009157037053230276,
-     "creditoBasso": 0.009157037053230276,
-     "creditoAlto": 0.06414078788532498
+     "deflusso": 0.02418049950986792,
+     "credito": 0.009209992196827993,
+     "creditoBasso": 0.009209992196827993,
+     "creditoAlto": 0.0645117140498904
     },
     "549300TRUWO2CD2G5692": {
-     "deflusso": 3.765563857346985,
-     "credito": 0.9104312499496043,
-     "creditoBasso": 0.9104312499496043,
-     "creditoAlto": 6.377147689556298
+     "deflusso": 3.7873401124427133,
+     "credito": 0.9156962737009192,
+     "creditoBasso": 0.9156962737009192,
+     "creditoAlto": 6.4140267334742385
     },
     "549300U4LIZV0REEQQ46": {
-     "deflusso": 0.5158338097181809,
-     "credito": 1.309958740734429,
-     "creditoBasso": 0.1870157995027139,
-     "creditoAlto": 1.309958740734429
+     "deflusso": 0.5188168765450806,
+     "credito": 1.3175342318916041,
+     "creditoBasso": 0.18809731183690429,
+     "creditoAlto": 1.3175342318916041
     },
     "5UMCZOEYKCVFAW8ZLO05": {
-     "deflusso": 0.8269077241516515,
-     "credito": 1.3818423245622582,
-     "creditoBasso": 0.1972782340990469,
-     "creditoAlto": 1.3818423245622582
+     "deflusso": 0.8316897313686107,
+     "credito": 1.3898335184715132,
+     "creditoBasso": 0.19841909409062392,
+     "creditoAlto": 1.3898335184715132
     },
     "635400AKJBGNS5WNQL34": {
-     "deflusso": 0.6041216679817873,
-     "credito": 1.1102698413635064,
-     "creditoBasso": 0.15850728392402277,
-     "creditoAlto": 1.1102698413635064
+     "deflusso": 0.6076153034768171,
+     "credito": 1.1166905316522806,
+     "creditoBasso": 0.15942393151785555,
+     "creditoAlto": 1.1166905316522806
     },
     "635400C8EK6DRI12LJ39": {
-     "deflusso": 0.4767255041526538,
-     "credito": 0.15873412298121795,
-     "creditoBasso": 0.15873412298121795,
-     "creditoAlto": 1.1118587435124314
+     "deflusso": 0.479482407655648,
+     "credito": 0.1596520823852768,
+     "creditoBasso": 0.1596520823852768,
+     "creditoAlto": 1.118288622422041
     },
     "635400L14KNHZXPUZM19": {
-     "deflusso": 0.11882189499626597,
-     "credito": 0.02564206209325373,
-     "creditoBasso": 0.02564206209325373,
-     "creditoAlto": 0.17961072518381124
+     "deflusso": 0.11950904199321519,
+     "credito": 0.025790350133631457,
+     "creditoBasso": 0.025790350133631457,
+     "creditoAlto": 0.18064941397457498
     },
     "724500A1FNICHSDF2I11": {
-     "deflusso": 2.09490366629013,
-     "credito": 6.042569118959082,
-     "creditoBasso": 0.8626652578377971,
-     "creditoAlto": 6.042569118959082
+     "deflusso": 2.107018493807688,
+     "credito": 6.0775132950646835,
+     "creditoBasso": 0.8676540508654986,
+     "creditoAlto": 6.0775132950646835
     },
     "724500JIWG886A9RRT57": {
      "deflusso": 0.0,
@@ -3220,344 +3220,344 @@
      "creditoAlto": 0.0
     },
     "7437003B5WFBOIEFY714": {
-     "deflusso": 0.5404200016628781,
-     "credito": 0.19626304596066646,
-     "creditoBasso": 0.19626304596066646,
-     "creditoAlto": 1.3747314035657567
+     "deflusso": 0.5435452504332803,
+     "credito": 0.1973980351194256,
+     "creditoBasso": 0.1973980351194256,
+     "creditoAlto": 1.3826814750201946
     },
     "7CUNS533WID6K7DGFI87": {
-     "deflusso": 3.6072393858824245,
-     "credito": 1.1651094702108316,
-     "creditoBasso": 1.1651094702108316,
-     "creditoAlto": 8.161050234651379
+     "deflusso": 3.6281000505887393,
+     "credito": 1.1718472980631613,
+     "creditoBasso": 1.1718472980631613,
+     "creditoAlto": 8.208245586660102
     },
     "7LTWFZYICNSX8D621K86": {
-     "deflusso": 1.574146911118594,
-     "credito": 0.26043918473179,
-     "creditoBasso": 0.26043918473179,
-     "creditoAlto": 1.8242554232120165
+     "deflusso": 1.5832502024165993,
+     "credito": 0.2619453044892806,
+     "creditoBasso": 0.2619453044892806,
+     "creditoAlto": 1.8348050919895416
     },
     "7LVZJ6XRIE7VNZ4UBX81": {
-     "deflusso": 0.420630450239223,
-     "credito": 0.1046224703828949,
-     "creditoBasso": 0.1046224703828949,
-     "creditoAlto": 0.7328317710039962
+     "deflusso": 0.42306295605573413,
+     "credito": 0.10522750210991186,
+     "creditoBasso": 0.10522750210991186,
+     "creditoAlto": 0.7370697370011742
     },
     "815600AD83B2B6317788": {
-     "deflusso": 0.3562607421455747,
-     "credito": 0.1284137330231907,
-     "creditoBasso": 0.1284137330231907,
-     "creditoAlto": 0.8994785063687893
+     "deflusso": 0.3583209979519977,
+     "credito": 0.1291563496176887,
+     "creditoBasso": 0.1291563496176887,
+     "creditoAlto": 0.9046801904059874
     },
     "815600E4E6DCD2D25E30": {
-     "deflusso": 1.0844874230655224,
-     "credito": 0.2775001344034202,
-     "creditoBasso": 0.2775001344034202,
-     "creditoAlto": 1.943759444834841
+     "deflusso": 1.0907590136340124,
+     "credito": 0.2791049176297297,
+     "creditoBasso": 0.2791049176297297,
+     "creditoAlto": 1.9550002053474718
     },
     "851WYGNLUQLFZBSYGB56": {
-     "deflusso": 1.9079070846442225,
-     "credito": 0.4119758629719237,
-     "creditoBasso": 0.4119758629719237,
-     "creditoAlto": 2.88569941206411
+     "deflusso": 1.9189405109644522,
+     "credito": 0.41435831931185674,
+     "creditoBasso": 0.41435831931185674,
+     "creditoAlto": 2.902387411234298
     },
     "95980020140005881190": {
-     "deflusso": 0.3491143192839498,
-     "credito": 0.755482081631362,
-     "creditoBasso": 0.10785613402377166,
-     "creditoAlto": 0.755482081631362
+     "deflusso": 0.35113324732827594,
+     "credito": 0.7598510343707391,
+     "creditoBasso": 0.1084798660270301,
+     "creditoAlto": 0.7598510343707391
     },
     "96950001WI712W7PQG45": {
-     "deflusso": 0.6023321744654725,
-     "credito": 1.9434302970876247,
-     "creditoBasso": 0.27745314374090074,
-     "creditoAlto": 1.9434302970876247
+     "deflusso": 0.6058154613198259,
+     "credito": 1.9546691541388934,
+     "creditoBasso": 0.2790576552202175,
+     "creditoAlto": 1.9546691541388934
     },
     "9695000CG7B84NLR5984": {
-     "deflusso": 8.210074352829128,
-     "credito": 2.875842009770894,
-     "creditoBasso": 2.875842009770894,
-     "creditoAlto": 20.143936435787513
+     "deflusso": 8.257553211304275,
+     "credito": 2.892473003585431,
+     "creditoBasso": 2.892473003585431,
+     "creditoAlto": 20.2604288164975
     },
     "96950066U5XAAIRCPA78": {
-     "deflusso": 2.2238751719741234,
-     "credito": 0.433538524361392,
-     "creditoBasso": 0.433538524361392,
-     "creditoAlto": 3.036735831637959
+     "deflusso": 2.236735841685375,
+     "credito": 0.43604567756818186,
+     "creditoBasso": 0.43604567756818186,
+     "creditoAlto": 3.0542972743948162
     },
     "9CZ7TVMR36CYD5TZBS50": {
-     "deflusso": 0.011563255697700246,
-     "credito": 0.0028466389813576053,
-     "creditoBasso": 0.0028466389813576053,
-     "creditoAlto": 0.019939382796856336
+     "deflusso": 0.011630126003277182,
+     "credito": 0.0028631010940641903,
+     "creditoBasso": 0.0028631010940641903,
+     "creditoAlto": 0.02005469224390994
     },
     "9ZHRYM6F437SQJ6OUG95": {
-     "deflusso": 0.5208666891072732,
-     "credito": 0.12738927128536143,
-     "creditoBasso": 0.12738927128536143,
-     "creditoAlto": 0.8923026281190056
+     "deflusso": 0.5238788610747561,
+     "credito": 0.1281259634178176,
+     "creditoBasso": 0.1281259634178176,
+     "creditoAlto": 0.8974628140536023
     },
     "A5GWLFH3KM7YV2SFQL84": {
-     "deflusso": 0.4307088042705557,
-     "credito": 0.13472020149588906,
-     "creditoBasso": 0.13472020149588906,
-     "creditoAlto": 0.9436523864417262
+     "deflusso": 0.43319959320657975,
+     "credito": 0.13549928839640688,
+     "creditoBasso": 0.13549928839640688,
+     "creditoAlto": 0.9491095280192762
     },
     "AT0000000000043000VB": {
-     "deflusso": 0.1694369295601295,
-     "credito": 0.46849301413221445,
-     "creditoBasso": 0.06688424060612064,
-     "creditoAlto": 0.46849301413221445
+     "deflusso": 0.1704167832926693,
+     "credito": 0.47120230914693184,
+     "creditoBasso": 0.06727103215726674,
+     "creditoAlto": 0.47120230914693184
     },
     "B81CK4ESI35472RHJ606": {
-     "deflusso": 0.2674737770827482,
-     "credito": 0.04908134263076785,
-     "creditoBasso": 0.04908134263076785,
-     "creditoAlto": 0.343791989538417
+     "deflusso": 0.26902057788651296,
+     "credito": 0.04936518002619086,
+     "creditoBasso": 0.04936518002619086,
+     "creditoAlto": 0.34578013855080175
     },
     "BFXS5XCH7N0Y05NIXW11": {
-     "deflusso": 5.561313158631259,
-     "credito": 1.7591840159157384,
-     "creditoBasso": 1.7591840159157384,
-     "creditoAlto": 12.322266270212507
+     "deflusso": 5.593474231606637,
+     "credito": 1.7693573767568154,
+     "creditoBasso": 1.7693573767568154,
+     "creditoAlto": 12.393525933790935
     },
     "DG3RU1DBUFHT4ZF9WN62": {
-     "deflusso": 7.979184359791284,
-     "credito": 3.038030003021771,
-     "creditoBasso": 3.038030003021771,
-     "creditoAlto": 21.279987934998296
+     "deflusso": 8.025327981479078,
+     "credito": 3.0555989299715014,
+     "creditoBasso": 3.0555989299715014,
+     "creditoAlto": 21.403050101319653
     },
     "DIZES5CFO5K3I5R58746": {
-     "deflusso": 0.1760465975198718,
-     "credito": 0.03455108807693652,
-     "creditoBasso": 0.03455108807693652,
-     "creditoAlto": 0.24201431081554856
+     "deflusso": 0.17706467496100928,
+     "credito": 0.0347508970129423,
+     "creditoBasso": 0.0347508970129423,
+     "creditoAlto": 0.2434138795305641
     },
     "DSNHHQ2B9X5N6OUJ1236": {
-     "deflusso": 0.06729107629941057,
-     "credito": 0.016583202457066886,
-     "creditoBasso": 0.016583202457066886,
-     "creditoAlto": 0.11615762446684717
+     "deflusso": 0.06768022058129626,
+     "credito": 0.01667910311383163,
+     "creditoBasso": 0.01667910311383163,
+     "creditoAlto": 0.11682936398781382
     },
     "DZZ47B9A52ZJ6LT6VV95": {
-     "deflusso": 0.008019029426497298,
-     "credito": 0.0029371102784949616,
-     "creditoBasso": 0.0029371102784949616,
-     "creditoAlto": 0.020573092177485118
+     "deflusso": 0.008065403472198538,
+     "credito": 0.0029540955866962817,
+     "creditoBasso": 0.0029540955866962817,
+     "creditoAlto": 0.020692066365770548
     },
     "F0HUI1NY1AZMJMD8LP67": {
-     "deflusso": 0.14767141662588834,
-     "credito": 0.011718518029023095,
-     "creditoBasso": 0.011718518029023095,
-     "creditoAlto": 0.0820827714096425
+     "deflusso": 0.14852540040112527,
+     "credito": 0.011786286216633567,
+     "creditoBasso": 0.011786286216633567,
+     "creditoAlto": 0.08255745606163513
     },
     "FR9695005MSX1OYEMGDF": {
-     "deflusso": 11.372063579653851,
-     "credito": 3.4006463614196143,
-     "creditoBasso": 3.4006463614196143,
-     "creditoAlto": 23.819946962415397
+     "deflusso": 11.437828221247223,
+     "credito": 3.4203122987033887,
+     "creditoBasso": 3.4203122987033887,
+     "creditoAlto": 23.957697711326006
     },
     "FR969500TJ5KRTCJQWXH": {
-     "deflusso": 16.183457170523727,
-     "credito": 4.570723440784517,
-     "creditoBasso": 4.570723440784517,
-     "creditoAlto": 32.01579298998497
+     "deflusso": 16.27704610036979,
+     "credito": 4.597155933603448,
+     "creditoBasso": 4.597155933603448,
+     "creditoAlto": 32.20094031496837
     },
     "J48C8PCSJVUBR8KCW529": {
-     "deflusso": 0.3178607857456963,
-     "credito": 0.10196438008264938,
-     "creditoBasso": 0.10196438008264938,
-     "creditoAlto": 0.7142130840709839
+     "deflusso": 0.31969897461130853,
+     "credito": 0.10255404007394799,
+     "creditoBasso": 0.10255404007394799,
+     "creditoAlto": 0.718343378205046
     },
     "J4CP7MHCXR8DAQMKIL78": {
-     "deflusso": 0.7446558486940794,
-     "credito": 0.23392767589061048,
-     "creditoBasso": 0.23392767589061048,
-     "creditoAlto": 1.6385546277235732
+     "deflusso": 0.748962193330368,
+     "credito": 0.23528047959733975,
+     "creditoBasso": 0.23528047959733975,
+     "creditoAlto": 1.6480303888348808
     },
     "JEUVK5RWVJEN8W0C9M24": {
-     "deflusso": 0.7065344918965593,
-     "credito": 0.18245710295169135,
-     "creditoBasso": 0.18245710295169135,
-     "creditoAlto": 1.2780271905164955
+     "deflusso": 0.7106203807334863,
+     "credito": 0.18351225234456417,
+     "creditoBasso": 0.18351225234456417,
+     "creditoAlto": 1.2854180215246231
     },
     "JU1U6S0DG9YLT7N8ZV32": {
-     "deflusso": 1.2172576229938998,
-     "credito": 2.416279098231122,
-     "creditoBasso": 0.3449592367497329,
-     "creditoAlto": 2.416279098231122
+     "deflusso": 1.2242970236042006,
+     "credito": 2.4302524398125946,
+     "creditoBasso": 0.3469541359525265,
+     "creditoAlto": 2.4302524398125946
     },
     "K8MS7FD7N5Z2WQ51AZ71": {
-     "deflusso": 2.8720705638790087,
-     "credito": 0.8330801659188803,
-     "creditoBasso": 0.8330801659188803,
-     "creditoAlto": 5.835339302774199
+     "deflusso": 2.8886797474226453,
+     "credito": 0.8378978683654463,
+     "creditoBasso": 0.8378978683654463,
+     "creditoAlto": 5.869085068890847
     },
     "LOO0AWXR8GF142JCO404": {
-     "deflusso": 0.6921098507168844,
-     "credito": 0.21241897169464388,
-     "creditoBasso": 0.21241897169464388,
-     "creditoAlto": 1.487896153208061
+     "deflusso": 0.6961123218565176,
+     "credito": 0.2136473905689566,
+     "creditoBasso": 0.2136473905689566,
+     "creditoAlto": 1.4965006563889045
     },
     "M6AD1Y1KW32H8THQ6F76": {
-     "deflusso": 0.8082616557036663,
-     "credito": 1.3185199798021427,
-     "creditoBasso": 0.18823804179111198,
-     "creditoAlto": 1.3185199798021427
+     "deflusso": 0.812935832710214,
+     "credito": 1.326144980603275,
+     "creditoBasso": 0.18932662235223188,
+     "creditoAlto": 1.326144980603275
     },
     "N1FBEDJ5J41VKZLO2475": {
-     "deflusso": 0.008553694965516046,
-     "credito": 0.000529530767624829,
-     "creditoBasso": 0.000529530767624829,
-     "creditoAlto": 0.003709116873453734
+     "deflusso": 0.008603160981931278,
+     "credito": 0.0005325930439567883,
+     "creditoBasso": 0.0005325930439567883,
+     "creditoAlto": 0.0037305666956519716
     },
     "N747OI7JINV7RUUH6190": {
-     "deflusso": 1.1093095478431056,
-     "credito": 0.3614206271840176,
-     "creditoBasso": 0.3614206271840176,
-     "creditoAlto": 2.531583486103017
+     "deflusso": 1.1157246847546274,
+     "credito": 0.3635107226046706,
+     "creditoBasso": 0.3635107226046706,
+     "creditoAlto": 2.5462236329383843
     },
     "NNVPP80YIZGEY2314M97": {
-     "deflusso": 1.1503429063306445,
-     "credito": 0.34777499802405437,
-     "creditoBasso": 0.34777499802405437,
-     "creditoAlto": 2.436002197043773
+     "deflusso": 1.1569953391467664,
+     "credito": 0.3497861807737805,
+     "creditoBasso": 0.3497861807737805,
+     "creditoAlto": 2.4500895973020587
     },
     "O2RNE8IBXP4R0TD8PU41": {
-     "deflusso": 6.350170125514896,
-     "credito": 1.027708610977914,
-     "creditoBasso": 1.027708610977914,
-     "creditoAlto": 7.1986210868725085
+     "deflusso": 6.386893158184939,
+     "credito": 1.0336518496865252,
+     "creditoBasso": 1.0336518496865252,
+     "creditoAlto": 7.2402507112963175
     },
     "PSNL19R2RXX5U3QWHI44": {
-     "deflusso": 0.20714959989359394,
-     "credito": 0.05335533836857439,
-     "creditoBasso": 0.05335533836857439,
-     "creditoAlto": 0.3737293429036877
+     "deflusso": 0.20834754599174857,
+     "credito": 0.053663892280564486,
+     "creditoBasso": 0.053663892280564486,
+     "creditoAlto": 0.37589061962508774
     },
     "R0MUWSFPU8MPRO8K5P83": {
-     "deflusso": 6.164074973236237,
-     "credito": 1.0147398265826093,
-     "creditoBasso": 1.0147398265826093,
-     "creditoAlto": 7.107780780756643
+     "deflusso": 6.199721817674817,
+     "credito": 1.0206080668134434,
+     "creditoBasso": 1.0206080668134434,
+     "creditoAlto": 7.148885075706862
     },
     "SI5RG2M0WQQLZCXKRM20": {
-     "deflusso": 1.3831759739683112,
-     "credito": 3.2317725451328,
-     "creditoBasso": 0.46138287225754776,
-     "creditoAlto": 3.2317725451328
+     "deflusso": 1.3911748803718365,
+     "credito": 3.250461885167992,
+     "creditoBasso": 0.46405104932310925,
+     "creditoAlto": 3.250461885167992
     },
     "TO822O0VT80V06K0FH57": {
-     "deflusso": 0.9541782422242763,
-     "credito": 1.667765393425269,
-     "creditoBasso": 0.23809794059583803,
-     "creditoAlto": 1.667765393425269
+     "deflusso": 0.9596962548238842,
+     "credito": 1.6774100803892669,
+     "creditoBasso": 0.23947486094259202,
+     "creditoAlto": 1.6774100803892669
     },
     "TUKDD90GPC79G1KOE162": {
-     "deflusso": 0.0003851176922187814,
-     "credito": 9.213528795758911e-05,
-     "creditoBasso": 9.213528795758911e-05,
-     "creditoAlto": 0.0006453648628140426
+     "deflusso": 0.00038734482776217984,
+     "credito": 9.266810631093296e-05,
+     "creditoBasso": 9.266810631093296e-05,
+     "creditoAlto": 0.0006490970076972152
     },
     "VDYMYTQGZZ6DU0912C88": {
-     "deflusso": 0.8223258523027122,
-     "credito": 0.23336583186060883,
-     "creditoBasso": 0.23336583186060883,
-     "creditoAlto": 1.634619171468074
+     "deflusso": 0.82708136255561,
+     "credito": 0.2347153864234157,
+     "creditoBasso": 0.2347153864234157,
+     "creditoAlto": 1.6440721738365782
     },
     "VWMYAEQSTOPNV0SUGU82": {
-     "deflusso": 0.49937586618466057,
-     "credito": 0.1586315227666912,
-     "creditoBasso": 0.1586315227666912,
-     "creditoAlto": 1.111140076703649
+     "deflusso": 0.5022637567271274,
+     "credito": 0.15954888883372825,
+     "creditoBasso": 0.15954888883372825,
+     "creditoAlto": 1.1175657995632349
     }
    }
   },
   {
    "scenario": {
-    "importo": 547.5951446563842,
+    "importo": 550.7618872774004,
     "sostituzione": 0.5,
     "regola": "R3",
     "depositi": "T3"
    },
    "banche": {
     "0W2PZJM8XOY22M4GG883": {
-     "deflusso": 0.03475482159300849,
-     "credito": 0.0030020370117572167,
-     "creditoBasso": 0.0030020370117572167,
-     "creditoAlto": 0.021027873762625944
+     "deflusso": 0.034955808719900304,
+     "credito": 0.0030193977912450717,
+     "creditoBasso": 0.0030193977912450717,
+     "creditoAlto": 0.021149477952734752
     },
     "2138009Y59EAR7H1UO97": {
-     "deflusso": 0.19125864228174885,
-     "credito": 0.074907596530684,
-     "creditoBasso": 0.074907596530684,
-     "creditoAlto": 0.5246928927058568
+     "deflusso": 0.19236469097495154,
+     "credito": 0.07534078714766884,
+     "creditoBasso": 0.07534078714766884,
+     "creditoAlto": 0.5277271916080478
     },
     "213800DBQIB6VBNU5C64": {
-     "deflusso": 2.7153120868432645,
-     "credito": 4.851439657438506,
-     "creditoBasso": 0.6926140786436975,
-     "creditoAlto": 4.851439657438506
+     "deflusso": 2.7310147361429817,
+     "credito": 4.87949553208681,
+     "creditoBasso": 0.6966194657333387,
+     "creditoAlto": 4.87949553208681
     },
     "213800HDJ876ACJXXD05": {
-     "deflusso": 0.45801657904662346,
-     "credito": 0.14814429753263778,
-     "creditoBasso": 0.14814429753263778,
-     "creditoAlto": 1.037681938953102
+     "deflusso": 0.4606652888391641,
+     "credito": 0.14900101597807158,
+     "creditoBasso": 0.14900101597807158,
+     "creditoAlto": 1.0436828534155627
     },
     "213800TC9PZRBHMJW403": {
-     "deflusso": 0.07598836634970633,
-     "credito": 0.024397038060704066,
-     "creditoBasso": 0.024397038060704066,
-     "creditoAlto": 0.17088991058846906
+     "deflusso": 0.07642780705835618,
+     "credito": 0.02453812612733013,
+     "creditoBasso": 0.02453812612733013,
+     "creditoAlto": 0.17187816691002894
     },
     "213800X3Q9LSAKRUWY91": {
-     "deflusso": 3.9375810242213305,
-     "credito": 1.1497865509516056,
-     "creditoBasso": 1.1497865509516056,
-     "creditoAlto": 8.053720308139479
+     "deflusso": 3.960352054561512,
+     "credito": 1.1564357663646727,
+     "creditoBasso": 1.1564357663646727,
+     "creditoAlto": 8.100294971202889
     },
     "222100K6QL2V4MLHWQ08": {
-     "deflusso": 1.1163665182833944,
-     "credito": 0.3456960281997432,
-     "creditoBasso": 0.3456960281997432,
-     "creditoAlto": 2.421439979839018
+     "deflusso": 1.1228224656536765,
+     "credito": 0.3476951882673569,
+     "creditoBasso": 0.3476951882673569,
+     "creditoAlto": 2.4354431667978806
     },
     "254900RNFMDM0P11YR84": {
-     "deflusso": 0.16952106477852652,
-     "credito": 0.06039327514602979,
-     "creditoBasso": 0.06039327514602979,
-     "creditoAlto": 0.4230268184264989
+     "deflusso": 0.1705014050650188,
+     "credito": 0.06074252944511184,
+     "creditoBasso": 0.06074252944511184,
+     "creditoAlto": 0.4254731824397969
     },
     "2W8N8UU78PMDQKZENC08": {
-     "deflusso": 9.438456913671269,
-     "credito": 2.3638130842734224,
-     "creditoBasso": 2.3638130842734224,
-     "creditoAlto": 16.55741183065896
+     "deflusso": 9.493039508270249,
+     "credito": 2.3774830149058097,
+     "creditoBasso": 2.3774830149058097,
+     "creditoAlto": 16.65316334023593
     },
     "391200EEGLNXBBCVKC73": {
-     "deflusso": 0.33113680685391716,
-     "credito": 0.7361430787001054,
-     "creditoBasso": 0.10509520806304518,
-     "creditoAlto": 0.7361430787001054
+     "deflusso": 0.3330517709471608,
+     "credito": 0.7404001939890815,
+     "creditoBasso": 0.1057029736319796,
+     "creditoAlto": 0.7404001939890815
     },
     "485100FX5Y9YLAQLNP12": {
-     "deflusso": 1.4522056875568274,
-     "credito": 0.3729007242275169,
-     "creditoBasso": 0.053237040914320154,
-     "creditoAlto": 0.3729007242275169
+     "deflusso": 1.460603792781362,
+     "credito": 0.37505720904726475,
+     "creditoBasso": 0.053544910712154024,
+     "creditoAlto": 0.37505720904726475
     },
     "5299007QVIQ7IO64NX37": {
-     "deflusso": 0.07273040411835303,
-     "credito": 0.0030382526976924906,
-     "creditoBasso": 0.0030382526976924906,
-     "creditoAlto": 0.02128154780764649
+     "deflusso": 0.07315100403201708,
+     "credito": 0.003055822912485461,
+     "creditoBasso": 0.003055822912485461,
+     "creditoAlto": 0.021404618994711085
     },
     "529900GGYMNGRQTDOO93": {
-     "deflusso": 0.02752798053237159,
-     "credito": 0.007303332508423467,
-     "creditoBasso": 0.007303332508423467,
-     "creditoAlto": 0.051156449248344865
+     "deflusso": 0.0276871748387365,
+     "credito": 0.0073455676789788765,
+     "creditoBasso": 0.0073455676789788765,
+     "creditoAlto": 0.05145228698495635
     },
     "529900HEKOENJHPNN480": {
      "deflusso": 0.0,
@@ -3566,430 +3566,430 @@
      "creditoAlto": 0.0
     },
     "529900HNOAA1KXQJUQ27": {
-     "deflusso": 0.9335327413743658,
-     "credito": 0.16791470638127035,
-     "creditoBasso": 0.16791470638127035,
-     "creditoAlto": 1.1761644626116647
+     "deflusso": 0.9389313610463488,
+     "credito": 0.16888575709744622,
+     "creditoBasso": 0.16888575709744622,
+     "creditoAlto": 1.182966221483019
     },
     "529900JG015JC10LED24": {
-     "deflusso": 0.15944456582932903,
-     "credito": 0.045578298161297694,
-     "creditoBasso": 0.045578298161297694,
-     "creditoAlto": 0.31925479142913515
+     "deflusso": 0.16036663372424803,
+     "credito": 0.04584187745119688,
+     "creditoBasso": 0.04584187745119688,
+     "creditoAlto": 0.32110104182935867
     },
     "529900JZTYE3W7WQH904": {
-     "deflusso": 0.3489979143168141,
-     "credito": 0.10923835629951868,
-     "creditoBasso": 0.10923835629951868,
-     "creditoAlto": 0.7651639061433407
+     "deflusso": 0.35101616919123657,
+     "credito": 0.10987008169394401,
+     "creditoBasso": 0.10987008169394401,
+     "creditoAlto": 0.7695888488720932
     },
     "529900ODI3047E2LIV03": {
-     "deflusso": 6.307785545039255,
-     "credito": 2.0610975515799477,
-     "creditoBasso": 2.0610975515799477,
-     "creditoAlto": 14.437030242245937
+     "deflusso": 6.344263467688186,
+     "credito": 2.0730168783423433,
+     "creditoBasso": 2.0730168783423433,
+     "creditoAlto": 14.520519585486388
     },
     "529900RWC8ZYB066JF16": {
-     "deflusso": 0.23630833723850717,
-     "credito": 0.4121577331309065,
-     "creditoBasso": 0.05884155400153116,
-     "creditoAlto": 0.4121577331309065
+     "deflusso": 0.23767490830937427,
+     "credito": 0.41454124122593555,
+     "creditoBasso": 0.05918183469751946,
+     "creditoAlto": 0.41454124122593555
     },
     "529900S9YO2JHTIIDG38": {
-     "deflusso": 0.9930420554062467,
-     "credito": 2.231764821068103,
-     "creditoBasso": 0.31861712078052234,
-     "creditoAlto": 2.231764821068103
+     "deflusso": 0.9987848174303509,
+     "credito": 2.244671116618616,
+     "creditoBasso": 0.320459683531502,
+     "creditoAlto": 2.244671116618616
     },
     "529900SSGT49ZZSWYE62": {
-     "deflusso": 0.7788101262377077,
-     "credito": 0.25211982582679304,
-     "creditoBasso": 0.25211982582679304,
-     "creditoAlto": 1.7659821813581944
+     "deflusso": 0.7833139850547607,
+     "credito": 0.2535778347332634,
+     "creditoBasso": 0.2535778347332634,
+     "creditoAlto": 1.776194855988777
     },
     "529900SXEWPJ1MRRX537": {
-     "deflusso": 0.2090417270372483,
-     "credito": 0.04709702219105753,
-     "creditoBasso": 0.04709702219105753,
-     "creditoAlto": 0.32989274727477713
+     "deflusso": 0.21025061530632727,
+     "credito": 0.04736938426174199,
+     "creditoBasso": 0.04736938426174199,
+     "creditoAlto": 0.331800516971703
     },
     "529900V3O1M5IHMOSF46": {
-     "deflusso": 0.0014120688950954694,
-     "credito": 1.7967572950745712e-05,
-     "creditoBasso": 1.7967572950745712e-05,
-     "creditoAlto": 0.00012585449624683332
+     "deflusso": 0.0014202348892565682,
+     "credito": 1.807147942182125e-05,
+     "creditoBasso": 1.807147942182125e-05,
+     "creditoAlto": 0.00012658231277552345
     },
     "529900XSTAE561178282": {
-     "deflusso": 0.25489249372341505,
-     "credito": 0.07140687820754842,
-     "creditoBasso": 0.07140687820754842,
-     "creditoAlto": 0.5001719881703335
+     "deflusso": 0.2563665369678225,
+     "credito": 0.0718198241711133,
+     "creditoBasso": 0.0718198241711133,
+     "creditoAlto": 0.5030644826860974
     },
     "5493001BABFV7P27OW30": {
-     "deflusso": 1.428819404034715,
-     "credito": 3.196947652093216,
-     "creditoBasso": 0.45641110863486833,
-     "creditoAlto": 3.196947652093216
+     "deflusso": 1.4370822663859346,
+     "credito": 3.215435599778352,
+     "creditoBasso": 0.4590505339923125,
+     "creditoAlto": 3.215435599778352
     },
     "54930056IRBXK0Q1FP96": {
-     "deflusso": 1.543312767915947,
-     "credito": 0.44536858142402275,
-     "creditoBasso": 0.44536858142402275,
-     "creditoAlto": 3.1195998821288127
+     "deflusso": 1.552237745369472,
+     "credito": 0.44794414784863373,
+     "creditoBasso": 0.44794414784863373,
+     "creditoAlto": 3.137640527674443
     },
     "5493006QMFDDMYWIAM13": {
-     "deflusso": 21.341228764314724,
-     "credito": 5.7508317334138335,
-     "creditoBasso": 5.7508317334138335,
-     "creditoAlto": 40.28190300343612
+     "deflusso": 21.464645086340774,
+     "credito": 5.784088792272384,
+     "creditoBasso": 5.784088792272384,
+     "creditoAlto": 40.51485324110974
     },
     "5493007SJLLCTM6J6M37": {
-     "deflusso": 1.6708910486659299,
-     "credito": 0.42093203120667916,
-     "creditoBasso": 0.42093203120667916,
-     "creditoAlto": 2.9484332072504125
+     "deflusso": 1.68055381129361,
+     "credito": 0.4233662810658695,
+     "creditoBasso": 0.4233662810658695,
+     "creditoAlto": 2.965483995946646
     },
     "5493008QOCP58OLEN998": {
-     "deflusso": 0.8636637064131731,
-     "credito": 2.4203195758275973,
-     "creditoBasso": 0.3455360741145906,
-     "creditoAlto": 2.4203195758275973
+     "deflusso": 0.8686582734688028,
+     "credito": 2.434316283490268,
+     "creditoBasso": 0.34753430916775924,
+     "creditoAlto": 2.434316283490268
     },
     "549300C9KPZR0VZ16R05": {
-     "deflusso": 0.008078101121245197,
-     "credito": 4.0119496537021155e-05,
-     "creditoBasso": 4.0119496537021155e-05,
-     "creditoAlto": 0.000281018423589248
+     "deflusso": 0.00812481677854632,
+     "credito": 4.035150757812931e-05,
+     "creditoBasso": 4.035150757812931e-05,
+     "creditoAlto": 0.00028264355308127307
     },
     "549300DYPOFMXOR7XM56": {
-     "deflusso": 0.8554853092047346,
-     "credito": 2.893789140312628,
-     "creditoBasso": 0.41313079018383586,
-     "creditoAlto": 2.893789140312628
+     "deflusso": 0.8604325805908093,
+     "credito": 2.9105239223797925,
+     "creditoBasso": 0.4155199254676233,
+     "creditoAlto": 2.9105239223797925
     },
     "549300L7YCATGO57ZE10": {
-     "deflusso": 0.7763587600770464,
-     "credito": 0.4558441076413906,
-     "creditoBasso": 0.06507842391384047,
-     "creditoAlto": 0.4558441076413906
+     "deflusso": 0.7808484426440422,
+     "credito": 0.45848025403219345,
+     "creditoBasso": 0.06545477242738663,
+     "creditoAlto": 0.45848025403219345
     },
     "549300NYKK9MWM7GGW15": {
-     "deflusso": 5.0182489710820155,
-     "credito": 1.6147582873281872,
-     "creditoBasso": 1.6147582873281872,
-     "creditoAlto": 11.310631178133264
+     "deflusso": 5.047269503960495,
+     "credito": 1.624096434207356,
+     "creditoBasso": 1.624096434207356,
+     "creditoAlto": 11.376040556159916
     },
     "549300OLBL49CW8CT155": {
-     "deflusso": 0.907509670868016,
-     "credito": 2.1942969408447053,
-     "creditoBasso": 0.3132680320208854,
-     "creditoAlto": 2.1942969408447053
+     "deflusso": 0.9127577991280383,
+     "credito": 2.2069865596507645,
+     "creditoBasso": 0.31507966099255,
+     "creditoAlto": 2.2069865596507645
     },
     "549300TK038P6EV4YU51": {
-     "deflusso": 0.19352054943489339,
-     "credito": 0.07370909560796617,
-     "creditoBasso": 0.07370909560796617,
-     "creditoAlto": 0.5162979508684977
+     "deflusso": 0.19463967873674745,
+     "credito": 0.07413535529433497,
+     "creditoBasso": 0.07413535529433497,
+     "creditoAlto": 0.5192837018235844
     },
     "549300TRUWO2CD2G5692": {
-     "deflusso": 10.44072320558162,
-     "credito": 2.524339259282306,
-     "creditoBasso": 2.524339259282306,
-     "creditoAlto": 17.681823065585135
+     "deflusso": 10.501101905962711,
+     "credito": 2.538937512755299,
+     "creditoBasso": 2.538937512755299,
+     "creditoAlto": 17.78407704512725
     },
     "549300U4LIZV0REEQQ46": {
-     "deflusso": 1.2658267402122474,
-     "credito": 3.214564015302386,
-     "creditoBasso": 0.458926102540742,
-     "creditoAlto": 3.214564015302386
+     "deflusso": 1.2731470160185048,
+     "credito": 3.233153838412726,
+     "creditoBasso": 0.46158007210748214,
+     "creditoAlto": 3.233153838412726
     },
     "5UMCZOEYKCVFAW8ZLO05": {
-     "deflusso": 3.0988436944453492,
-     "credito": 5.178465805940562,
-     "creditoBasso": 0.7393018518678498,
-     "creditoAlto": 5.178465805940562
+     "deflusso": 3.116764306961418,
+     "credito": 5.208412872745616,
+     "creditoBasso": 0.7435772343414753,
+     "creditoAlto": 5.208412872745616
     },
     "635400AKJBGNS5WNQL34": {
-     "deflusso": 2.197475455696921,
-     "credito": 4.038575099859475,
-     "creditoBasso": 0.5765657555966425,
-     "creditoAlto": 4.038575099859475
+     "deflusso": 2.210183455853788,
+     "credito": 4.061930178920532,
+     "creditoBasso": 0.5799000352554079,
+     "creditoAlto": 4.061930178920532
     },
     "635400C8EK6DRI12LJ39": {
-     "deflusso": 2.0384107262030517,
-     "credito": 0.6787246247176638,
-     "creditoBasso": 0.6787246247176638,
-     "creditoAlto": 4.754150489235518
+     "deflusso": 2.050198855058458,
+     "credito": 0.6826496890978009,
+     "creditoBasso": 0.6826496890978009,
+     "creditoAlto": 4.781643740641965
     },
     "635400L14KNHZXPUZM19": {
-     "deflusso": 0.4418905751212433,
-     "credito": 0.0953610912032551,
-     "creditoBasso": 0.0953610912032551,
-     "creditoAlto": 0.6679601150268821
+     "deflusso": 0.44444602823604384,
+     "credito": 0.09591256437617646,
+     "creditoBasso": 0.09591256437617646,
+     "creditoAlto": 0.6718229282494534
     },
     "724500A1FNICHSDF2I11": {
-     "deflusso": 0.4255347586522874,
-     "credito": 1.2274183453168424,
-     "creditoBasso": 0.17523194894293542,
-     "creditoAlto": 1.2274183453168424
+     "deflusso": 0.4279956260834507,
+     "credito": 1.234516505382471,
+     "creditoBasso": 0.176245315271502,
+     "creditoAlto": 1.234516505382471
     },
     "724500JIWG886A9RRT57": {
-     "deflusso": 0.03090867913465082,
-     "credito": 0.0001479978763289346,
-     "creditoBasso": 0.0001479978763289346,
-     "creditoAlto": 0.00103665632648544
+     "deflusso": 0.031087424020412056,
+     "credito": 0.00014885374802057425,
+     "creditoBasso": 0.00014885374802057425,
+     "creditoAlto": 0.0010426513098311877
     },
     "7437003B5WFBOIEFY714": {
-     "deflusso": 2.081129834015861,
-     "credito": 0.7557989693326813,
-     "creditoBasso": 0.7557989693326813,
-     "creditoAlto": 5.294020445053634
+     "deflusso": 2.093165007463905,
+     "credito": 0.7601697546335767,
+     "creditoBasso": 0.7601697546335767,
+     "creditoAlto": 5.324635764315461
     },
     "7CUNS533WID6K7DGFI87": {
-     "deflusso": 10.4305319994067,
-     "credito": 3.3689784103066946,
-     "creditoBasso": 3.3689784103066946,
-     "creditoAlto": 23.598127685799046
+     "deflusso": 10.490851764044352,
+     "credito": 3.388461211834995,
+     "creditoBasso": 3.388461211834995,
+     "creditoAlto": 23.734595653873697
     },
     "7LTWFZYICNSX8D621K86": {
-     "deflusso": 5.226190957565529,
-     "credito": 0.8646619337923258,
-     "creditoBasso": 0.8646619337923258,
-     "creditoAlto": 6.056554905860531
+     "deflusso": 5.2564140189136666,
+     "credito": 0.8696622735967053,
+     "creditoBasso": 0.8696622735967053,
+     "creditoAlto": 6.091579961769212
     },
     "7LVZJ6XRIE7VNZ4UBX81": {
-     "deflusso": 0.7552767893836315,
-     "credito": 0.18785830527304176,
-     "creditoBasso": 0.18785830527304176,
-     "creditoAlto": 1.3158601020145715
+     "deflusso": 0.7596445549179777,
+     "credito": 0.1889446898179473,
+     "creditoBasso": 0.1889446898179473,
+     "creditoAlto": 1.3234697207429462
     },
     "815600AD83B2B6317788": {
-     "deflusso": 0.9536974429576932,
-     "credito": 0.343759034709545,
-     "creditoBasso": 0.343759034709545,
-     "creditoAlto": 2.407872240856654
+     "deflusso": 0.9592126750952306,
+     "credito": 0.3457469931441604,
+     "creditoBasso": 0.3457469931441604,
+     "creditoAlto": 2.4217969655834723
     },
     "815600E4E6DCD2D25E30": {
-     "deflusso": 2.415922123424877,
-     "credito": 0.6181894779964586,
-     "creditoBasso": 0.6181894779964586,
-     "creditoAlto": 4.330129926374287
+     "deflusso": 2.4298934006211104,
+     "credito": 0.6217644676342202,
+     "creditoBasso": 0.6217644676342202,
+     "creditoAlto": 4.3551710669435515
     },
     "851WYGNLUQLFZBSYGB56": {
-     "deflusso": 3.2718895894093727,
-     "credito": 0.7065016677146712,
-     "creditoBasso": 0.7065016677146712,
-     "creditoAlto": 4.948715763198683
+     "deflusso": 3.2908109263042493,
+     "credito": 0.7105873667293602,
+     "creditoBasso": 0.7105873667293602,
+     "creditoAlto": 4.977334185548739
     },
     "95980020140005881190": {
-     "deflusso": 1.1628632069016978,
-     "credito": 2.5164316319207622,
-     "creditoBasso": 0.35925747804372166,
-     "creditoAlto": 2.5164316319207622
+     "deflusso": 1.1695880446137232,
+     "credito": 2.5309841555861747,
+     "creditoBasso": 0.3613350639732933,
+     "creditoAlto": 2.5309841555861747
     },
     "96950001WI712W7PQG45": {
-     "deflusso": 0.5785384995197064,
-     "credito": 1.8666597861819223,
-     "creditoBasso": 0.2664930287168106,
-     "creditoAlto": 1.8666597861819223
+     "deflusso": 0.5818841875562166,
+     "credito": 1.877454679382718,
+     "creditoBasso": 0.2680341578529552,
+     "creditoAlto": 1.877454679382718
     },
     "9695000CG7B84NLR5984": {
-     "deflusso": 10.22215541473159,
-     "credito": 3.5806379709535814,
-     "creditoBasso": 3.5806379709535814,
-     "creditoAlto": 25.080704517631773
+     "deflusso": 10.281270137618325,
+     "credito": 3.6013447996822454,
+     "creditoBasso": 3.6013447996822454,
+     "creditoAlto": 25.22574622725273
     },
     "96950066U5XAAIRCPA78": {
-     "deflusso": 3.6455561170250834,
-     "credito": 0.7106914270051894,
-     "creditoBasso": 0.7106914270051894,
-     "creditoAlto": 4.978063079408231
+     "deflusso": 3.666638367380562,
+     "credito": 0.7148013553970866,
+     "creditoBasso": 0.7148013553970866,
+     "creditoAlto": 5.006851217282541
     },
     "9CZ7TVMR36CYD5TZBS50": {
-     "deflusso": 0.058032617767227686,
-     "credito": 0.014286453248566632,
-     "creditoBasso": 0.014286453248566632,
-     "creditoAlto": 0.10006996391116174
+     "deflusso": 0.0583682203851215,
+     "credito": 0.014369071805080283,
+     "creditoBasso": 0.014369071805080283,
+     "creditoAlto": 0.10064866849408842
     },
     "9ZHRYM6F437SQJ6OUG95": {
-     "deflusso": 2.4457418146310594,
-     "credito": 0.5981593256654233,
-     "creditoBasso": 0.5981593256654233,
-     "creditoAlto": 4.189828020363928
+     "deflusso": 2.4598855390960632,
+     "credito": 0.6016184809359317,
+     "creditoBasso": 0.6016184809359317,
+     "creditoAlto": 4.214057795036492
     },
     "A5GWLFH3KM7YV2SFQL84": {
-     "deflusso": 1.7568371127586868,
-     "credito": 0.549516163773684,
-     "creditoBasso": 0.549516163773684,
-     "creditoAlto": 3.8491052832129475
+     "deflusso": 1.7669969014592373,
+     "credito": 0.552694015647903,
+     "creditoBasso": 0.552694015647903,
+     "creditoAlto": 3.8713646583591212
     },
     "AT0000000000043000VB": {
-     "deflusso": 0.5164532566307938,
-     "credito": 1.4279929616612541,
-     "creditoBasso": 0.20386691359424186,
-     "creditoAlto": 1.4279929616612541
+     "deflusso": 0.5194399057190753,
+     "credito": 1.4362510446963797,
+     "creditoBasso": 0.20504587591812995,
+     "creditoAlto": 1.4362510446963797
     },
     "B81CK4ESI35472RHJ606": {
-     "deflusso": 0.8853351477838411,
-     "credito": 0.1624586836338615,
-     "creditoBasso": 0.1624586836338615,
-     "creditoAlto": 1.137947559512468
+     "deflusso": 0.8904550407809386,
+     "credito": 0.16339818217149074,
+     "creditoBasso": 0.16339818217149074,
+     "creditoAlto": 1.1445283100402155
     },
     "BFXS5XCH7N0Y05NIXW11": {
-     "deflusso": 1.7292978851825838,
-     "credito": 0.5470206606956873,
-     "creditoBasso": 0.5470206606956873,
-     "creditoAlto": 3.831625444192694
+     "deflusso": 1.7392984145351171,
+     "credito": 0.5501840810760643,
+     "creditoBasso": 0.5501840810760643,
+     "creditoAlto": 3.853783733433022
     },
     "DG3RU1DBUFHT4ZF9WN62": {
-     "deflusso": 2.7718151480376916,
-     "credito": 1.0553531793303503,
-     "creditoBasso": 1.0553531793303503,
-     "creditoAlto": 7.3922584375316385
+     "deflusso": 2.787844554529923,
+     "credito": 1.061456286572668,
+     "creditoBasso": 1.061456286572668,
+     "creditoAlto": 7.435007866718756
     },
     "DIZES5CFO5K3I5R58746": {
-     "deflusso": 0.3711975154993457,
-     "credito": 0.07285160992963928,
-     "creditoBasso": 0.07285160992963928,
-     "creditoAlto": 0.5102916622962714
+     "deflusso": 0.3733441506633312,
+     "credito": 0.07327291077648773,
+     "creditoBasso": 0.07327291077648773,
+     "creditoAlto": 0.5132426788856477
     },
     "DSNHHQ2B9X5N6OUJ1236": {
-     "deflusso": 0.21261776148863143,
-     "credito": 0.05239748832439491,
-     "creditoBasso": 0.05239748832439491,
-     "creditoAlto": 0.36702004860330134
+     "deflusso": 0.21384732996428624,
+     "credito": 0.05270050298975537,
+     "creditoBasso": 0.05270050298975537,
+     "creditoAlto": 0.36914252547699394
     },
     "DZZ47B9A52ZJ6LT6VV95": {
-     "deflusso": 0.08856548851438385,
-     "credito": 0.03243866468128765,
-     "creditoBasso": 0.03243866468128765,
-     "creditoAlto": 0.22721776689455228
+     "deflusso": 0.08907766271820303,
+     "credito": 0.032626257473184206,
+     "creditoBasso": 0.032626257473184206,
+     "creditoAlto": 0.22853176719878918
     },
     "F0HUI1NY1AZMJMD8LP67": {
-     "deflusso": 1.2547549566343221,
-     "credito": 0.09957152790493143,
-     "creditoBasso": 0.09957152790493143,
-     "creditoAlto": 0.6974522668896443
+     "deflusso": 1.2620112043181813,
+     "credito": 0.10014735003252559,
+     "creditoBasso": 0.10014735003252559,
+     "creditoAlto": 0.7014856332210239
     },
     "FR9695005MSX1OYEMGDF": {
-     "deflusso": 12.485186077244457,
-     "credito": 3.733509077560094,
-     "creditoBasso": 3.733509077560094,
-     "creditoAlto": 26.151495556877848
+     "deflusso": 12.557387906037041,
+     "credito": 3.7550999598702,
+     "creditoBasso": 3.7550999598702,
+     "creditoAlto": 26.302729650882192
     },
     "FR969500TJ5KRTCJQWXH": {
-     "deflusso": 19.84042390388857,
-     "credito": 5.603567251240805,
-     "creditoBasso": 5.603567251240805,
-     "creditoAlto": 39.250383762092625
+     "deflusso": 19.95516107168231,
+     "credito": 5.635972679625987,
+     "creditoBasso": 5.635972679625987,
+     "creditoAlto": 39.47736872418293
     },
     "J48C8PCSJVUBR8KCW529": {
-     "deflusso": 0.7620189067240675,
-     "credito": 0.24444281559644937,
-     "creditoBasso": 0.24444281559644937,
-     "creditoAlto": 1.7122082933728622
+     "deflusso": 0.7664256619217557,
+     "credito": 0.24585642835416702,
+     "creditoBasso": 0.24585642835416702,
+     "creditoAlto": 1.7221099936190971
     },
     "J4CP7MHCXR8DAQMKIL78": {
-     "deflusso": 1.8064888077527592,
-     "credito": 0.567494002848571,
-     "creditoBasso": 0.567494002848571,
-     "creditoAlto": 3.9750316888871553
+     "deflusso": 1.8169357321963449,
+     "credito": 0.5707758205628594,
+     "creditoBasso": 0.5707758205628594,
+     "creditoAlto": 3.998019296414224
     },
     "JEUVK5RWVJEN8W0C9M24": {
-     "deflusso": 3.9324391203187354,
-     "credito": 1.0155221827900518,
-     "creditoBasso": 1.0155221827900518,
-     "creditoAlto": 7.1132608223094556
+     "deflusso": 3.9551804150295924,
+     "credito": 1.0213949473866897,
+     "creditoBasso": 1.0213949473866897,
+     "creditoAlto": 7.1543968083389675
     },
     "JU1U6S0DG9YLT7N8ZV32": {
-     "deflusso": 3.416039631317977,
-     "credito": 6.780902418652702,
-     "creditoBasso": 0.9680731520316744,
-     "creditoAlto": 6.780902418652702
+     "deflusso": 3.4357945878787466,
+     "credito": 6.820116376094884,
+     "creditoBasso": 0.9736715188921476,
+     "creditoAlto": 6.820116376094884
     },
     "K8MS7FD7N5Z2WQ51AZ71": {
-     "deflusso": 9.98460743722987,
-     "credito": 2.896160883041855,
-     "creditoBasso": 2.896160883041855,
-     "creditoAlto": 20.286260697769364
+     "deflusso": 10.04234842020632,
+     "credito": 2.9129093808967856,
+     "creditoBasso": 2.9129093808967856,
+     "creditoAlto": 20.403576139660252
     },
     "LOO0AWXR8GF142JCO404": {
-     "deflusso": 1.777229816547778,
-     "credito": 0.5454586865150219,
-     "creditoBasso": 0.5454586865150219,
-     "creditoAlto": 3.8206845411449035
+     "deflusso": 1.7875075362505966,
+     "credito": 0.5486130739989987,
+     "creditoBasso": 0.5486130739989987,
+     "creditoAlto": 3.8427795591449145
     },
     "M6AD1Y1KW32H8THQ6F76": {
-     "deflusso": 3.2485436701964705,
-     "credito": 5.299360305153717,
-     "creditoBasso": 0.7565613125842632,
-     "creditoAlto": 5.299360305153717
+     "deflusso": 3.2673299976448247,
+     "credito": 5.330006504825525,
+     "creditoBasso": 0.7609365065160428,
+     "creditoAlto": 5.330006504825525
     },
     "N1FBEDJ5J41VKZLO2475": {
-     "deflusso": 0.8048112293771269,
-     "credito": 0.04982318282370982,
-     "creditoBasso": 0.04982318282370982,
-     "creditoAlto": 0.3489882352436273
+     "deflusso": 0.8094654525688618,
+     "credito": 0.05011131028083245,
+     "creditoBasso": 0.05011131028083245,
+     "creditoAlto": 0.35100643414397154
     },
     "N747OI7JINV7RUUH6190": {
-     "deflusso": 2.4319922393701483,
-     "credito": 0.7923596819020071,
-     "creditoBasso": 0.7923596819020071,
-     "creditoAlto": 5.5501112412591835
+     "deflusso": 2.4460564500439426,
+     "credito": 0.7969418977969792,
+     "creditoBasso": 0.7969418977969792,
+     "creditoAlto": 5.582207533548454
     },
     "NNVPP80YIZGEY2314M97": {
-     "deflusso": 2.9014845171646955,
-     "credito": 0.8771851998831207,
-     "creditoBasso": 0.8771851998831207,
-     "creditoAlto": 6.14427456335365
+     "deflusso": 2.9182638015947826,
+     "credito": 0.8822579617330046,
+     "creditoBasso": 0.8822579617330046,
+     "creditoAlto": 6.179806902025513
     },
     "O2RNE8IBXP4R0TD8PU41": {
-     "deflusso": 7.639812054605623,
-     "credito": 1.236423667331974,
-     "creditoBasso": 1.236423667331974,
-     "creditoAlto": 8.660573034894483
+     "deflusso": 7.683993086314835,
+     "credito": 1.2435739051731631,
+     "creditoBasso": 1.2435739051731631,
+     "creditoAlto": 8.710657127165307
     },
     "PSNL19R2RXX5U3QWHI44": {
-     "deflusso": 0.7297499131591112,
-     "credito": 0.18796103666645916,
-     "creditoBasso": 0.18796103666645916,
-     "creditoAlto": 1.316579687670504
+     "deflusso": 0.7339700567729374,
+     "credito": 0.189048015306994,
+     "creditoBasso": 0.189048015306994,
+     "creditoAlto": 1.3241934677625948
     },
     "R0MUWSFPU8MPRO8K5P83": {
-     "deflusso": 14.436935917910795,
-     "credito": 2.3766313539878468,
-     "creditoBasso": 2.3766313539878468,
-     "creditoAlto": 16.647197851402403
+     "deflusso": 14.520424715673634,
+     "credito": 2.3903754126716397,
+     "creditoBasso": 2.3903754126716397,
+     "creditoAlto": 16.743468593520852
     },
     "SI5RG2M0WQQLZCXKRM20": {
-     "deflusso": 4.197317893549126,
-     "credito": 9.806978278150368,
-     "creditoBasso": 1.4000898092147334,
-     "creditoAlto": 9.806978278150368
+     "deflusso": 4.221590982156945,
+     "credito": 9.863692031732468,
+     "creditoBasso": 1.4081865283243828,
+     "creditoAlto": 9.863692031732468
     },
     "TO822O0VT80V06K0FH57": {
-     "deflusso": 3.4456641927975142,
-     "credito": 6.0225220444311915,
-     "creditoBasso": 0.8598032442842849,
-     "creditoAlto": 6.0225220444311915
+     "deflusso": 3.4655904681918814,
+     "credito": 6.057350288308477,
+     "creditoBasso": 0.8647754862881316,
+     "creditoAlto": 6.057350288308477
     },
     "TUKDD90GPC79G1KOE162": {
-     "deflusso": 0.10263764324657874,
-     "credito": 0.024554958151441313,
-     "creditoBasso": 0.024554958151441313,
-     "creditoAlto": 0.17199606741451748
+     "deflusso": 0.10323119671863072,
+     "credito": 0.024696959469923115,
+     "creditoBasso": 0.024696959469923115,
+     "creditoAlto": 0.17299072064079932
     },
     "VDYMYTQGZZ6DU0912C88": {
-     "deflusso": 1.1143644236606562,
-     "credito": 0.3162427400223658,
-     "creditoBasso": 0.3162427400223658,
-     "creditoAlto": 2.2151333875943036
+     "deflusso": 1.1208087929181025,
+     "credito": 0.3180715717298569,
+     "creditoBasso": 0.3180715717298569,
+     "creditoAlto": 2.227943503568091
     },
     "VWMYAEQSTOPNV0SUGU82": {
-     "deflusso": 2.0738290553521126,
-     "credito": 0.6587716453375128,
-     "creditoBasso": 0.6587716453375128,
-     "creditoAlto": 4.614389143872056
+     "deflusso": 2.085822008398485,
+     "credito": 0.6625813216415574,
+     "creditoBasso": 0.6625813216415574,
+     "creditoAlto": 4.641074155443925
     }
    }
   }
