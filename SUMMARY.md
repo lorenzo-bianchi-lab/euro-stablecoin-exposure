@@ -1,6 +1,6 @@
 # Summary - euro area exposure to dollar stablecoins
 
-Page generated on 30 November 2026 by `src/summary.py`. Do not edit it by hand: it is regenerated with
+Page generated on 7 December 2026 by `src/summary.py`. Do not edit it by hand: it is regenerated with
 `.venv/bin/python src/run_all.py`. Interactive version: [application](https://lorenzo-bianchi-lab.github.io/euro-stablecoin-exposure/).
 
 The programme estimates a range for the dollar stablecoins held by euro area residents, not
@@ -19,24 +19,25 @@ held × dollar share, from the ECB consumer survey. The programme estimates a ra
 | **Centre** | **15.4** | Reference level of the programme |
 | Maximum | 23.1 | High assumptions on amounts and dollar share |
 | Declared upper extreme | 42.0 | Individuals variant: counts the same household more than once |
-| Comparison: ESM assumption, 7.5% share | 16.7 | Share assumed by the ESM × circulation of USDT and USDC on 30 November 2026 (USD 243.0 bn) |
-| Comparison: ESM assumption, 15% share | 33.5 | As above, double share |
+| Comparison: ESM assumption, 7.5% share | 16.6 | Share assumed by the ESM × circulation of USDT and USDC on 7 December 2026 (USD 240.8 bn) |
+| Comparison: ESM assumption, 15% share | 33.2 | As above, double share |
 
 The survey covers 11 countries and is described as experimental by the ECB; the extension to 21 countries is an assumption.
 The two other routes attempted (exchange reserves, national data) do not confirm the estimate: the
 criterion set in report 08 would have published only the minimum. The choice of the range as the
 reference was made on 25 November 2026, after the results, and is recorded in the log of SPEC.md.
 
-## 2. Trend: EUR share of stablecoin/fiat volumes, week 23-29 November 2026
+## 2. Trend: EUR share of stablecoin/fiat volumes, week 30 November-6 December 2026
 
 | Series | Last week | Change (points) | 52-week mean | Share deviation | Volume deviation | Status |
 |---|---|---|---|---|---|---|
-| USDT | 10.0% | -0.1 | 13.5% | -1.2 | -0.6 | none |
-| USDT without Coinbase | 8.7% | -0.3 | 13.2% | -1.6 | -1.0 | none |
-| USDC | 50.5% | -3.8 | 48.6% | +0.2 | +1.4 | none |
-| USDC without Coinbase | 43.8% | -3.9 | 44.6% | -0.1 | +0.9 | none |
+| USDT | 7.7% | -2.3 | 13.5% | -2.1 | +0.1 | to be checked |
+| USDT without Coinbase | 6.6% | -2.1 | 13.1% | -2.3 | -0.4 | to be checked |
+| USDC | 45.4% | -5.1 | 48.4% | -0.4 | +3.1 | to be checked |
+| USDC without Coinbase | 39.9% | -3.8 | 44.4% | -0.6 | +3.1 | to be checked |
 
-No series is flagged: share and volume against the euro are within 2 standard deviations of the previous 52 weeks.
+To watch: USDT (to be checked), USDT without Coinbase (to be checked), USDC (to be checked), USDC without Coinbase (to be checked). A deviation above 2 only in volume or only in share usually indicates
+a movement of the other currencies, not of the euro.
 The index measures trading in euro on 24 exchanges, not holdings or residence. Test of the predictive
 content for households' sight deposits: outcome **no** (p = 0.35, 44 months).
 Bybit is out of the index for the whole history. Without it, the index changes on average by -0.40 points for USDT
@@ -74,13 +75,13 @@ The ranking orders the funding structure, not the probability that deposits leav
 |---|---|---|---|---|---|
 | Own estimate, minimum | 9.7 | 8.9 | 0.11% | 0.07% | 4.5 (from 1.5 to 10.8) |
 | **Own estimate, centre** | 16.7 | 15.4 | 0.19% | 0.12% | 7.7 (from 2.7 to 18.6) |
-| Own estimate, maximum | 25.2 | 23.1 | 0.28% | 0.18% | 11.6 (from 4.0 to 28.0) |
-| Comparison: ESM assumption today (7.5%) | 18.2 | 16.7 | 0.21% | 0.13% | 8.4 (from 2.9 to 20.2) |
-| ESM base 2030 | 143 | 131.3 | 1.6% | 1.0% | 65.6 (from 22.7 to 158.8) |
-| ESM high 2030 | 300 | 275.4 | 3.4% | 2.2% | 137.7 (from 47.6 to 333.2) |
-| ESM high 2030, 15% share | 600 | 550.8 | 6.7% | 4.4% | 275.4 (from 95.1 to 666.4) |
+| Own estimate, maximum | 25.1 | 23.1 | 0.28% | 0.18% | 11.6 (from 4.0 to 28.0) |
+| Comparison: ESM assumption today (7.5%) | 18.1 | 16.6 | 0.20% | 0.13% | 8.3 (from 2.9 to 20.1) |
+| ESM base 2030 | 143 | 131.6 | 1.6% | 1.1% | 65.8 (from 22.7 to 159.3) |
+| ESM high 2030 | 300 | 276.1 | 3.4% | 2.2% | 138.1 (from 47.7 to 334.1) |
+| ESM high 2030, 15% share | 600 | 552.2 | 6.8% | 4.4% | 276.1 (from 95.4 to 668.2) |
 
-For the area to lose 5% of its sight deposits, USD 444 billion of stablecoins held by residents would
+For the area to lose 5% of its sight deposits, USD 443 billion of stablecoins held by residents would
 be needed, 27 times the centre of the own estimate.
 In the ESM high scenario the required increase in wholesale funding is highest in
 Latvia (+39%), Lithuania (+27%), Slovenia (+26%) and lowest in France (+0.7%).
@@ -128,14 +129,14 @@ Public bank-level data, not supervisory data: the ordering of banks is not a jud
 
 | Module | Data as at | Last run | Details |
 |---|---|---|---|
-| 1 - Level | 30 November 2026 | succeeded | [06_module1_level.md](reports/06_module1_level.md) |
-| 2 - Trend | week 23-29 November 2026 | succeeded | [03_module2_weekly_index.md](reports/03_module2_weekly_index.md) |
+| 1 - Level | 7 December 2026 | succeeded | [06_module1_level.md](reports/06_module1_level.md) |
+| 2 - Trend | week 30 November-6 December 2026 | succeeded | [03_module2_weekly_index.md](reports/03_module2_weekly_index.md) |
 | 3 - Vulnerability | October 2026 | succeeded | [04_module3_ranking.md](reports/04_module3_ranking.md) |
 | 4 - Scenarios | balance sheets of October 2026 | succeeded | [05_module4_scenarios.md](reports/05_module4_scenarios.md) |
 | 5 - Credit and transmission | balance sheets of October 2026 | succeeded | [07_module5_credit.md](reports/07_module5_credit.md) |
 | 6 - Individual banks | 30 June 2025 | succeeded | [12_refinements_language_banks.md](reports/12_refinements_language_banks.md) |
 
-Last full update: 30 November 2026, mode: online.
+Last full update: 7 December 2026, mode: online.
 Definitions, sources, limits and discarded methods: [SPEC.md](SPEC.md).
 
 ---

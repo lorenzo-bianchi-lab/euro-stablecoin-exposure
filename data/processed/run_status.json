@@ -1,38 +1,38 @@
 {
-  "eseguito_il": "2026-11-30T17:54:03+00:00",
+  "eseguito_il": "2026-12-07T17:57:13+00:00",
   "modalita": "con scarico dalle fonti",
   "moduli": {
     "modulo3": {
       "esito": "ok",
-      "secondi": 41.5
+      "secondi": 128.7
     },
     "modulo1": {
       "esito": "ok",
-      "secondi": 4.2
+      "secondi": 7.2
     },
     "modulo2": {
       "esito": "ok",
-      "secondi": 79.8
+      "secondi": 78.3
     },
     "livello_proprio": {
       "esito": "ok",
-      "secondi": 1.9
+      "secondi": 1.0
     },
     "modulo4": {
       "esito": "ok",
-      "secondi": 2.1
+      "secondi": 1.1
     },
     "modulo5": {
       "esito": "ok",
-      "secondi": 34.0
+      "secondi": 177.7
     },
     "modulo6": {
       "esito": "ok",
-      "secondi": 0.6
+      "secondi": 0.3
     },
     "test_modulo2": {
       "esito": "ok",
-      "secondi": 0.5
+      "secondi": 0.3
     }
   }
 }

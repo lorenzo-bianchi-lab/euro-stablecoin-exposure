@@ -1,7 +1,7 @@
 {
   "mese_bilanci": "2026-10",
-  "cambio_usd_per_eur": 1.0894,
-  "data_cambio": "2026-11-30",
+  "cambio_usd_per_eur": 1.0865,
+  "data_cambio": "2026-12-07",
   "anno_popolazione": "2025",
   "tasso_di_sostituzione": 1.0,
   "area_euro": {
@@ -13,7 +13,7 @@
   },
   "scenari_area_euro_R1_T1": {
     "P_minimo": {
-      "importo_mld_usd": 9.737172854990161,
+      "importo_mld_usd": 9.711252347114753,
       "importo_mld_eur": 8.938106163934425,
       "deflusso_mld_eur": 8.938106163934426,
       "perdita_depositi_a_vista": 0.001095308677192131,
@@ -23,7 +23,7 @@
       "eccedenza_mld": 0.0
     },
     "P_centrale": {
-      "importo_mld_usd": 16.73652521539475,
+      "importo_mld_usd": 16.69197232102662,
       "importo_mld_eur": 15.363067023494356,
       "deflusso_mld_eur": 15.36306702349436,
       "perdita_depositi_a_vista": 0.0018826472085346681,
@@ -33,7 +33,7 @@
       "eccedenza_mld": 0.0
     },
     "P_massimo": {
-      "importo_mld_usd": 25.208963874934028,
+      "importo_mld_usd": 25.141857215087043,
       "importo_mld_eur": 23.140227533444126,
       "deflusso_mld_eur": 23.14022753344413,
       "perdita_depositi_a_vista": 0.002835689299804066,
@@ -43,63 +43,63 @@
       "eccedenza_mld": 0.0
     },
     "M1_oggi_base": {
-      "importo_mld_usd": 18.2284029,
-      "importo_mld_eur": 16.73251597209473,
-      "deflusso_mld_eur": 16.73251597209473,
-      "perdita_depositi_a_vista": 0.002050464561435002,
-      "perdita_depositi_clientela": 0.0012121841189879099,
-      "effetto_sulla_raccolta_pp": 0.03745751265522103,
-      "aumento_raccolta_ingrosso": 0.0013365956750159911,
+      "importo_mld_usd": 18.0586281,
+      "importo_mld_eur": 16.620918637827888,
+      "deflusso_mld_eur": 16.620918637827888,
+      "perdita_depositi_a_vista": 0.00203678901022403,
+      "perdita_depositi_clientela": 0.0012040994701194875,
+      "effetto_sulla_raccolta_pp": 0.03720769017977498,
+      "aumento_raccolta_ingrosso": 0.0013276812646204992,
       "eccedenza_mld": 0.0
     },
     "M1_oggi_alto": {
-      "importo_mld_usd": 36.4568058,
-      "importo_mld_eur": 33.46503194418946,
-      "deflusso_mld_eur": 33.46503194418946,
-      "perdita_depositi_a_vista": 0.004100929122870004,
-      "perdita_depositi_clientela": 0.0024243682379758197,
-      "effetto_sulla_raccolta_pp": 0.07491502531044206,
-      "aumento_raccolta_ingrosso": 0.0026731913500319822,
+      "importo_mld_usd": 36.1172562,
+      "importo_mld_eur": 33.241837275655776,
+      "deflusso_mld_eur": 33.241837275655776,
+      "perdita_depositi_a_vista": 0.00407357802044806,
+      "perdita_depositi_clientela": 0.002408198940238975,
+      "effetto_sulla_raccolta_pp": 0.07441538035954996,
+      "aumento_raccolta_ingrosso": 0.0026553625292409983,
       "eccedenza_mld": 0.0
     },
     "S0_oggi": {
       "importo_mld_usd": 19.0,
-      "importo_mld_eur": 17.44079309711768,
-      "deflusso_mld_eur": 17.44079309711768,
-      "perdita_depositi_a_vista": 0.002137259467052104,
-      "perdita_depositi_clientela": 0.001263495128296198,
-      "effetto_sulla_raccolta_pp": 0.039043066161830314,
-      "aumento_raccolta_ingrosso": 0.0013931729490850695,
+      "importo_mld_eur": 17.487344684767603,
+      "deflusso_mld_eur": 17.487344684767603,
+      "perdita_depositi_a_vista": 0.0021429640712439598,
+      "perdita_depositi_clientela": 0.0012668675497154883,
+      "effetto_sulla_raccolta_pp": 0.03914727683083106,
+      "aumento_raccolta_ingrosso": 0.0013968914963030598,
       "eccedenza_mld": 0.0
     },
     "S1_base_2030": {
       "importo_mld_usd": 143.0,
-      "importo_mld_eur": 131.26491646778044,
-      "deflusso_mld_eur": 131.26491646778044,
-      "perdita_depositi_a_vista": 0.016085689673076366,
-      "perdita_depositi_clientela": 0.009509463334018753,
-      "effetto_sulla_raccolta_pp": 0.2938504453232492,
-      "aumento_raccolta_ingrosso": 0.010485459564166575,
+      "importo_mld_eur": 131.6152784169351,
+      "deflusso_mld_eur": 131.6152784169351,
+      "perdita_depositi_a_vista": 0.016128624325678218,
+      "perdita_depositi_clientela": 0.009534845242595515,
+      "effetto_sulla_raccolta_pp": 0.2946347677267811,
+      "aumento_raccolta_ingrosso": 0.010513446524807239,
       "eccedenza_mld": 0.0
     },
     "S2_alto_2030": {
       "importo_mld_usd": 300.0,
-      "importo_mld_eur": 275.3809436387002,
-      "deflusso_mld_eur": 275.3809436387003,
-      "perdita_depositi_a_vista": 0.033746202111349016,
-      "perdita_depositi_clientela": 0.019949923078361024,
-      "effetto_sulla_raccolta_pp": 0.6164694657131103,
-      "aumento_raccolta_ingrosso": 0.021997467617132678,
+      "importo_mld_eur": 276.11596870685685,
+      "deflusso_mld_eur": 276.1159687068569,
+      "perdita_depositi_a_vista": 0.033836274809115156,
+      "perdita_depositi_clientela": 0.020003171837612976,
+      "effetto_sulla_raccolta_pp": 0.6181148973289116,
+      "aumento_raccolta_ingrosso": 0.02205618152057463,
       "eccedenza_mld": 0.0
     },
     "S3_alto_2030_quota_doppia": {
       "importo_mld_usd": 600.0,
-      "importo_mld_eur": 550.7618872774004,
-      "deflusso_mld_eur": 550.7618872774005,
-      "perdita_depositi_a_vista": 0.06749240422269803,
-      "perdita_depositi_clientela": 0.03989984615672205,
-      "effetto_sulla_raccolta_pp": 1.2329389314262207,
-      "aumento_raccolta_ingrosso": 0.043994935234265356,
+      "importo_mld_eur": 552.2319374137137,
+      "deflusso_mld_eur": 552.2319374137138,
+      "perdita_depositi_a_vista": 0.06767254961823031,
+      "perdita_depositi_clientela": 0.04000634367522595,
+      "effetto_sulla_raccolta_pp": 1.2362297946578231,
+      "aumento_raccolta_ingrosso": 0.04411236304114926,
       "eccedenza_mld": 0.0
     }
   },
@@ -107,29 +107,29 @@
     {
       "perdita_depositi_a_vista_area": 0.01,
       "importo_mld_eur": 81.60353651947348,
-      "importo_mld_usd": 88.8988926843144,
-      "multiplo_di_S0": 4.678889088648127,
-      "quota_circolazione_T3_2025": 0.35846327695288066,
-      "quota_circolazione_base_2030": 0.04678889088648126,
-      "quota_circolazione_alto_2030": 0.0222247231710786
+      "importo_mld_usd": 88.66224242840794,
+      "multiplo_di_S0": 4.66643381202147,
+      "quota_circolazione_T3_2025": 0.357509042050032,
+      "quota_circolazione_base_2030": 0.046664338120214706,
+      "quota_circolazione_alto_2030": 0.022165560607101984
     },
     {
       "perdita_depositi_a_vista_area": 0.05,
       "importo_mld_eur": 408.0176825973674,
-      "importo_mld_usd": 444.49446342157205,
-      "multiplo_di_S0": 23.394445443240635,
-      "quota_circolazione_T3_2025": 1.7923163847644035,
-      "quota_circolazione_base_2030": 0.23394445443240633,
-      "quota_circolazione_alto_2030": 0.11112361585539302
+      "importo_mld_usd": 443.3112121420397,
+      "multiplo_di_S0": 23.332169060107354,
+      "quota_circolazione_T3_2025": 1.78754521025016,
+      "quota_circolazione_base_2030": 0.23332169060107355,
+      "quota_circolazione_alto_2030": 0.11082780303550993
     },
     {
       "perdita_depositi_a_vista_area": 0.1,
       "importo_mld_eur": 816.0353651947348,
-      "importo_mld_usd": 888.9889268431441,
-      "multiplo_di_S0": 46.78889088648127,
-      "quota_circolazione_T3_2025": 3.584632769528807,
-      "quota_circolazione_base_2030": 0.46788890886481266,
-      "quota_circolazione_alto_2030": 0.22224723171078603
+      "importo_mld_usd": 886.6224242840794,
+      "multiplo_di_S0": 46.66433812021471,
+      "quota_circolazione_T3_2025": 3.57509042050032,
+      "quota_circolazione_base_2030": 0.4666433812021471,
+      "quota_circolazione_alto_2030": 0.22165560607101986
     }
   ],
   "regola_R3": {
@@ -139,8 +139,8 @@
     "paesi_imputati": [
       "BG"
     ],
-    "correlazione_di_rango_R3_R1": 0.9233766233766233,
-    "correlazione_di_rango_R3_R2": 0.9688311688311685,
+    "correlazione_di_rango_R3_R1": 0.9233766233766234,
+    "correlazione_di_rango_R3_R2": 0.9688311688311686,
     "primi_cinque_R3": [
       "BG",
       "SI",
@@ -150,11 +150,11 @@
     ],
     "variazione_massima_rispetto_a_R1": {
       "paese": "BG",
-      "rapporto": 2.7297544703999583
+      "rapporto": 2.7297544703999574
     },
     "variazione_minima_rispetto_a_R1": {
       "paese": "LU",
-      "rapporto": 0.23565965680353057
+      "rapporto": 0.23565965680353063
     }
   },
   "confronto_regole_S2": {
@@ -163,47 +163,47 @@
     "eccedenza_R2_mld": 0.0,
     "tipi_di_deposito_area_euro": {
       "T1": {
-        "deflusso_mld_eur": 275.3809436387003,
-        "perdita_depositi_a_vista": 0.033746202111349016,
-        "perdita_depositi_clientela": 0.019949923078361024
+        "deflusso_mld_eur": 276.1159687068569,
+        "perdita_depositi_a_vista": 0.033836274809115156,
+        "perdita_depositi_clientela": 0.020003171837612976
       },
       "T2": {
-        "deflusso_mld_eur": 275.3809436387003,
-        "perdita_depositi_a_vista": 0.033746202111349016,
-        "perdita_depositi_clientela": 0.019949923078361024
+        "deflusso_mld_eur": 276.11596870685685,
+        "perdita_depositi_a_vista": 0.03383627480911515,
+        "perdita_depositi_clientela": 0.02000317183761297
       },
       "T3": {
-        "deflusso_mld_eur": 275.3809436387002,
-        "perdita_depositi_a_vista": 0.019949923078361027,
-        "perdita_depositi_clientela": 0.01994992307836102
+        "deflusso_mld_eur": 276.1159687068568,
+        "perdita_depositi_a_vista": 0.020003171837612983,
+        "perdita_depositi_clientela": 0.020003171837612965
       }
     },
-    "correlazione_di_rango_T1_T2": 0.9636363636363635,
+    "correlazione_di_rango_T1_T2": 0.9636363636363637,
     "correlazione_di_rango_T1_T3": 0.9285714285714284
   },
   "sensibilita_S2_area_euro": {
     "sostituzione_50_per_cento": {
-      "deflusso_mld_eur": 137.69047181935014,
-      "perdita_depositi_a_vista": 0.016873101055674508,
-      "perdita_depositi_clientela": 0.009974961539180512,
-      "effetto_sulla_raccolta_pp": 0.30823473285655517,
-      "aumento_raccolta_ingrosso": 0.010998733808566339,
+      "deflusso_mld_eur": 138.05798435342845,
+      "perdita_depositi_a_vista": 0.016918137404557578,
+      "perdita_depositi_clientela": 0.010001585918806488,
+      "effetto_sulla_raccolta_pp": 0.3090574486644558,
+      "aumento_raccolta_ingrosso": 0.011028090760287315,
       "eccedenza_mld": 0.0
     },
     "cambio_piu_10": {
-      "deflusso_mld_eur": 250.34631239881844,
-      "perdita_depositi_a_vista": 0.030678365555771837,
-      "perdita_depositi_clientela": 0.01813629370760093,
-      "effetto_sulla_raccolta_pp": 0.5604267870119186,
-      "aumento_raccolta_ingrosso": 0.019997697833756982,
+      "deflusso_mld_eur": 251.01451700623358,
+      "perdita_depositi_a_vista": 0.030760249826468324,
+      "perdita_depositi_clientela": 0.01818470167055725,
+      "effetto_sulla_raccolta_pp": 0.5619226339353741,
+      "aumento_raccolta_ingrosso": 0.020051074109613303,
       "eccedenza_mld": 0.0
     },
     "cambio_meno_10": {
-      "deflusso_mld_eur": 305.9788262652225,
-      "perdita_depositi_a_vista": 0.03749578012372113,
-      "perdita_depositi_clientela": 0.022166581198178915,
-      "effetto_sulla_raccolta_pp": 0.684966073014567,
-      "aumento_raccolta_ingrosso": 0.024441630685702976,
+      "deflusso_mld_eur": 306.79552078539666,
+      "perdita_depositi_a_vista": 0.03759586089901685,
+      "perdita_depositi_clientela": 0.022225746486236646,
+      "effetto_sulla_raccolta_pp": 0.6867943303654575,
+      "aumento_raccolta_ingrosso": 0.024506868356194044,
       "eccedenza_mld": 0.0
     }
   }

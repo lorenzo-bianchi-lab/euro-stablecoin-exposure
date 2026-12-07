@@ -1,24 +1,24 @@
 {
-  "calcolato_il": "2026-11-30T17:54:48+00:00",
+  "calcolato_il": "2026-12-07T17:59:29+00:00",
   "avvertenza": "Application of an external assumption (ESM Working Paper 79), not an estimate.",
-  "data_circolazione": "2026-11-30",
+  "data_circolazione": "2026-12-07",
   "circolazione_mld_usd": {
-    "tutte_le_stablecoin_in_dollari": 280.872773,
-    "usdt": 173.667015,
-    "usdc": 69.378357,
-    "usdt_piu_usdc": 243.045372,
-    "quota_usdt_usdc": 0.8653219370608057
+    "tutte_le_stablecoin_in_dollari": 278.941215,
+    "usdt": 171.977661,
+    "usdc": 68.804047,
+    "usdt_piu_usdc": 240.781708,
+    "quota_usdt_usdc": 0.8631987496003415
   },
   "controllo_coingecko": {
-    "usdt_mld": 173.69768139648266,
-    "usdc_mld": 69.11428337687343,
-    "aggiornato": "2026-11-30T17:52:55.000Z",
-    "differenza_usdt": -0.00017655040778974396,
-    "differenza_usdc": 0.0038208255981848627
+    "usdt_mld": 172.67798010718067,
+    "usdc_mld": 69.23492839675897,
+    "aggiornato": "2026-12-07T17:57:44.000Z",
+    "differenza_usdt": -0.00405563643231166,
+    "differenza_usdc": -0.0062234685112947385
   },
   "cambio": {
-    "data": "2026-11-30",
-    "usd_per_eur": 1.0894
+    "data": "2026-12-07",
+    "usd_per_eur": 1.0865
   },
   "quote_esm": {
     "base": 0.075,
@@ -26,16 +26,16 @@
   },
   "base_di_calcolo": "USDT + USDC, the same base as the ESM (WP 79, section 4.4.1)",
   "livello": {
-    "base_mld_usd": 18.2284029,
-    "alto_mld_usd": 36.4568058,
-    "base_mld_eur": 16.73251597209473,
-    "alto_mld_eur": 33.46503194418946
+    "base_mld_usd": 18.0586281,
+    "alto_mld_usd": 36.1172562,
+    "base_mld_eur": 16.620918637827888,
+    "alto_mld_eur": 33.241837275655776
   },
   "variante_tutte_le_stablecoin_in_dollari": {
-    "base_mld_usd": 21.065457974999998,
-    "alto_mld_usd": 42.130915949999995,
-    "base_mld_eur": 19.336752317789607,
-    "alto_mld_eur": 38.673504635579214
+    "base_mld_usd": 20.920591124999998,
+    "alto_mld_usd": 41.841182249999996,
+    "base_mld_eur": 19.255030947998158,
+    "alto_mld_eur": 38.510061895996316
   },
   "convalida_esm": {
     "data": "2025-09-30",
@@ -46,7 +46,7 @@
     "differenza_con_tutte": 0.17898320967741932,
     "livello_base_ricalcolato_mld_usd": 18.586665375,
     "livello_esm_mld_usd": 19.0,
-    "crescita_circolazione_da_allora": -0.019275242103507284
+    "crescita_circolazione_da_allora": -0.028409467989359505
   },
   "rapporto_con_i_depositi": {
     "mese_depositi": "2026-10",
@@ -73,8 +73,8 @@
   },
   "serie": {
     "primo_mese": "2023-01",
-    "ultimo_mese": "2026-11",
-    "mesi": 47,
+    "ultimo_mese": "2026-12",
+    "mesi": 48,
     "livello_base_primo_mese_mld_usd": 8.246961525,
     "livello_base_massimo_mld_usd": 20.020835024999997,
     "mese_massimo": "2026-04"
