@@ -1,14 +1,14 @@
 {
-  "calcolato_il": "2026-12-07T18:00:46+00:00",
+  "calcolato_il": "2026-12-15T00:00:28+00:00",
   "scarico": {
-    "fetched_from": "2026-10-27",
-    "fetched_to_excl": "2026-12-07",
-    "rows_fetched": 5494,
-    "rows_compared": 4545,
-    "rows_revised": 169,
-    "max_relative_revision": 0.690769753298438,
-    "rows_added": 949,
-    "pairs_ok": 136,
+    "fetched_from": "2026-11-03",
+    "fetched_to_excl": "2026-12-14",
+    "rows_fetched": 5508,
+    "rows_compared": 4564,
+    "rows_revised": 60,
+    "max_relative_revision": 0.11509652752895858,
+    "rows_added": 944,
+    "pairs_ok": 135,
     "pairs_error": [
       "Bitget RONUSDT",
       "Bitso usdt_brl"
@@ -16,8 +16,8 @@
     "modalita": "incrementale"
   },
   "riproducibilita": {
-    "settimane_confrontate_con_esecuzione_precedente": 103,
-    "differenza_massima_pp": 0.009599999999998499
+    "settimane_confrontate_con_esecuzione_precedente": 104,
+    "differenza_massima_pp": 0.004200000000001425
   },
   "settimane_trattenute": {},
   "pannello": {
@@ -81,52 +81,52 @@
   },
   "segnalazione": {
     "regola": "deviation above 2 standard deviations over the previous 52 weeks, of both the EUR share and the volume against EUR, with the same sign",
-    "settimane_valutate": 52,
+    "settimane_valutate": 53,
     "ultima_settimana": {
       "usdt": {
-        "stato": "da verificare",
-        "scarto_quota": -2.0693048744085463,
-        "scarto_volume": 0.05952624997143399,
-        "quota_eur": 0.07677228861124898,
-        "volume_eur_mld": 0.7207794827
+        "stato": "nessuno",
+        "scarto_quota": -1.151775963345729,
+        "scarto_volume": -1.0928791034593253,
+        "quota_eur": 0.10081861586791681,
+        "volume_eur_mld": 0.5599377549500001
       },
       "usdt_senza_coinbase": {
-        "stato": "da verificare",
-        "scarto_quota": -2.327685282915098,
-        "scarto_volume": -0.4219493512779234,
-        "quota_eur": 0.06601486372110782,
-        "volume_eur_mld": 0.5862842447100001
+        "stato": "nessuno",
+        "scarto_quota": -1.171283731390924,
+        "scarto_volume": -1.0480202311690923,
+        "quota_eur": 0.09604043009229749,
+        "volume_eur_mld": 0.50322358285
       },
       "usdc": {
         "stato": "da verificare",
-        "scarto_quota": -0.38607440674347343,
-        "scarto_volume": 3.1469593536050637,
-        "quota_eur": 0.4539311795694137,
-        "volume_eur_mld": 1.78696217971
+        "scarto_quota": 0.7581945590579432,
+        "scarto_volume": 2.2438680548418493,
+        "quota_eur": 0.5467569850795975,
+        "volume_eur_mld": 1.64789641208
       },
       "usdc_senza_coinbase": {
         "stato": "da verificare",
-        "scarto_quota": -0.5747608549674454,
-        "scarto_volume": 3.0712899316990008,
-        "quota_eur": 0.3994477762943613,
-        "volume_eur_mld": 1.38129501661
+        "scarto_quota": 0.6279695576492611,
+        "scarto_volume": 2.2352256108699966,
+        "quota_eur": 0.4950070600904449,
+        "volume_eur_mld": 1.28609273247
       }
     },
     "storico": {
       "usdc": {
         "nessuno": 39,
-        "da verificare": 13
+        "da verificare": 14
       },
       "usdc_senza_coinbase": {
         "nessuno": 44,
-        "da verificare": 8
+        "da verificare": 9
       },
       "usdt": {
-        "nessuno": 49,
+        "nessuno": 50,
         "da verificare": 3
       },
       "usdt_senza_coinbase": {
-        "nessuno": 51,
+        "nessuno": 52,
         "da verificare": 1
       }
     },
@@ -139,98 +139,98 @@
   },
   "indice_principale": {
     "prima_settimana": "2024-12-09",
-    "ultima_settimana": "2026-11-30",
-    "settimane": 104,
+    "ultima_settimana": "2026-12-07",
+    "settimane": 105,
     "serie": {
       "usdt": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.07677228861124898,
-        "variazione_pp": -2.326713925604271,
-        "media_4_settimane": 0.09792185585741137,
-        "media_52_settimane": 0.134571912388029,
-        "dev_std_52_settimane": 0.02930465551466068,
-        "scarto_standardizzato": -1.972370012944317,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.10081861586791678,
+        "variazione_pp": 2.4060417771332583,
+        "media_4_settimane": 0.09479272973139347,
+        "media_52_settimane": 0.13409527565787974,
+        "dev_std_52_settimane": 0.029653331611522747,
+        "scarto_standardizzato": -1.1221895814577627,
         "minimo": 0.07055868310452051,
         "settimana_minimo": "2025-09-22",
         "massimo": 0.20997166053580674,
         "settimana_massimo": "2026-03-02",
         "prima_settimana": "2024-12-09",
-        "numero_settimane": 104,
-        "variazione_dall_inizio_pp": -4.863467639318151,
+        "numero_settimane": 105,
+        "variazione_dall_inizio_pp": -2.4588349136513714,
         "media_prime_13_settimane": 0.1326040215878941,
-        "media_ultime_13_settimane": 0.10536117158246358
+        "media_ultime_13_settimane": 0.10606510063937538
       },
       "usdt_senza_coinbase": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.06601486372110782,
-        "variazione_pp": -2.091883219362514,
-        "media_4_settimane": 0.0855270099428486,
-        "media_52_settimane": 0.13067177200130092,
-        "dev_std_52_settimane": 0.029566382741758362,
-        "scarto_standardizzato": -2.1868386418766845,
-        "minimo": 0.06601486372110782,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.09604043009229747,
+        "variazione_pp": 3.003591517456651,
+        "media_4_settimane": 0.08464592487451067,
+        "media_52_settimane": 0.13011640828893717,
+        "dev_std_52_settimane": 0.029945748559422787,
+        "scarto_standardizzato": -1.1379237399599846,
+        "minimo": 0.06600451491773096,
         "settimana_minimo": "2026-11-30",
         "massimo": 0.24425036191810376,
         "settimana_massimo": "2025-04-07",
         "prima_settimana": "2024-12-09",
-        "numero_settimane": 104,
-        "variazione_dall_inizio_pp": -10.606981731120557,
+        "numero_settimane": 105,
+        "variazione_dall_inizio_pp": -7.604425094001592,
         "media_prime_13_settimane": 0.17926735840564542,
-        "media_ultime_13_settimane": 0.09626183853419816
+        "media_ultime_13_settimane": 0.0971275154416282
       },
       "usdc": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.4539311795694137,
-        "variazione_pp": -5.087886637396438,
-        "media_4_settimane": 0.5064676417523535,
-        "media_52_settimane": 0.4843038265032187,
-        "dev_std_52_settimane": 0.08237088730098158,
-        "scarto_standardizzato": -0.3687303600703479,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.5467569850795975,
+        "variazione_pp": 9.282580551018377,
+        "media_4_settimane": 0.5120600250501108,
+        "media_52_settimane": 0.4845396076746681,
+        "dev_std_52_settimane": 0.08253476179923201,
+        "scarto_standardizzato": 0.7538323979934031,
         "minimo": 0.25373957204106107,
         "settimana_minimo": "2026-02-16",
         "massimo": 0.7047762039020299,
         "settimana_massimo": "2025-05-26",
         "prima_settimana": "2024-12-09",
-        "numero_settimane": 104,
-        "variazione_dall_inizio_pp": -6.678205060669012,
+        "numero_settimane": 105,
+        "variazione_dall_inizio_pp": 2.6043754903493643,
         "media_prime_13_settimane": 0.5019370836656655,
-        "media_ultime_13_settimane": 0.4890747800094291
+        "media_ultime_13_settimane": 0.49356536569572723
       },
       "usdc_senza_coinbase": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.3994477762943613,
-        "variazione_pp": -3.810173607685968,
-        "media_4_settimane": 0.4422881914139824,
-        "media_52_settimane": 0.44421227219966214,
-        "dev_std_52_settimane": 0.08088734122865347,
-        "scarto_standardizzato": -0.5534178182314083,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.49500706009044493,
+        "variazione_pp": 9.555928379608364,
+        "media_4_settimane": 0.4522551125332456,
+        "media_52_settimane": 0.44367050664109847,
+        "dev_std_52_settimane": 0.08044118361035914,
+        "scarto_standardizzato": 0.6381874451028762,
         "minimo": 0.21410021814795224,
         "settimana_minimo": "2026-02-16",
         "massimo": 0.681947520247354,
         "settimana_massimo": "2025-05-26",
         "prima_settimana": "2024-12-09",
-        "numero_settimane": 104,
-        "variazione_dall_inizio_pp": -2.8073866299016705,
+        "numero_settimane": 105,
+        "variazione_dall_inizio_pp": 6.7485417497066935,
         "media_prime_13_settimane": 0.43290961950092127,
-        "media_ultime_13_settimane": 0.43329961188965505
+        "media_ultime_13_settimane": 0.4365945395834044
       },
       "totale": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.18819579218910354,
-        "variazione_pp": -3.616523631155957,
-        "media_4_settimane": 0.22328442109336316,
-        "media_52_settimane": 0.23678682770033754,
-        "dev_std_52_settimane": 0.03126781300184087,
-        "scarto_standardizzato": -1.5540273158334814,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.2576879656515659,
+        "variazione_pp": 6.953349284163307,
+        "media_4_settimane": 0.22604377916663076,
+        "media_52_settimane": 0.23707662796854684,
+        "dev_std_52_settimane": 0.031393912159889605,
+        "scarto_standardizzato": 0.6565393181342046,
         "minimo": 0.13435780729090452,
         "settimana_minimo": "2024-12-16",
         "massimo": 0.3070419552834332,
         "settimana_massimo": "2026-07-27",
         "prima_settimana": "2024-12-09",
-        "numero_settimane": 104,
-        "variazione_dall_inizio_pp": 3.8746123332358136,
+        "numero_settimane": 105,
+        "variazione_dall_inizio_pp": 10.823829679482047,
         "media_prime_13_settimane": 0.16293486468801416,
-        "media_ultime_13_settimane": 0.2156931357679602
+        "media_ultime_13_settimane": 0.22178181758390403
       }
     }
   },
@@ -240,112 +240,112 @@
       "Gemini"
     ],
     "prima_settimana": "2023-01-02",
-    "settimane": 205,
+    "settimane": 206,
     "serie": {
       "usdt": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.06362230984838994,
-        "variazione_pp": -1.3330979121418758,
-        "media_4_settimane": 0.07406653467216112,
-        "media_52_settimane": 0.09286190348058516,
-        "dev_std_52_settimane": 0.025032999496479386,
-        "scarto_standardizzato": -1.1680419534346032,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.06598726926522935,
+        "variazione_pp": 0.23781456452247746,
+        "media_4_settimane": 0.07008282830494719,
+        "media_52_settimane": 0.09270350415564321,
+        "dev_std_52_settimane": 0.02517898864962874,
+        "scarto_standardizzato": -1.0610527397337615,
         "minimo": 0.04589114304745671,
         "settimana_minimo": "2025-02-03",
         "massimo": 0.2169908473316388,
         "settimana_massimo": "2023-02-27",
         "prima_settimana": "2023-01-02",
-        "numero_settimane": 205,
-        "variazione_dall_inizio_pp": -13.852464281899174,
+        "numero_settimane": 206,
+        "variazione_dall_inizio_pp": -13.61596834021523,
         "media_prime_13_settimane": 0.18302173730167454,
-        "media_ultime_13_settimane": 0.07755923628507383
+        "media_ultime_13_settimane": 0.07840436070333091
       },
       "usdt_senza_coinbase": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.04594026667446094,
-        "variazione_pp": -0.8091259616880231,
-        "media_4_settimane": 0.052876921916123754,
-        "media_52_settimane": 0.08218323284185859,
-        "dev_std_52_settimane": 0.024284481885596086,
-        "scarto_standardizzato": -1.4924331652673444,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.056351771055364396,
+        "variazione_pp": 1.041436845270425,
+        "media_4_settimane": 0.05240424818163803,
+        "media_52_settimane": 0.08193007585056522,
+        "dev_std_52_settimane": 0.02448694950583391,
+        "scarto_standardizzato": -1.0445688544874445,
         "minimo": 0.035230623694936444,
         "settimana_minimo": "2026-09-07",
         "massimo": 0.30933686293062596,
         "settimana_massimo": "2023-02-27",
         "prima_settimana": "2023-01-02",
-        "numero_settimane": 205,
-        "variazione_dall_inizio_pp": -22.4145818146673,
+        "numero_settimane": 206,
+        "variazione_dall_inizio_pp": -21.373431376576953,
         "media_prime_13_settimane": 0.25611919064604877,
-        "media_ultime_13_settimane": 0.05786975987759769
+        "media_ultime_13_settimane": 0.05949424320749208
       },
       "usdc": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.5409044501910296,
-        "variazione_pp": 0.36806714268817764,
-        "media_4_settimane": 0.5622161862478403,
-        "media_52_settimane": 0.47080547682269763,
-        "dev_std_52_settimane": 0.13803339021947386,
-        "scarto_standardizzato": 0.5078406989560585,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.5504106964410711,
+        "variazione_pp": 0.9506246250041483,
+        "media_4_settimane": 0.5555438658731929,
+        "media_52_settimane": 0.47179776619059494,
+        "dev_std_52_settimane": 0.13842358277607256,
+        "scarto_standardizzato": 0.567915731365284,
         "minimo": 0.06719323800662601,
         "settimana_minimo": "2024-01-22",
         "massimo": 0.8377684179208048,
         "settimana_massimo": "2025-06-30",
         "prima_settimana": "2023-01-02",
-        "numero_settimane": 205,
-        "variazione_dall_inizio_pp": 15.335115172146418,
+        "numero_settimane": 206,
+        "variazione_dall_inizio_pp": 16.285739797150566,
         "media_prime_13_settimane": 0.28286998126461543,
-        "media_ultime_13_settimane": 0.5243880371817621
+        "media_ultime_13_settimane": 0.5312647066193792
       },
       "usdc_senza_coinbase": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.44628404577800274,
-        "variazione_pp": 4.212758969012648,
-        "media_4_settimane": 0.44074577943939763,
-        "media_52_settimane": 0.3671719844679902,
-        "dev_std_52_settimane": 0.12315232343873803,
-        "scarto_standardizzato": 0.6423919508864705,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.42408861731114983,
+        "variazione_pp": -2.2195428466852904,
+        "media_4_settimane": 0.4374871292284845,
+        "media_52_settimane": 0.3667916153750773,
+        "dev_std_52_settimane": 0.12294115946423964,
+        "scarto_standardizzato": 0.46605223332661594,
         "minimo": 0.018955675110512788,
         "settimana_minimo": "2023-12-25",
         "massimo": 0.8266117132014414,
         "settimana_massimo": "2025-06-30",
         "prima_settimana": "2023-01-02",
-        "numero_settimane": 205,
-        "variazione_dall_inizio_pp": 9.327143166788915,
+        "numero_settimane": 206,
+        "variazione_dall_inizio_pp": 7.107600320103624,
         "media_prime_13_settimane": 0.21185219562291338,
-        "media_ultime_13_settimane": 0.39406370349436187
+        "media_ultime_13_settimane": 0.3988471046563451
       },
       "totale": {
-        "ultima_settimana": "2026-11-30",
-        "valore": 0.1800968397227015,
-        "variazione_pp": -2.142097352563807,
-        "media_4_settimane": 0.19994981223791777,
-        "media_52_settimane": 0.17439394561913446,
-        "dev_std_52_settimane": 0.034050430935399514,
-        "scarto_standardizzato": 0.1674837570891999,
+        "ultima_settimana": "2026-12-07",
+        "valore": 0.19491066501991258,
+        "variazione_pp": 1.487635373672422,
+        "media_4_settimane": 0.19617474901229226,
+        "media_52_settimane": 0.17504895096305523,
+        "dev_std_52_settimane": 0.03411164352547696,
+        "scarto_standardizzato": 0.5822561449442692,
         "minimo": 0.06894569557630092,
         "settimana_minimo": "2024-10-21",
         "massimo": 0.25857950165103316,
         "settimana_massimo": "2025-06-23",
         "prima_settimana": "2023-01-02",
-        "numero_settimane": 205,
-        "variazione_dall_inizio_pp": -2.5272540897305156,
+        "numero_settimane": 206,
+        "variazione_dall_inizio_pp": -1.0458715600094064,
         "media_prime_13_settimane": 0.18467928934736375,
-        "media_ultime_13_settimane": 0.1746079036739063
+        "media_ultime_13_settimane": 0.18081961619074963
       }
     },
     "differenza_media_con_principale_pp": {
-      "usdt": -4.531500559044028,
-      "usdt_senza_coinbase": -5.32806726510663,
-      "usdc": 5.101432895652698,
-      "usdc_senza_coinbase": 0.1458951695769843,
-      "totale": -6.478318080569066
+      "usdt": -4.521515260687807,
+      "usdt_senza_coinbase": -5.31511536192024,
+      "usdc": 5.05632754556217,
+      "usdc_senza_coinbase": 0.07696431769597009,
+      "totale": -6.476427917603643
     },
     "correlazione_con_principale": {
-      "usdt": 0.705938525296777,
-      "usdt_senza_coinbase": 0.7526345859508095,
-      "usdc": 0.8641444359580184,
-      "usdc_senza_coinbase": 0.8195498442360876,
-      "totale": 0.8387788153659615
+      "usdt": 0.7079044165684629,
+      "usdt_senza_coinbase": 0.7554315445165387,
+      "usdc": 0.8636237280614836,
+      "usdc_senza_coinbase": 0.8188315582766122,
+      "totale": 0.8399190131215327
     }
   },
   "pannello_costante": {
@@ -383,11 +383,11 @@
       "totale": 0.3719127334964323
     },
     "differenza_media_pp": {
-      "usdt": 0.03760356149989745,
-      "usdt_senza_coinbase": 0.03945679209738856,
-      "usdc": 0.1850214765213304,
-      "usdc_senza_coinbase": 0.1950112121309142,
-      "totale": 0.07186908866233412
+      "usdt": 0.03764774577927624,
+      "usdt_senza_coinbase": 0.03948735248653207,
+      "usdc": 0.18512305298655293,
+      "usdc_senza_coinbase": 0.1951124159567699,
+      "totale": 0.07216007225934877
     }
   },
   "exchange_attivi_min_max": [
@@ -396,7 +396,7 @@
   ],
   "settimane_con_exchange_rilevante_incompleto": [],
   "coinbase_quota_volume": {
-    "USDT": 0.14148619960661532,
-    "USDC": 0.1264186436200412
+    "USDT": 0.14083992603620762,
+    "USDC": 0.12658248209127212
   }
 }

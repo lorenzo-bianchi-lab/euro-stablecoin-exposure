@@ -102,7 +102,8 @@ week,series,eur_share,volume_eur_bn,share_deviation,volume_deviation,status
 2026-11-09,usdt,0.113321,0.687633,-0.708075,-0.140852,nessuno
 2026-11-16,usdt,0.101555,0.689471,-1.157378,-0.140271,nessuno
 2026-11-23,usdt,0.100039,0.628466,-1.248573,-0.567414,nessuno
-2026-11-30,usdt,0.076772,0.720779,-2.069305,0.059526,da verificare
+2026-11-30,usdt,0.076758,0.720935,-2.069803,0.060619,da verificare
+2026-12-07,usdt,0.100819,0.559938,-1.151776,-1.092879,nessuno
 2024-12-09,usdt_senza_coinbase,0.172085,1.999085,,,storico insufficiente
 2024-12-16,usdt_senza_coinbase,0.155946,1.978723,,,storico insufficiente
 2024-12-23,usdt_senza_coinbase,0.201931,1.624319,,,storico insufficiente
@@ -206,7 +207,8 @@ week,series,eur_share,volume_eur_bn,share_deviation,volume_deviation,status
 2026-11-09,usdt_senza_coinbase,0.099554,0.559409,-1.113086,-0.633437,nessuno
 2026-11-16,usdt_senza_coinbase,0.089605,0.573006,-1.500841,-0.528528,nessuno
 2026-11-23,usdt_senza_coinbase,0.086934,0.515679,-1.617577,-0.949327,nessuno
-2026-11-30,usdt_senza_coinbase,0.066015,0.586284,-2.327685,-0.421949,da verificare
+2026-11-30,usdt_senza_coinbase,0.066005,0.58644,-2.328052,-0.420782,da verificare
+2026-12-07,usdt_senza_coinbase,0.09604,0.503224,-1.171284,-1.04802,nessuno
 2024-12-09,usdc,0.520713,0.579495,,,storico insufficiente
 2024-12-16,usdc,0.494598,0.662924,,,storico insufficiente
 2024-12-23,usdc,0.550762,0.408752,,,storico insufficiente
@@ -311,6 +313,7 @@ week,series,eur_share,volume_eur_bn,share_deviation,volume_deviation,status
 2026-11-16,usdc,0.542742,1.58022,0.668818,2.431502,da verificare
 2026-11-23,usdc,0.50481,1.405825,0.214062,1.448433,nessuno
 2026-11-30,usdc,0.453931,1.786962,-0.386074,3.146959,da verificare
+2026-12-07,usdc,0.546757,1.647896,0.758195,2.243868,da verificare
 2024-12-09,usdc_senza_coinbase,0.427522,0.370865,,,storico insufficiente
 2024-12-16,usdc_senza_coinbase,0.411409,0.442493,,,storico insufficiente
 2024-12-23,usdc_senza_coinbase,0.46812,0.273549,,,storico insufficiente
@@ -415,3 +418,4 @@ week,series,eur_share,volume_eur_bn,share_deviation,volume_deviation,status
 2026-11-16,usdc_senza_coinbase,0.477016,1.151209,0.35736,1.770494,nessuno
 2026-11-23,usdc_senza_coinbase,0.43755,1.023711,-0.12077,0.904868,nessuno
 2026-11-30,usdc_senza_coinbase,0.399448,1.381295,-0.574761,3.07129,da verificare
+2026-12-07,usdc_senza_coinbase,0.495007,1.286093,0.62797,2.235226,da verificare
