@@ -53,8 +53,8 @@ const NAMES = [...[...banks.banks, ...banks.criterion.excluded].map((b) => b.nam
   (a, b) => b.length - a.length,
 );
 const DISCLAIMER = {
-  en: "Independent university project (ESCP Business School). Not affiliated with any institution whose data it uses.",
-  it: "Progetto universitario indipendente (ESCP Business School). Non affiliato ad alcuna istituzione di cui usa i dati.",
+  en: "University project (ESCP Business School, MiM). Not affiliated with any institution whose data it uses.",
+  it: "Progetto universitario (ESCP Business School, MiM). Non affiliato ad alcuna istituzione di cui usa i dati.",
 };
 const AUTHOR = "Lorenzo Bianchi",
   UNIVERSITY = "ESCP Business School";

@@ -2,8 +2,8 @@
 
 Every dataset used by Euro Stablecoin Exposure Monitor, with its provider, what the project
 does with it, where it is kept, what the provider's terms say and the attribution used or
-required. Euro Stablecoin Exposure Monitor is an independent university project (ESCP Business
-School) by Lorenzo Bianchi.
+required. Euro Stablecoin Exposure Monitor is a university project (ESCP Business School, MiM)
+by Lorenzo Bianchi.
 
 - Repository: https://github.com/lorenzo-bianchi-lab/euro-stablecoin-exposure (public)
 - Application: https://lorenzo-bianchi-lab.github.io/euro-stablecoin-exposure/

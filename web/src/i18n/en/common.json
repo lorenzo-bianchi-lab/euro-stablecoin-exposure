@@ -236,7 +236,7 @@
  "note.banks.coverage.d": "Coverage is the total assets of the sample banks over the total assets of the country's banks. The first measure uses resident monetary financial institutions (BSI, June 2025, unconsolidated); the second the consolidated assets of all banks in the country (ECB consolidated banking data, second quarter of 2025). Sample banks are consolidated groups with subsidiaries abroad, so the ratio can exceed 100% and is an order of magnitude. No bank of the exercise is based in: {list}.",
  "note.banks.compare.s": "Bank by bank, credit per euro of outflow sits between module 5's threshold variant and the uniform rule.",
  "note.banks.compare.d": "Module 5 applies one coefficient to a whole country; here the high or low coefficient is applied to each bank and the result is summed by country. The two differ wherever a country below the threshold has banks above it, or the reverse. The bank-by-bank figure covers only the sample banks and depends on the deposit type chosen, not on the amount.",
- "app.disclaimer": "Independent university project (ESCP Business School). Not affiliated with any institution whose data it uses.",
+ "app.disclaimer": "University project (ESCP Business School, MiM). Not affiliated with any institution whose data it uses.",
  "app.skip": "Skip to content",
  "nav.home": "Home",
  "nav.about": "About",

@@ -4,6 +4,15 @@ All notable changes to Euro Stablecoin Exposure Monitor. Versions are tagged in 
 (`v1.0`, `v1.1`) and published as GitHub releases. No version so far has changed a
 calculation or a result: the figures change only with the weekly data update.
 
+## Unreleased
+
+**Identity**
+- The course is the Master in Management (MiM) of ESCP Business School, and the project
+  is no longer called "independent". New footer: "University project (ESCP Business
+  School, MiM). Not affiliated with any institution whose data it uses." The same
+  wording in the About page, README, `CITATION.cff`, `DATA_SOURCES.md`, page metadata,
+  preview image and methodological note. No calculation and no result changes.
+
 ## Version 1.1 (27 November 2026)
 
 Repository ready for delivery. No calculation and no result changes.

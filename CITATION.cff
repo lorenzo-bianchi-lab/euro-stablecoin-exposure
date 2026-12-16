@@ -6,8 +6,8 @@ abstract: >-
   A web application that estimates how many dollar stablecoins (USDT, USDC) euro area
   residents hold and shows what each level of adoption would mean for bank deposits,
   wholesale funding and credit, country by country and bank by bank, with a weekly
-  monitor of stablecoin trading against the euro. Independent university project
-  (ESCP Business School).
+  monitor of stablecoin trading against the euro. University project (ESCP
+  Business School, MiM).
 authors:
   - family-names: Bianchi
     given-names: Lorenzo

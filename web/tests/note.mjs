@@ -72,7 +72,7 @@ table{border-collapse:collapse;width:100%;font-size:7.9pt;margin:2pt 0 5pt}th,td
 .page2{break-before:page}b{font-weight:600}
 </style></head><body>
 <div class="head"><div><h1>Euro Stablecoin Exposure Monitor</h1><div class="lead">Methodological note · version 1.1 · Lorenzo Bianchi</div></div>
-<div class="meta">Data updated on ${updated}<br>Bank balance sheets of ${month(sim.balanceSheetMonth)}<br>Independent university project (ESCP Business School)</div></div>
+<div class="meta">Data updated on ${updated}<br>Bank balance sheets of ${month(sim.balanceSheetMonth)}<br>University project (ESCP Business School, MiM)</div></div>
 
 <p class="lead">The programme estimates a range for the dollar stablecoins (USDT, USDC) held by euro area residents and computes, for any level of adoption, the effect on bank deposits, wholesale funding and credit, by country and by bank. It is descriptive: scenarios are assumptions, not forecasts. Reference: ECB Working Paper No 3199, "Stablecoins and monetary policy transmission" (March 2026).</p>
 
@@ -128,7 +128,7 @@ table{border-collapse:collapse;width:100%;font-size:7.9pt;margin:2pt 0 5pt}th,td
 <li><b>Not covered:</b> over-the-counter and peer-to-peer trading, decentralised finance, stablecoins other than USDT and USDC, future adoption.</li>
 </ul>
 <p>Full specification, decision log, reports, code and data: github.com/lorenzo-bianchi-lab/euro-stablecoin-exposure. Application: lorenzo-bianchi-lab.github.io/euro-stablecoin-exposure.</p>
-<div class="foot"><span>Euro Stablecoin Exposure Monitor · methodological note · generated from the data updated on ${updated}</span><span>Independent university project (ESCP Business School). Not affiliated with any institution whose data it uses.</span></div>
+<div class="foot"><span>Euro Stablecoin Exposure Monitor · methodological note · generated from the data updated on ${updated}</span><span>University project (ESCP Business School, MiM). Not affiliated with any institution whose data it uses.</span></div>
 </body></html>`;
 
 const browser = await chromium.launch({ channel: process.env.CHROME_CHANNEL ?? "chrome", headless: true });

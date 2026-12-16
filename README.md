@@ -12,7 +12,7 @@ level of adoption mean for bank deposits, wholesale funding and credit, country 
 country and bank by bank? This web application estimates the first and computes the
 second, with a weekly monitor of stablecoin trading against the euro.
 
-An independent university project (ESCP Business School) by Lorenzo Bianchi.
+A university project (ESCP Business School, Master in Management) by Lorenzo Bianchi.
 
 - **Application**: https://lorenzo-bianchi-lab.github.io/euro-stablecoin-exposure/
 - **Methodological note** (PDF, two pages): https://lorenzo-bianchi-lab.github.io/euro-stablecoin-exposure/methodological-note.pdf
@@ -210,7 +210,7 @@ The full list, with the methods tried and discarded, is in [SPEC.md](SPEC.md) an
 
 ## Author and licence
 
-Lorenzo Bianchi, ESCP Business School.
+Lorenzo Bianchi, Master in Management (MiM), ESCP Business School.
 
 The code is released under the [MIT License](LICENSE). The data remain under the terms
 of their providers, listed with the required attributions in

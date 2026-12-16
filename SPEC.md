@@ -4,7 +4,7 @@ Reference document of the project. It is to be re-read at the start of every wor
 session, before writing code or reports. Every change to the objective, modules or
 criteria goes through here and is recorded in the log at the end.
 
-Last updated: 2026-11-27 (prompt 9).
+Last updated: 2026-12-16 (wording of the university affiliation).
 
 ## 0. Non-negotiable objective
 
@@ -25,7 +25,7 @@ result, with its scope stated.
 
 ## 1. Objective
 
-University project (ESCP Business School, economics and finance). Reference: ECB Working
+University project (ESCP Business School, Master in Management). Reference: ECB Working
 Paper No 3199, "Stablecoins and monetary policy transmission" (March 2026).
 
 Initial objective, **abandoned**: estimate how much of the dollar stablecoins (USDT,
@@ -357,7 +357,9 @@ changes. Criteria written before the work.
 - **Name**: "Euro Stablecoin Exposure Monitor". No logo, colour or brand of the ECB or
   of other institutions. At the bottom of every page: "University project, not
   affiliated with the ECB" (replaced in prompt 9 by: Independent university project
-  (ESCP Business School). Not affiliated with any institution whose data it uses.)
+  (ESCP Business School). Not affiliated with any institution whose data it uses; and on
+  2026-12-16 by: University project (ESCP Business School, MiM). Not affiliated with any
+  institution whose data it uses.)
 - **Graphic system in a single file** (`web/src/styles/tokens.css`): colours, typography
   (one typeface for headings, one for text and numbers, tabular figures), spacing,
   radii, shadows, states. Direction: institutional, sober, deep blue with a single
@@ -591,3 +593,4 @@ request. They hold in the form below.
 | 2026-11-27 | Prompt 9. Criteria set by the prompt: independent university project (ESCP Business School) with no statement that it is made for the ECB; account `lorenzo-bianchi-lab`; sole author Lorenzo Bianchi, MIT licence, `CITATION.cff`, `DATA_SOURCES.md`; whole repository in English, with data-layer keys and CSV columns renamed only if every test passes; README with screenshots and key findings; continuous checks on every push; clean-up; formatter and static checks; clean clone and version 1.1. Commit messages in English from now on |
 | 2026-11-27 | Prompt 9 completed (`reports/15_repository_ready_for_delivery.md`) and version 1.1 tagged: repository and application in English (Italian kept as an option in the application), data-layer keys and CSV columns renamed with identical values, "Tests" workflow on every push, Ruff, Prettier, ESLint and type checks, new screenshots, data of discarded methods in `data/archive/`. Clean clone successful following only the README |
 | 2026-11-27 | Automatic update started by hand twice after the renames, the second time with the GitHub actions moved to their Node 24 versions: all steps successful both times, with the English column names and the English commit message |
+| 2026-12-16 | Wording of the university affiliation, at the author's request: the course is the Master in Management (MiM) of ESCP Business School, not "economics and finance", and "independent" is dropped. Footer now "University project (ESCP Business School, MiM). Not affiliated with any institution whose data it uses."; the same wording in the About page, README, `CITATION.cff`, `DATA_SOURCES.md`, page metadata, preview image, methodological note and repository description. No calculation and no result changed. Earlier reports, log rows and screenshots keep the wording of their date |

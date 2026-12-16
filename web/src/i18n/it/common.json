@@ -236,7 +236,7 @@
  "note.banks.coverage.d": "La copertura è il totale attivo delle banche del campione sul totale attivo delle banche del paese. La prima misura usa le istituzioni finanziarie monetarie residenti (BSI, giugno 2025, non consolidato); la seconda l'attivo consolidato di tutte le banche del paese (dati bancari consolidati BCE, secondo trimestre 2025). Le banche del campione sono gruppi consolidati con controllate all'estero, quindi il rapporto può superare il 100% ed è un ordine di grandezza. Nessuna banca dell'esercizio ha sede in: {list}.",
  "note.banks.compare.s": "Banca per banca, il credito per euro di deflusso sta tra la variante a soglia del modulo 5 e la regola uniforme.",
  "note.banks.compare.d": "Il modulo 5 applica un coefficiente a un paese intero; qui il coefficiente alto o basso è applicato a ogni banca e il risultato è sommato per paese. I due differiscono dove un paese sotto la soglia ha banche sopra, o il contrario. Il valore banca per banca copre solo le banche del campione e dipende dal tipo di deposito scelto, non dall'importo.",
- "app.disclaimer": "Progetto universitario indipendente (ESCP Business School). Non affiliato ad alcuna istituzione di cui usa i dati.",
+ "app.disclaimer": "Progetto universitario (ESCP Business School, MiM). Non affiliato ad alcuna istituzione di cui usa i dati.",
  "app.skip": "Vai al contenuto",
  "nav.home": "Inizio",
  "nav.about": "About",
