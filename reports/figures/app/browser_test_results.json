@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-11-27T15:04:56.380Z",
+ "ranAt": "2026-12-16T18:53:49.195Z",
  "sections": [
   {
    "section": "home",
@@ -207,7 +207,7 @@
    "overflow390": 0,
    "charts": 2,
    "chartsWithoutAltText": 0,
-   "caveats": 4,
+   "caveats": 5,
    "tables1280": 5,
    "tablesCut1280": 0,
    "tablesScrolling390": 2,
@@ -328,7 +328,7 @@
   }
  ],
  "address": {
-  "amount": "€300.0 bn · $329.3 bn",
+  "amount": "€300.0 bn · $322.6 bn",
   "rule": "R3",
   "deposits": "T2",
   "credit": "continua",
@@ -340,12 +340,12 @@
   "afterLanguageSwitch": "/map?imp=300&sost=50&reg=R3&dep=T2&cred=continua&lang=it",
   "italian": {
    "title": "Simulatore",
-   "amount": "300,0 mld € · 329,3 mld $",
+   "amount": "300,0 mld € · 322,6 mld $",
    "url": "#/simulator?imp=300&sost=50&reg=R3&dep=T2&cred=continua&lang=it"
   },
   "oldAddress": {
    "title": "Simulatore",
-   "amount": "120,0 mld € · 131,7 mld $"
+   "amount": "120,0 mld € · 129,0 mld $"
   }
  },
  "caveat": {
@@ -355,7 +355,7 @@
  },
  "sourceIndicator": {
   "leadsTo": "/method",
-  "text": "The last run recomputed the results from data already downloaded: no source was queried."
+  "text": "Exchanges, daily stablecoin/fiat volumes: partly updated. no reply at the last download: Bitso usdt_brl (0.0% of volumes in the four weeks to 29 November 2026); later weeks are published without them;"
  },
  "report": {
   "titleA": "Report on scenario A",
@@ -373,8 +373,8 @@
    "controls": 0,
    "pages": 2,
    "headers": [
-    "Euro Stablecoin Exposure MonitorData updated on 27 November 2026Bank balance she",
-    "Euro Stablecoin Exposure MonitorData updated on 27 November 2026Bank balance she"
+    "Euro Stablecoin Exposure MonitorData updated on 14 December 2026Bank balance she",
+    "Euro Stablecoin Exposure MonitorData updated on 14 December 2026Bank balance she"
    ],
    "pdfPages": 2
   },
@@ -553,11 +553,13 @@
    },
    "monitor": {
     "position": {
-     "chart": 3,
+     "chart": 4,
      "table": 1
     },
-    "yellow": [],
-    "active": 0
+    "yellow": [
+     "note active"
+    ],
+    "active": 1
    },
    "level": {
     "position": {
@@ -591,11 +593,11 @@
   "caveatsByPosition": {
    "result": 4,
    "table": 15,
-   "chart": 13,
+   "chart": 14,
    "list": 1
   },
-  "about_en": "Author Lorenzo Bianchi Course Economics and finance University ESCP Business School",
-  "about_it": "Autore Lorenzo Bianchi Corso Economia e finanza Università ESCP Business School",
+  "about_en": "Author Lorenzo Bianchi Course Master in Management (MiM) University ESCP Business School",
+  "about_it": "Autore Lorenzo Bianchi Corso Master in Management (MiM) Università ESCP Business School",
   "tour": {
    "steps": [
     {
@@ -631,7 +633,7 @@
   "methodNote": {
    "link": "./methodological-note.pdf",
    "pages": 2,
-   "kB": 295
+   "kB": 298
   }
  },
  "completeCharts": {
@@ -746,13 +748,13 @@
   "level": {
    "visible": {
     "charts": 3,
-    "dataPoints": 110,
-    "drawnPoints": 110
+    "dataPoints": 112,
+    "drawnPoints": 112
    },
    "background": {
     "charts": 3,
-    "dataPoints": 110,
-    "drawnPoints": 110
+    "dataPoints": 112,
+    "drawnPoints": 112
    }
   },
   "compare": {
@@ -796,7 +798,7 @@
   "title": true,
   "missing": [],
   "icon": true,
-  "og.png": 61230,
+  "og.png": 59949,
   "favicon.svg": 445,
   "icon-180.png": 2224
  },
@@ -811,8 +813,8 @@
     "index",
     "react",
     "en",
-    "shared",
     "Home",
+    "shared",
     "model",
     "EuroMap",
     "Chart"
@@ -828,8 +830,8 @@
     "index",
     "react",
     "en",
-    "model",
     "shared",
+    "model",
     "Overview",
     "Chart"
    ]
@@ -878,13 +880,13 @@
     "react",
     "en",
     "shared",
-    "model",
     "CountrySheet",
+    "model",
     "Chart"
    ]
   },
   "banks": {
-   "code": 782,
+   "code": 781,
    "style": 25,
    "fonts": 97,
    "data": 56,
@@ -900,7 +902,7 @@
    ]
   },
   "banks/R0MUWSFPU8MPRO8K5P83": {
-   "code": 782,
+   "code": 781,
    "style": 25,
    "fonts": 97,
    "data": 56,
@@ -925,8 +927,8 @@
     "index",
     "react",
     "en",
-    "shared",
     "model",
+    "shared",
     "Channels",
     "Chart"
    ]
@@ -935,8 +937,8 @@
    "code": 775,
    "style": 25,
    "fonts": 97,
-   "data": 63,
-   "total": 962,
+   "data": 64,
+   "total": 963,
    "files": [
     "index",
     "react",
@@ -967,7 +969,7 @@
    "style": 25,
    "fonts": 97,
    "data": 17,
-   "total": 379,
+   "total": 380,
    "files": [
     "index",
     "react",
